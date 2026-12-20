@@ -208,53 +208,58 @@ const pl: SiteContent = {
       url: "https://columbusenergy.pl/",
       industry: "Energia odnawialna",
       country: "Polska",
-      scope: "Wdrożenie Claude, polityka AI, szkolenia",
-      title: "Projekt automatyzacji, który przerodził się we wdrożenie Claude w całej firmie",
-      summary: "Przyszliśmy automatyzować procesy. Claude został standardowym narzędziem pracy w całej firmie — od zarządu i działu prawnego po księgowość i inżynierię.",
-      heroStat: { number: "90", label: "pracowników z licencjami Claude" },
+      scope: "Automatyzacje procesów, agenci AI, szkolenia, polityka AI, monitoring",
+      title: "Automatyzacje i agenci AI, którzy oddają zespołom tysiące godzin pracy",
+      summary: "Dla Columbus Energy automatyzujemy procesy, wdrażamy agentów AI i szkolimy zespoły — od zarządu po inżynierię. Efekt: tysiące godzin powtarzalnej pracy mniej.",
+      heroStat: { number: "Tysiące", label: "godzin pracy oszczędzonych dzięki automatyzacjom i agentom AI" },
       results: [
-        { number: "90", label: "licencji Claude w całej firmie" },
-        { number: "4", label: "działy z dedykowanymi szkoleniami: zarząd, dział prawny, księgowość, IT" },
-        { number: "17", label: "osób w zespole IT przeszkolonych z Claude, Claude Code i Cowork" },
+        { number: "90", label: "pracowników pracuje z AI na co dzień" },
+        { number: "4", label: "działy po dedykowanych szkoleniach: zarząd, dział prawny, księgowość, IT" },
+        { number: "17", label: "osób w zespole IT przeszkolonych z pracy z AI w inżynierii" },
       ],
       sections: [
         {
           title: "Klient",
           paragraphs: [
-            "Columbus Energy to notowana na giełdzie polska spółka energetyczna, działająca w obszarze fotowoltaiki, magazynów energii i zarządzania energią. Zaczęliśmy od automatyzacji procesów. W trakcie prac klient poprosił nas o wdrożenie Claude w całej organizacji.",
+            "Columbus Energy to notowana na giełdzie polska spółka energetyczna, działająca w obszarze fotowoltaiki, magazynów energii i zarządzania energią. Zaczęliśmy od automatyzacji procesów. Z czasem współpraca objęła agentów AI, szkolenia dla wszystkich działów i wdrożenie AI w całej organizacji.",
           ],
         },
       ],
       steps: {
-        title: "Jak to wdrożyliśmy",
+        title: "Jak pomagamy",
         items: [
           {
-            title: "Discovery",
-            description: "Zmapowaliśmy, jak pracuje każdy zespół i gdzie Claude oszczędza najwięcej czasu.",
+            title: "Automatyzacje procesów",
+            description: "Zmapowaliśmy, jak pracuje każdy zespół, i zautomatyzowaliśmy powtarzalne zadania, które zajmowały najwięcej czasu.",
           },
           {
-            title: "Governance",
-            description: "Razem z kierownictwem IT napisaliśmy firmową politykę korzystania z AI i przenieśliśmy zespoły na licencje Claude zarządzane przez firmę.",
+            title: "Agenci AI",
+            description: "Wdrożyliśmy agentów AI, którzy przejmują powtarzalne zadania i wspierają zespoły w codziennej pracy.",
           },
           {
             title: "Szkolenia dopasowane do ról",
             description: "Osobne sesje dla zarządu, działu prawnego, księgowości i zespołu IT (developerzy, PM-owie, QA, inżynierowie danych), każda zbudowana wokół realnej pracy danego zespołu.",
           },
           {
-            title: "Wdrożenie w codzienną pracę",
-            description: "Pracowaliśmy razem z zespołami, żeby szkolenia przełożyły się na codzienne użycie: Claude Code i Cowork w inżynierii, Claude do dokumentów, analiz i komunikacji w pozostałych działach.",
+            title: "Jasne zasady",
+            description: "Razem z kierownictwem IT napisaliśmy firmową politykę korzystania z AI, więc zespoły wiedzą, do czego i jak mogą go używać.",
+          },
+          {
+            title: "Monitoring",
+            description: "Wdrożone automatyzacje i agenci są objęci monitoringiem: wiadomo, że działają, a problemy widać od razu.",
           },
         ],
       },
       outcomes: {
         title: "Efekt",
         items: [
-          { lead: "Claude jest standardem w firmie", text: "90 pracowników korzysta z niego na co dzień" },
+          { lead: "Tysiące godzin pracy oszczędzone", text: "powtarzalne zadania przejęły automatyzacje i agenci AI" },
+          { lead: "AI w codziennej pracy", text: "90 pracowników korzysta z niego na co dzień, od zarządu po inżynierię" },
+          { lead: "Samodzielne zespoły", text: "działy przechodzą od szkoleń do własnych codziennych workflowów, zaczynając od księgowości" },
           { lead: "Jasne zasady", text: "polityka korzystania z AI uzgodniona z kierownictwem IT" },
-          { lead: "Inżynieria na Claude Code i Cowork", text: "ze wspólnym kontekstem zespołu utrzymywanym w CLAUDE.md" },
-          { lead: "Działy przechodzą od szkoleń do codziennych workflowów", text: "zaczynając od księgowości" },
+          { lead: "Wdrożony monitoring", text: "automatyzacje i agenci pod stałą kontrolą" },
         ],
-        closing: "To samo podejście (discovery, governance, szkolenia dopasowane do ról, wdrożenie w codzienną pracę) stosujemy teraz w innych dużych firmach.",
+        closing: "To samo podejście (automatyzacje, agenci AI, szkolenia dopasowane do ról, jasne zasady, monitoring) stosujemy teraz w innych dużych firmach.",
       },
     },
     {

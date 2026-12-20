@@ -71,7 +71,13 @@ export const CaseStudyPage: React.FC = () => {
 
         <section className="container" aria-label={copy.RESULTS}>
           <div className={styles.heroStat}>
-            <p className={styles.heroStatNumber}>{study.heroStat.number}</p>
+            <p
+              className={
+                /\d/.test(study.heroStat.number) ? styles.heroStatNumber : `${styles.heroStatNumber} ${styles.heroStatWord}`
+              }
+            >
+              {study.heroStat.number}
+            </p>
             <p className={styles.heroStatLabel}>{study.heroStat.label}</p>
           </div>
           <dl className={styles.results}>

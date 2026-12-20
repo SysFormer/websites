@@ -22,7 +22,9 @@ export const CaseStudies: React.FC = () => {
           {content.CASE_STUDIES.map((study) => (
             <Reveal as="article" key={study.slug} className={styles.card}>
               <Link to={`/${CASE_STUDIES_PATH}/${study.slug}`} className={styles.stat}>
-                <span className={styles.statNumber}>{study.heroStat.number}</span>
+                <span className={/\d/.test(study.heroStat.number) ? styles.statNumber : `${styles.statNumber} ${styles.statWord}`}>
+                  {study.heroStat.number}
+                </span>
                 <span className={styles.statLabel}>{study.heroStat.label}</span>
               </Link>
 

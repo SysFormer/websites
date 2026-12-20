@@ -208,53 +208,58 @@ const en: SiteContent = {
       url: "https://columbusenergy.pl/",
       industry: "Renewable energy",
       country: "Poland",
-      scope: "Claude rollout, AI policy, training",
-      title: "An automation project that turned into a company-wide Claude rollout",
-      summary: "We came in to automate processes. Claude ended up as a standard working tool across the company, from the board and legal to accounting and engineering.",
-      heroStat: { number: "90", label: "employees with Claude licenses" },
+      scope: "Process automation, AI agents, training, AI policy, monitoring",
+      title: "Automations and AI agents that give teams back thousands of working hours",
+      summary: "For Columbus Energy we automate processes, deploy AI agents and train teams, from the management board to engineering. The result: thousands of hours of repetitive work taken off people's desks.",
+      heroStat: { number: "Thousands", label: "of working hours saved by automations and AI agents" },
       results: [
-        { number: "90", label: "Claude licenses across the company" },
+        { number: "90", label: "employees working with AI every day" },
         { number: "4", label: "departments with dedicated training: management, legal, accounting, IT" },
-        { number: "17", label: "people in the IT team trained on Claude, Claude Code and Cowork" },
+        { number: "17", label: "people in the IT team trained to work with AI in engineering" },
       ],
       sections: [
         {
           title: "The client",
           paragraphs: [
-            "Columbus Energy is a publicly listed Polish energy company working in solar PV, energy storage and energy management. We were engaged for process automation. As the work progressed, the client asked us to bring Claude to the whole organization.",
+            "Columbus Energy is a publicly listed Polish energy company working in solar PV, energy storage and energy management. We started with process automation. Since then the work has grown to cover AI agents, training for every department and rolling AI out across the whole organization.",
           ],
         },
       ],
       steps: {
-        title: "How we rolled it out",
+        title: "How we help",
         items: [
           {
-            title: "Discovery",
-            description: "Mapped how each team works and where Claude saves the most time.",
+            title: "Process automation",
+            description: "We mapped how each team works and automated the repetitive tasks that took the most time.",
           },
           {
-            title: "Governance",
-            description: "Wrote the company AI usage policy with IT leadership and moved teams onto company-managed Claude licenses.",
+            title: "AI agents",
+            description: "We deployed AI agents that take over repetitive tasks and support teams in their daily work.",
           },
           {
             title: "Role-based training",
             description: "Separate sessions for management, legal, accounting and the IT team (developers, PMs, QA, data engineers), each built around that team's real work.",
           },
           {
-            title: "Rollout into daily work",
-            description: "Worked alongside teams to turn training into everyday use: Claude Code and Cowork for engineering, Claude for documents, analysis and communication elsewhere.",
+            title: "Clear rules",
+            description: "Together with IT leadership we wrote the company's AI usage policy, so teams know what they can use AI for and how.",
+          },
+          {
+            title: "Monitoring",
+            description: "The deployed automations and agents are monitored, so it is clear they are running and problems show up right away.",
           },
         ],
       },
       outcomes: {
-        title: "Outcome",
+        title: "Results",
         items: [
-          { lead: "Claude is a company standard", text: "90 employees work with it every day" },
+          { lead: "Thousands of working hours saved", text: "automations and AI agents took over repetitive tasks" },
+          { lead: "AI in daily work", text: "90 employees use it every day, from the management board to engineering" },
+          { lead: "Self-sufficient teams", text: "departments move from training to their own daily workflows, starting with accounting" },
           { lead: "Clear rules", text: "an AI usage policy agreed with IT leadership" },
-          { lead: "Engineering on Claude Code and Cowork", text: "with shared team context kept in CLAUDE.md" },
-          { lead: "Departments moving from training to daily workflows", text: "starting with accounting" },
+          { lead: "Monitoring in place", text: "automations and agents under constant watch" },
         ],
-        closing: "We now run the same approach (discovery, governance, role-based training, rollout into daily work) for other large companies.",
+        closing: "We now apply the same approach (automation, AI agents, role-based training, clear rules, monitoring) at other large companies.",
       },
     },
     {
