@@ -19,26 +19,26 @@ const CLIENTS: Client[] = [
     name: "Columbus Energy",
     logo: asset("image/clients/columbus-energy.svg"),
     url: "https://columbusenergy.pl/",
-    height: 44,
+    height: 53,
     fullColor: true,
   },
   {
     name: "Oxide",
     logo: asset("image/clients/oxide.svg"),
     url: "https://oxide.pl/",
-    height: 26,
+    height: 31,
   },
   {
     name: "Cookie3",
     logo: asset("image/clients/cookie3.svg"),
     url: "https://www.cookie3.com/",
-    height: 26,
+    height: 31,
   },
   {
     name: "Web3 Software",
     logo: asset("image/clients/web3software.webp"),
     url: "https://web3software.dev/",
-    height: 24,
+    height: 29,
   },
 ];
 

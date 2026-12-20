@@ -1,4 +1,4 @@
-# Sysformer / potega.ai — strona firmowa
+# SysFormers / potega.ai — strona firmowa
 
 Jedna baza kodu (React 18 + TypeScript + Vite), z której budują się dwie strony:
 

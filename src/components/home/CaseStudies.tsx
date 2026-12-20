@@ -23,7 +23,7 @@ export const CaseStudies: React.FC = () => {
         </div>
 
         <div className={styles.list}>
-          {content.CASE_STUDIES.map((study) => (
+          {content.CASE_STUDIES.filter((study) => !study.draft).map((study) => (
             <Reveal as="article" key={study.slug} className={styles.card}>
               <Link to={`/${CASE_STUDIES_PATH}/${study.slug}`} className={styles.stat}>
                 <span className={`${styles.statNumber} ${statSize(study.heroStat.number, styles.statWord, styles.statLong)}`}>

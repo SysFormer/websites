@@ -203,6 +203,8 @@ const en: SiteContent = {
   CASE_STUDIES: [
     {
       slug: "columbus-energy",
+      // Waiting for the client's sign-off; remove this line to publish
+      draft: true,
       client: "Columbus Energy",
       url: "https://columbusenergy.pl/",
       industry: "Renewable energy",
@@ -324,7 +326,7 @@ const en: SiteContent = {
       SUBTITLE: "We help companies of 10-3000 people automate documentation, customer service, and back-office processes. Scalable approach — from a quick MVP in a few weeks to comprehensive enterprise implementations.",
       BUTTON_PRIMARY: "Free 30-min consultation",
       BUTTON_SECONDARY: "AI for Business newsletter",
-      PROOF: ["2000+ hours saved every month at Columbus Energy", "100+ hours a month at Cookie3", "Dozens of automations in production"],
+      PROOF: ["2000+ working hours saved for clients every month", "100+ hours a month at Cookie3", "Dozens of automations in production"],
     },
     FOR_WHO: {
       EYEBROW: "Who it's for",
@@ -349,7 +351,7 @@ const en: SiteContent = {
     },
     WHY_US: {
       EYEBROW: "Why us",
-      TITLE: "Why Sysformer?",
+      TITLE: "Why SysFormers?",
       CARDS: [
         {
           title: "Startup speed, enterprise experience",
@@ -424,7 +426,7 @@ const en: SiteContent = {
 
   TRAINING_PAGE: {
     HERO: {
-      LABEL: "Sysformer / Training",
+      LABEL: "SysFormers / Training",
       TITLE: "AI training shaped around your team's work",
       SUBTITLE: "Short, practical sessions for specific departments. We work on your tools and tasks, and the team leaves with a working setup and a list of first use cases.",
       BUTTON_PRIMARY: "Book a Meeting",
@@ -439,7 +441,7 @@ const en: SiteContent = {
 
   IMPLEMENTATIONS_PAGE: {
     HERO: {
-      LABEL: "Sysformer / Implementations",
+      LABEL: "SysFormers / Implementations",
       TITLE: "Automation and Data Management Systems",
       SUBTITLE: "Comprehensive implementation of automation systems. From audit, through data migration, to full automation of processes in your company.",
       BUTTON_PRIMARY: "Book a Meeting",
@@ -522,7 +524,7 @@ const en: SiteContent = {
   },
 
   TEAM_COMPONENT: {
-    TITLE: "Sysformer Team",
+    TITLE: "SysFormers Team",
     DESCRIPTION: "Behind the company's success are experienced specialists with a passion for optimization and automation.",
   },
 

@@ -8,7 +8,7 @@ import styles from "./layout.module.css";
 const Brand: React.FC<{ onClick?: () => void }> = ({ onClick }) => (
   <Link to="/" className={styles.brand} onClick={onClick}>
     <img src={asset("image/logo.png")} alt="" width={32} height={32} className={styles.brandMark} />
-    <span className={styles.brandText}>Sysformer</span>
+    <span className={styles.brandText}>SysFormers</span>
   </Link>
 );
 
@@ -128,7 +128,7 @@ export const Footer: React.FC = () => {
 
         <div className={styles.footerBottom}>
           <p>
-            © {new Date().getFullYear()} Sysformer. {FOOTER.COPYRIGHT}
+            © {new Date().getFullYear()} SysFormers. {FOOTER.COPYRIGHT}
           </p>
           {hasLegal && (
             <div className={styles.footerLegal}>

@@ -12,12 +12,12 @@ export const CaseStudyPage: React.FC = () => {
   const { slug } = useParams();
   const { content } = useContent();
   const copy = content.CASE_STUDY_PAGE;
-  const study = content.CASE_STUDIES.find((item) => item.slug === slug);
+  const study = content.CASE_STUDIES.find((item) => item.slug === slug && !item.draft);
 
   useEffect(() => {
     if (!study) return;
     const previous = document.title;
-    document.title = `${study.client} — case study | Sysformer`;
+    document.title = `${study.client} — case study | SysFormers`;
     return () => {
       document.title = previous;
     };

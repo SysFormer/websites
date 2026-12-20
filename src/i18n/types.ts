@@ -41,6 +41,8 @@ export interface Stat {
 
 export interface CaseStudy {
   slug: string;
+  /** Not published yet: no card on the home page and no page under /case-studies */
+  draft?: boolean;
   client: string;
   /** Optional client logo; the client name is shown as text without it */
   logo?: string;

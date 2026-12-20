@@ -203,6 +203,8 @@ const pl: SiteContent = {
   CASE_STUDIES: [
     {
       slug: "columbus-energy",
+      // Waiting for the client's sign-off; remove this line to publish
+      draft: true,
       client: "Columbus Energy",
       url: "https://columbusenergy.pl/",
       industry: "Energia odnawialna",
@@ -324,7 +326,7 @@ const pl: SiteContent = {
       SUBTITLE: "Pomagamy firmom 10-3000 osób automatyzować dokumentację, obsługę klienta i procesy back-office. Skalowalne podejście — od szybkiego MVP w kilka tygodni po kompleksowe wdrożenia enterprise.",
       BUTTON_PRIMARY: "Bezpłatna konsultacja 30 min",
       BUTTON_SECONDARY: "Newsletter AI dla biznesu",
-      PROOF: ["2000+ godzin miesięcznie oszczędzanych w Columbus Energy", "100+ godzin miesięcznie w Cookie3", "Dziesiątki wdrożonych automatyzacji"],
+      PROOF: ["2000+ godzin pracy miesięcznie oszczędzanych u klientów", "100+ godzin miesięcznie w Cookie3", "Dziesiątki wdrożonych automatyzacji"],
     },
     FOR_WHO: {
       EYEBROW: "Dla kogo",
@@ -349,7 +351,7 @@ const pl: SiteContent = {
     },
     WHY_US: {
       EYEBROW: "Dlaczego my",
-      TITLE: "Dlaczego Sysformer?",
+      TITLE: "Dlaczego SysFormers?",
       CARDS: [
         {
           title: "Szybkość startupu, doświadczenie enterprise",
@@ -424,7 +426,7 @@ const pl: SiteContent = {
 
   TRAINING_PAGE: {
     HERO: {
-      LABEL: "Sysformer / Szkolenie",
+      LABEL: "SysFormers / Szkolenie",
       TITLE: "Szkolenia AI dopasowane do pracy Twojego zespołu",
       SUBTITLE: "Krótkie, praktyczne sesje dla konkretnych działów. Pracujemy na Waszych narzędziach i zadaniach, a zespół wychodzi z działającą konfiguracją i listą pierwszych zastosowań.",
       BUTTON_PRIMARY: "Umów spotkanie",
@@ -439,7 +441,7 @@ const pl: SiteContent = {
 
   IMPLEMENTATIONS_PAGE: {
     HERO: {
-      LABEL: "Sysformer / Wdrożenia",
+      LABEL: "SysFormers / Wdrożenia",
       TITLE: "Automatyzacja i Systemy Zarządzania Danymi",
       SUBTITLE: "Kompleksowe wdrożenia systemów automatyzacji. Od audytu, przez migrację danych, po pełną automatyzację procesów w Twojej firmie.",
       BUTTON_PRIMARY: "Umów spotkanie",
@@ -522,7 +524,7 @@ const pl: SiteContent = {
   },
 
   TEAM_COMPONENT: {
-    TITLE: "Zespół Sysformer",
+    TITLE: "Zespół SysFormers",
     DESCRIPTION: "Za sukcesem firmy stoją doświadczeni specjaliści z pasją do optymalizacji i automatyzacji.",
   },
 
