@@ -10,12 +10,17 @@ interface Client {
   logo?: string;
   /** Rendered logo height in px — tuned per mark so they read at equal optical size */
   height?: number;
+  /** Keep the mark's own colours instead of flattening it to ink (for tile logos that are a filled shape) */
+  fullColor?: boolean;
 }
 
 const CLIENTS: Client[] = [
   {
     name: "Columbus Energy",
+    logo: asset("image/clients/columbus-energy.svg"),
     url: "https://columbusenergy.pl/",
+    height: 44,
+    fullColor: true,
   },
   {
     name: "Cookie3",
@@ -41,7 +46,12 @@ export const TrustedBy: React.FC = () => {
         <ul className={styles.list}>
           {CLIENTS.map((client) => (
             <li key={client.name}>
-              <a href={client.url} target="_blank" rel="noopener noreferrer" className={styles.client}>
+              <a
+                href={client.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={client.fullColor ? `${styles.client} ${styles.fullColor}` : styles.client}
+              >
                 {client.logo ? (
                   <img src={client.logo} alt={client.name} style={{ height: client.height }} />
                 ) : (

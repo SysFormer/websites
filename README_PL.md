@@ -51,7 +51,8 @@ src/
   Karta na stronie głównej i podstrona `/case-studies/<slug>` powstają automatycznie.
 - **Logo klienta** — plik do `public/image/clients/` i wpis w `CLIENTS` w
   `src/components/home/TrustedBy.tsx` (bez pliku nazwa klienta wyświetla się jako tekst). Logotypy są renderowane jednym kolorem (filtr CSS),
-  więc najlepiej sprawdza się SVG lub PNG z przezroczystym tłem.
+  więc najlepiej sprawdza się SVG lub PNG z przezroczystym tłem. Logo w formie wypełnionego kafla
+  (np. Columbus Energy) dostaje `fullColor: true` i zachowuje własne kolory.
 - **Zdjęcia zespołu** — `public/image/team/*.webp`: wycięte z tła, 640×800, z twarzą w tej samej
   skali i na tej samej wysokości. Tło (miętowy blok) nadaje CSS, więc nowe zdjęcie musi mieć
   przezroczyste tło.

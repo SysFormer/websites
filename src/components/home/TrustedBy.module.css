@@ -46,3 +46,12 @@
   width: auto;
   filter: var(--logo-filter);
 }
+
+/* Tile logos (a filled shape with a knocked-out mark) would flatten to a plain square */
+.fullColor {
+  opacity: 1;
+}
+
+.fullColor img {
+  filter: none;
+}
