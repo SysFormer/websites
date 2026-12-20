@@ -56,6 +56,8 @@ src/
 - **Zdjęcia zespołu** — `public/image/team/*.webp`: wycięte z tła, 640×800, z twarzą w tej samej
   skali i na tej samej wysokości. Tło (delikatny zielony gradient, zmienna `--portrait-bg`) nadaje CSS, więc nowe zdjęcie musi mieć
   przezroczyste tło.
+- **Dane spółki** — `src/constants/company.ts`. Z tego pliku korzystają polityka prywatności
+  i regulamin; puste pola (adres, KRS, NIP, REGON, sąd, kapitał) są pomijane w tekście.
 - **Kolory i typografia** — zmienne CSS na górze `src/styles/global.css` (motyw ciemny i jasny).
   Fonty (Space Grotesk, Inter) są hostowane lokalnie przez `@fontsource-variable`.
 

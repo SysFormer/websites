@@ -325,20 +325,6 @@ const en: SiteContent = {
       BUTTON_PRIMARY: "Free 30-min consultation",
       BUTTON_SECONDARY: "AI for Business newsletter",
       PROOF: ["No obligations", "Walk away with a concrete plan", "100% free"],
-      FLOW: {
-        TAG: "Example workflow",
-        TITLE: "Supplier invoice approval",
-        STEPS: [
-          { label: "Invoice lands in the inbox", tool: "E-mail" },
-          { label: "AI extracts data and line items", tool: "OCR + LLM" },
-          { label: "Matched against the purchase order", tool: "ERP" },
-          { label: "One-click approval", tool: "Slack" },
-          { label: "Posted and archived", tool: "Accounting" },
-        ],
-        RUNNING: "Running",
-        DONE: "Completed",
-        FOOTER: "No manual data re-entry",
-      },
     },
     FOR_WHO: {
       EYEBROW: "Who it's for",

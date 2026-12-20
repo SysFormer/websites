@@ -1,7 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { Navbar, Footer } from "@components/layout";
-import { HeroFlow } from "@components/home/HeroFlow";
 import { TrustedBy } from "@components/home/TrustedBy";
 import { CaseStudies } from "@components/home/CaseStudies";
 import { Testimonials } from "@components/home/Testimonials";
@@ -62,10 +61,6 @@ export const HomePage: React.FC = () => {
                   </li>
                 ))}
               </ul>
-            </div>
-
-            <div className={styles.heroVisual}>
-              <HeroFlow />
             </div>
           </div>
         </section>

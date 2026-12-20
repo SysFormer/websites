@@ -1,8 +1,12 @@
 import React from "react";
 import { Navbar, Footer } from "../components/layout";
+import { useContent } from "../hooks/useContent";
+import { COMPANY, companyIdentification, SITES_LABEL } from "../constants/company";
 import styles from "./LegalPage.module.css";
 
 export const TermsOfUsePage: React.FC = () => {
+  const { content } = useContent();
+  const { email, emailLink } = content.CONTACT;
   return (
     <>
       <Navbar />
@@ -10,13 +14,13 @@ export const TermsOfUsePage: React.FC = () => {
         <div className="container">
           <article className={styles.content}>
             <h1 className={styles.title}>Regulamin</h1>
-            <p className={styles.lastUpdated}>Ostatnia aktualizacja: 7 lutego 2026</p>
+            <p className={styles.lastUpdated}>Ostatnia aktualizacja: 20 grudnia 2026</p>
 
             <section className={styles.section}>
               <h2>1. Postanowienia ogólne</h2>
               <p>
-                Niniejszy regulamin określa zasady korzystania ze strony internetowej potega.ai
-                oraz usług oferowanych przez WealthHive OÜ.
+                Niniejszy regulamin określa zasady korzystania ze stron internetowych {SITES_LABEL} oraz usług
+                oferowanych przez {COMPANY.shortName}
               </p>
               <p>
                 Korzystając z naszej strony, akceptujesz postanowienia niniejszego regulaminu.
@@ -26,16 +30,16 @@ export const TermsOfUsePage: React.FC = () => {
             <section className={styles.section}>
               <h2>2. Definicje</h2>
               <ul>
-                <li><strong>Usługodawca</strong> — WealthHive OÜ, Kentmanni tn 4, 10116 Tallinn, Estonia, numer rejestracyjny: 16390486, właściciel serwisu potega.ai</li>
+                <li><strong>Usługodawca</strong> — {companyIdentification()}, właściciel serwisu</li>
                 <li><strong>Użytkownik</strong> — osoba korzystająca z serwisu</li>
                 <li><strong>Usługi</strong> — szkolenia, wdrożenia i konsultacje z zakresu automatyzacji AI</li>
-                <li><strong>Serwis</strong> — strona internetowa potega.ai</li>
+                <li><strong>Serwis</strong> — strony internetowe {SITES_LABEL}</li>
               </ul>
             </section>
 
             <section className={styles.section}>
               <h2>3. Usługi</h2>
-              <p>WealthHive OÜ oferuje:</p>
+              <p>{COMPANY.shortName} oferuje:</p>
               <ul>
                 <li>Szkolenia z zakresu AI i automatyzacji</li>
                 <li>Wdrożenia systemów automatyzacji procesów biznesowych</li>
@@ -63,7 +67,7 @@ export const TermsOfUsePage: React.FC = () => {
               <h2>5. Własność intelektualna</h2>
               <p>
                 Wszelkie treści zamieszczone w serwisie, w tym teksty, grafiki, logotypy,
-                zdjęcia i materiały wideo, stanowią własność Sysformer lub są wykorzystywane
+                zdjęcia i materiały wideo, stanowią własność Usługodawcy lub są wykorzystywane
                 na podstawie odpowiednich licencji.
               </p>
               <p>
@@ -86,7 +90,7 @@ export const TermsOfUsePage: React.FC = () => {
             <section className={styles.section}>
               <h2>7. Odpowiedzialność</h2>
               <p>
-                WealthHive OÜ dokłada starań, aby informacje w serwisie były aktualne i prawidłowe,
+                {COMPANY.shortName} dokłada starań, aby informacje w serwisie były aktualne i prawidłowe,
                 jednak nie ponosi odpowiedzialności za:
               </p>
               <ul>
@@ -101,7 +105,8 @@ export const TermsOfUsePage: React.FC = () => {
               <h2>8. Reklamacje</h2>
               <p>
                 Reklamacje dotyczące funkcjonowania serwisu można zgłaszać na adres:
-                <a href="mailto:kontakt@potega.ai"> kontakt@potega.ai</a>
+                {" "}
+                <a href={emailLink}>{email}</a>
               </p>
               <p>
                 Reklamacje są rozpatrywane w terminie 14 dni od daty ich otrzymania.
@@ -111,7 +116,7 @@ export const TermsOfUsePage: React.FC = () => {
             <section className={styles.section}>
               <h2>9. Zmiany regulaminu</h2>
               <p>
-                WealthHive OÜ zastrzega sobie prawo do zmiany niniejszego regulaminu.
+                {COMPANY.shortName} zastrzega sobie prawo do zmiany niniejszego regulaminu.
                 O zmianach użytkownicy będą informowani poprzez publikację nowej wersji
                 regulaminu w serwisie.
               </p>
@@ -121,7 +126,7 @@ export const TermsOfUsePage: React.FC = () => {
               <h2>10. Postanowienia końcowe</h2>
               <p>
                 W sprawach nieuregulowanych niniejszym regulaminem zastosowanie mają
-                przepisy prawa estońskiego oraz prawa Unii Europejskiej.
+                przepisy prawa polskiego oraz prawa Unii Europejskiej.
               </p>
               <p>
                 Wszelkie spory będą rozstrzygane przez sąd właściwy dla siedziby Usługodawcy.
@@ -132,7 +137,8 @@ export const TermsOfUsePage: React.FC = () => {
               <h2>11. Kontakt</h2>
               <p>
                 W razie pytań dotyczących regulaminu, prosimy o kontakt:
-                <a href="mailto:kontakt@potega.ai"> kontakt@potega.ai</a>
+                {" "}
+                <a href={emailLink}>{email}</a>
               </p>
             </section>
           </article>

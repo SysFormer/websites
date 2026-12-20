@@ -325,20 +325,6 @@ const pl: SiteContent = {
       BUTTON_PRIMARY: "Bezpłatna konsultacja 30 min",
       BUTTON_SECONDARY: "Newsletter AI dla biznesu",
       PROOF: ["Bez zobowiązań", "Wyjdziesz z konkretnym planem", "100% za darmo"],
-      FLOW: {
-        TAG: "Przykładowy przepływ",
-        TITLE: "Obieg faktury kosztowej",
-        STEPS: [
-          { label: "Faktura wpada na skrzynkę", tool: "E-mail" },
-          { label: "AI odczytuje dane i pozycje", tool: "OCR + LLM" },
-          { label: "Dopasowanie do zamówienia", tool: "ERP" },
-          { label: "Akceptacja jednym kliknięciem", tool: "Slack" },
-          { label: "Księgowanie i archiwizacja", tool: "System FK" },
-        ],
-        RUNNING: "W toku",
-        DONE: "Zakończono",
-        FOOTER: "Bez ręcznego przepisywania danych",
-      },
     },
     FOR_WHO: {
       EYEBROW: "Dla kogo",

@@ -122,14 +122,6 @@ export interface SiteContent {
       BUTTON_PRIMARY: string;
       BUTTON_SECONDARY: string;
       PROOF: string[];
-      FLOW: {
-        TAG: string;
-        TITLE: string;
-        STEPS: Array<{ label: string; tool: string }>;
-        RUNNING: string;
-        DONE: string;
-        FOOTER: string;
-      };
     };
     FOR_WHO: {
       EYEBROW: string;
