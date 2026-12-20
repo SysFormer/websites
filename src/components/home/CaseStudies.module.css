@@ -9,15 +9,15 @@
   border: 1px solid var(--line);
 }
 
-/* The mint block with one oversized number is the signature of a case study */
+/* The sky block with one oversized number is the signature of a case study */
 .stat {
   display: grid;
   gap: 1rem;
   align-content: end;
   min-height: 320px;
   padding: clamp(1.5rem, 3.5vw, 3rem);
-  background: var(--mint);
-  color: var(--on-mint);
+  background: var(--block-bg);
+  color: var(--on-tint);
 }
 
 .statNumber {

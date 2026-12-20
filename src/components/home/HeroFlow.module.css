@@ -135,9 +135,9 @@
 }
 
 .done .node {
-  background: var(--mint);
-  border-color: var(--mint);
-  color: var(--on-mint);
+  background: var(--tint);
+  border-color: var(--tint);
+  color: var(--on-tint);
 }
 
 .done:not(:last-child)::after {

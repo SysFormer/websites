@@ -52,8 +52,8 @@
   display: grid;
   gap: 1.5rem;
   padding: clamp(2rem, 5vw, 4rem) clamp(1.5rem, 4vw, 3rem);
-  background: var(--mint);
-  color: var(--on-mint);
+  background: var(--block-bg);
+  color: var(--on-tint);
 }
 
 .heroStatNumber {
