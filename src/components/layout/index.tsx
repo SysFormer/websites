@@ -1,177 +1,141 @@
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useContent } from "../../hooks/useContent";
 import { ThemeToggle } from "../shared/ThemeToggle";
+import { asset } from "../../constants/links";
 import styles from "./layout.module.css";
 
-interface NavbarProps {
-  className?: string;
-}
+const Brand: React.FC<{ onClick?: () => void }> = ({ onClick }) => (
+  <Link to="/" className={styles.brand} onClick={onClick}>
+    <img src={asset("image/logo.png")} alt="" width={32} height={32} className={styles.brandMark} />
+    <span className={styles.brandText}>Sysformer</span>
+  </Link>
+);
 
-export const Navbar: React.FC<NavbarProps> = ({ className = "" }) => {
+export const Navbar: React.FC = () => {
   const { content } = useContent();
   const [scrolled, setScrolled] = useState(false);
-  const [hidden, setHidden] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
 
   useEffect(() => {
-    let lastScroll = window.pageYOffset;
-    const handleScroll = () => {
-      const current = window.pageYOffset;
-      setScrolled(current > 80);
-      if (current > lastScroll && current > 220) {
-        setHidden(true);
-        if (window.innerWidth <= 768) {
-          setMobileMenuOpen(false);
-        }
-      } else {
-        setHidden(false);
-      }
-      lastScroll = current;
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const handleMobileClose = () => {
-    setMobileMenuOpen(false);
-  };
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [location.pathname]);
 
-  const isActive = (path: string) => location.pathname.includes(path);
+  const closeMenu = () => setMenuOpen(false);
+  const isActive = (path: string) => location.pathname.startsWith(`/${path}`);
 
-  const scrollToSection = (sectionId: string, targetPath?: string) => {
-    handleMobileClose();
-    const dest = targetPath || '/';
-    if (location.pathname !== dest) {
-      navigate(dest, { state: { scrollTo: sectionId } });
+  /** Scrolls to a section on this page, or on `fallbackPath` if it isn't rendered here. */
+  const goToSection = (sectionId: string, fallbackPath = "/") => {
+    closeMenu();
+    const element = document.getElementById(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
     } else {
-      const element = document.getElementById(sectionId);
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth" });
-      }
+      navigate(fallbackPath, { state: { scrollTo: sectionId } });
     }
   };
 
+  const { NAV } = content;
+
   return (
-    <nav
-      className={`${styles.navbar} ${scrolled ? styles.scrolled : ""} ${hidden ? styles.hidden : ""
-        } ${className}`}
-    >
-      <div className="container">
-        <div className={styles.navContent}>
-          <Link
-            to="/"
-            className={styles.brand}
-            onClick={handleMobileClose}
-          >
-            <img
-              src={`${import.meta.env.BASE_URL}image/logo.png`}
-              alt="Sysformer logo"
-              className={styles.brandMark}
-            />
-            <span className={styles.brandText}>Sysformer</span>
+    <header className={`${styles.navbar} ${scrolled || menuOpen ? styles.scrolled : ""}`}>
+      <div className={`container ${styles.navContent}`}>
+        <Brand onClick={closeMenu} />
+
+        <nav className={`${styles.navLinks} ${menuOpen ? styles.open : ""}`} aria-label="Main">
+          <Link to={`/${NAV.URLS.TRAINING}`} className={isActive(NAV.URLS.TRAINING) ? styles.active : ""}>
+            {NAV.TRAINING}
           </Link>
-
-          <button
-            className={styles.mobileToggle}
-            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Toggle menu"
-            aria-expanded={mobileMenuOpen}
+          <Link
+            to={`/${NAV.URLS.IMPLEMENTATIONS}`}
+            className={isActive(NAV.URLS.IMPLEMENTATIONS) ? styles.active : ""}
           >
-            <span></span>
-            <span></span>
-            <span></span>
+            {NAV.IMPLEMENTATIONS}
+          </Link>
+          <button type="button" onClick={() => goToSection("case-studies")}>
+            {NAV.CASE_STUDIES}
           </button>
-
-          <div
-            className={`${styles.navCluster} ${mobileMenuOpen ? styles.navClusterOpen : ""
-              }`}
+          <button type="button" onClick={() => goToSection("team", `/${NAV.URLS.IMPLEMENTATIONS}`)}>
+            {NAV.TEAM}
+          </button>
+          <button
+            type="button"
+            className={`btn btn--primary ${styles.mobileCta}`}
+            onClick={() => goToSection("kontakt")}
           >
-            <div
-              className={`${styles.navLinks} ${mobileMenuOpen ? styles.open : ""
-                }`}
-            >
-              <Link
-                to={`/${content.NAV.URLS.TRAINING}`}
-                onClick={handleMobileClose}
-                className={isActive(content.NAV.URLS.TRAINING) ? styles.active : ""}
-              >
-                {content.NAV.TRAINING}
-              </Link>
-              <Link
-                to={`/${content.NAV.URLS.IMPLEMENTATIONS}`}
-                onClick={handleMobileClose}
-                className={isActive(content.NAV.URLS.IMPLEMENTATIONS) ? styles.active : ""}
-              >
-                {content.NAV.IMPLEMENTATIONS}
-              </Link>
-              <a
-                onClick={() => scrollToSection("team", `/${content.NAV.URLS.IMPLEMENTATIONS}`)}
-                className={styles.navLink}
-              >
-                {content.NAV.TEAM}
-              </a>
-            </div>
+            {NAV.CONTACT}
+          </button>
+        </nav>
 
-            <div className={styles.actions}>
-              <ThemeToggle />
-              <button
-                className={styles.ctaButton}
-                onClick={() => scrollToSection("kontakt")}
-              >
-                {content.NAV.CONTACT}
-              </button>
-            </div>
-          </div>
+        <div className={styles.actions}>
+          <ThemeToggle />
+          <button type="button" className={`btn btn--primary ${styles.cta}`} onClick={() => goToSection("kontakt")}>
+            {NAV.CONTACT}
+          </button>
+          <button
+            type="button"
+            className={`${styles.mobileToggle} ${menuOpen ? styles.mobileToggleOpen : ""}`}
+            onClick={() => setMenuOpen((open) => !open)}
+            aria-label="Menu"
+            aria-expanded={menuOpen}
+          >
+            <span />
+            <span />
+          </button>
         </div>
       </div>
-    </nav>
+    </header>
   );
 };
 
 export const Footer: React.FC = () => {
   const { content } = useContent();
+  const { FOOTER, CONTACT, NAV } = content;
+  const hasLegal = FOOTER.PRIVACY_POLICY && FOOTER.PRIVACY_URL && FOOTER.TERMS && FOOTER.TERMS_URL;
 
   return (
     <footer className={styles.footer}>
       <div className="container">
-        <div className={styles.footerContent}>
-          <div className={styles.footerLeft}>
-            <Link to="/" className={styles.footerLogo}>
-              <img
-                src={`${import.meta.env.BASE_URL}image/logo.png`}
-                alt="Sysformer logo"
-                className={styles.logoImage}
-              />
-              <span className={styles.logoText}>Sysformer</span>
-            </Link>
-            <div className={styles.footerContact}>
-              <a href={`mailto:${content.CONTACT.email}`} className={styles.footerLink}>
-                {content.CONTACT.email}
-              </a>
-              <a href={content.CONTACT.phoneLink} className={styles.footerLink}>
-                {content.CONTACT.phone}
-              </a>
+        <div className={styles.footerTop}>
+          <div className={styles.footerBrand}>
+            <Brand />
+            <p className={styles.footerAddress}>{CONTACT.address}</p>
+          </div>
+
+          <nav className={styles.footerCol} aria-label="Footer">
+            <Link to={`/${NAV.URLS.TRAINING}`}>{NAV.TRAINING}</Link>
+            <Link to={`/${NAV.URLS.IMPLEMENTATIONS}`}>{NAV.IMPLEMENTATIONS}</Link>
+            <Link to="/" state={{ scrollTo: "case-studies" }}>{NAV.CASE_STUDIES}</Link>
+          </nav>
+
+          <div className={styles.footerCol}>
+            <a href={CONTACT.emailLink}>{CONTACT.email}</a>
+            <a href={CONTACT.phoneLink}>{CONTACT.phone}</a>
+            <a href={CONTACT.linkedin} target="_blank" rel="noopener noreferrer">
+              LinkedIn
+            </a>
+          </div>
+        </div>
+
+        <div className={styles.footerBottom}>
+          <p>
+            © {new Date().getFullYear()} Sysformer. {FOOTER.COPYRIGHT}
+          </p>
+          {hasLegal && (
+            <div className={styles.footerLegal}>
+              <Link to={FOOTER.PRIVACY_URL!}>{FOOTER.PRIVACY_POLICY}</Link>
+              <Link to={FOOTER.TERMS_URL!}>{FOOTER.TERMS}</Link>
             </div>
-          </div>
-          <div className={styles.footerRight}>
-            {content.FOOTER.PRIVACY_POLICY && content.FOOTER.PRIVACY_URL && content.FOOTER.TERMS && content.FOOTER.TERMS_URL && (
-              <div className={styles.footerLegal}>
-                <Link to={content.FOOTER.PRIVACY_URL} className={styles.footerLegalLink}>
-                  {content.FOOTER.PRIVACY_POLICY}
-                </Link>
-                <Link to={content.FOOTER.TERMS_URL} className={styles.footerLegalLink}>
-                  {content.FOOTER.TERMS}
-                </Link>
-              </div>
-            )}
-            <p className={styles.footerText}>
-              © {new Date().getFullYear()} Sysformer. {content.FOOTER.COPYRIGHT}
-            </p>
-          </div>
+          )}
         </div>
       </div>
     </footer>

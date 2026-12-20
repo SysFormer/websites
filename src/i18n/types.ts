@@ -13,7 +13,6 @@ export interface AgendaItem {
 }
 
 export interface ProcessStep {
-  image: string;
   title: string;
   description: string;
 }
@@ -21,19 +20,36 @@ export interface ProcessStep {
 export interface AutomationArea {
   title: string;
   description: string;
-  image: string;
 }
 
 export interface WhyChooseItem {
-  icon: string;
   title: string;
   description: string;
-  image: string;
 }
 
-export interface Problem {
-  image: string;
-  text: string;
+export type AudienceIcon = 'board' | 'code' | 'building';
+
+export interface CaseStudySection {
+  title: string;
+  paragraphs?: string[];
+  items?: string[];
+}
+
+export interface CaseStudy {
+  slug: string;
+  client: string;
+  logo?: string;
+  url?: string;
+  industry: string;
+  scope: string;
+  title: string;
+  /** One-liner used on cards and in the hero teaser */
+  summary: string;
+  intro: string;
+  sections: CaseStudySection[];
+  results: Array<{ number: string; label: string }>;
+  /** Matches Testimonial.author to show the client's quote on the case study page */
+  testimonialAuthor?: string;
 }
 
 export interface Testimonial {
@@ -63,9 +79,21 @@ export interface SiteContent {
   PROCESS_STEPS: ProcessStep[];
   AUTOMATION_AREAS: AutomationArea[];
   WHY_CHOOSE_ITEMS: WhyChooseItem[];
-  PROBLEMS: Problem[];
-  PROBLEMS_WDROZENIA: Problem[];
   TESTIMONIALS: Testimonial[];
+
+  CASE_STUDIES: CaseStudy[];
+
+  CASE_STUDY_PAGE: {
+    EYEBROW: string;
+    BACK: string;
+    CLIENT: string;
+    INDUSTRY: string;
+    SCOPE: string;
+    RESULTS: string;
+    CTA_TITLE: string;
+    CTA_DESCRIPTION: string;
+    NOT_FOUND: string;
+  };
 
   HOME_PAGE: {
     HERO: {
@@ -75,48 +103,41 @@ export interface SiteContent {
       SUBTITLE: string;
       BUTTON_PRIMARY: string;
       BUTTON_SECONDARY: string;
-      PROOF: string;
-    };
-    FEATURED_CASE: {
-      EMOJI: string;
-      TEXT: string;
-      DESCRIPTION: string;
-      LINK: string;
+      PROOF: string[];
+      FLOW: {
+        TAG: string;
+        TITLE: string;
+        STEPS: Array<{ label: string; tool: string }>;
+        RUNNING: string;
+        DONE: string;
+        FOOTER: string;
+      };
     };
     FOR_WHO: {
+      EYEBROW: string;
       TITLE: string;
       CARDS: Array<{
-        icon: string;
+        icon: AudienceIcon;
         title: string;
         description: string;
       }>;
     };
     WHY_US: {
+      EYEBROW: string;
       TITLE: string;
       CARDS: Array<{
-        icon: string;
         title: string;
         description: string;
       }>;
     };
-    CASE_STUDY: {
-      BADGE: string;
+    CASE_STUDIES: {
+      EYEBROW: string;
       TITLE: string;
-      INTRO: string;
-      WHAT_WE_DID: {
-        TITLE: string;
-        ITEMS: string[];
-      };
-      RESULTS: {
-        TITLE: string;
-        ITEMS: Array<{
-          number: string;
-          label: string;
-        }>;
-      };
+      READ_MORE: string;
       CTA: string;
     };
     NEWSLETTER: {
+      EYEBROW: string;
       TITLE: string;
       INTRO: string;
       BENEFITS: string[];
@@ -126,28 +147,24 @@ export interface SiteContent {
       DISCLAIMER: string;
     };
     SOLUTIONS: {
+      EYEBROW: string;
       TITLE: string;
       DESCRIPTION: string;
       SUBHEADING: string;
-      CARDS: {
-        TRAINING: {
-          TITLE: string;
-          DESCRIPTION: string;
-          LINK: string;
-          URL: string;
-        };
-        FLOWONE: {
-          TITLE: string;
-          DESCRIPTION: string;
-          LINK: string;
-          URL: string;
-        };
-      };
+      CARDS: Record<'TRAINING' | 'FLOWONE', {
+        TAG: string;
+        TITLE: string;
+        DESCRIPTION: string;
+        LINK: string;
+        URL: string;
+      }>;
     };
     TESTIMONIALS: {
+      EYEBROW: string;
       TITLE: string;
     };
     CONTACT: {
+      EYEBROW: string;
       TITLE: string;
       SUBTITLE: string;
       BENEFITS: string[];
@@ -162,6 +179,7 @@ export interface SiteContent {
   NAV: {
     TRAINING: string;
     IMPLEMENTATIONS: string;
+    CASE_STUDIES: string;
     TEAM: string;
     CONTACT: string;
     URLS: {

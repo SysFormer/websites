@@ -107,31 +107,26 @@ const en: SiteContent = {
 
   PROCESS_STEPS: [
     {
-      image: `${import.meta.env.BASE_URL}image/banner-audit.png`,
       title: "Audit and Analysis",
       description:
         "We diagnose current systems, identify processes for automation, and prioritize based on best ROI.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-migration.png`,
       title: "Data Migration",
       description:
         "Data transfer from existing systems to a unified platform - creating a single source of truth for your company data.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-automation.png`,
       title: "Process Automation",
       description:
         "Implementation of automation according to priorities – starting with actions bringing the most value added.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-improvement.png`,
       title: "Iterative Improvement",
       description:
         "Continuous system refinement based on feedback until it reaches full functionality meeting company needs.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-knowledge.png`,
       title: "Knowledge Transfer",
       description:
         "We train the team, explain operating mechanisms – you gain autonomy in system development.",
@@ -143,116 +138,50 @@ const en: SiteContent = {
       title: "Finance and Accounting",
       description:
         "Automatic tracking of costs and revenues from crypto wallets, fintechs (Revolut, Wise, Zen). Real-time asset value monitoring. Generating financial reports without manual work.",
-      image:
-        "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop",
     },
     {
       title: "HR Management",
       description:
         "Central employee database, automation of onboarding processes, leave and time tracking. All HR information in one place.",
-      image:
-        "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=600&fit=crop",
     },
     {
       title: "Document Workflow",
       description:
         "Automatic document circulation, electronic approval flows, intelligent archiving. No more lost documents or unclear status.",
-      image:
-        "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=600&fit=crop",
     },
     {
       title: "Reporting and Analytics",
       description:
         "Visualization of key business metrics, automated dashboards, alerts on significant events. Make decisions based on current data.",
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
     },
     {
       title: "Sales and Marketing Processes",
       description:
         "Automation of sales activities, CRM integration with other systems, tracking leads and conversions. Maximize sales team efficiency.",
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
     },
     {
       title: "Custom Integrations",
       description:
         "Every company is different – we can automate practically any repetitive process in your organization. Ask about possibilities!",
-      image:
-        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
     },
   ],
 
   WHY_CHOOSE_ITEMS: [
     {
-      icon: "💼",
       title: "Practical Experience",
       description: "we implement working systems that make life easier",
-      image: `${import.meta.env.BASE_URL}image/banner-experience.png`,
     },
     {
-      icon: "🎓",
       title: "Education",
       description: "we don't just implement, we teach",
-      image: `${import.meta.env.BASE_URL}image/banner-education.png`,
     },
     {
-      icon: "🚀",
       title: "Latest Technologies",
       description: "AI, Low-Code/No-Code",
-      image: `${import.meta.env.BASE_URL}image/banner-automation.png`,
     },
     {
-      icon: "🔄",
       title: "Iterative Approach",
       description: "system grows with the company",
-      image: `${import.meta.env.BASE_URL}image/banner-improvement.png`,
-    },
-  ],
-
-  PROBLEMS: [
-    {
-      image:
-        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop",
-      text: "Hunting for documents scattered across chats, emails, and multiple apps?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=600&fit=crop",
-      text: "Modern tools that sit underutilized because no one knows how to unlock their full potential?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop",
-      text: "Making AI work effectively for your team instead of just adding to the noise?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
-      text: "A fragmented tech stack where every department operates in its own silo?",
-    },
-  ],
-
-  PROBLEMS_WDROZENIA: [
-    {
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
-      text: "Your team loses hours manually rewriting data between systems?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
-      text: "Reports and summaries require tedious work in Excel every week?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&h=600&fit=crop",
-      text: "Lacking a single source of truth for company data?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop",
-      text: "Business processes are too slow and prone to human errors?",
     },
   ],
 
@@ -272,97 +201,136 @@ const en: SiteContent = {
     },
   ],
 
+  CASE_STUDIES: [
+    {
+      slug: "cookie3",
+      client: "Cookie3",
+      logo: `${import.meta.env.BASE_URL}image/clients/cookie3.svg`,
+      url: "https://www.cookie3.com/",
+      industry: "Web3 analytics",
+      scope: "Finance, Business Development, documentation",
+      title: "Cookie3 — automating finance and BD in Web3",
+      summary: "We automated finance and BD processes — from 5 systems down to 2, saving hundreds of hours annually.",
+      intro: "Cookie3 is a Web3 analytics platform helping blockchain projects understand their users.",
+      sections: [
+        {
+          title: "The challenge",
+          paragraphs: [
+            "Rapid growth meant chaos in processes — growing documentation, scattered systems, manual tasks eating up team time.",
+          ],
+        },
+        {
+          title: "What we did",
+          items: [
+            "Automated financial processes — from invoicing to reporting",
+            "Streamlined Business Development workflow",
+            "Organized documentation and information flow",
+            "Integrated systems: from 5 tools down to 2",
+          ],
+        },
+      ],
+      results: [
+        { number: "5 → 2", label: "systems" },
+        { number: "100+", label: "hours saved / month" },
+        { number: "1", label: "single source of truth" },
+      ],
+      testimonialAuthor: "Wojtek Mrówka",
+    },
+  ],
+
+  CASE_STUDY_PAGE: {
+    EYEBROW: "Case study",
+    BACK: "Back to home",
+    CLIENT: "Client",
+    INDUSTRY: "Industry",
+    SCOPE: "Scope",
+    RESULTS: "Results",
+    CTA_TITLE: "Want similar results?",
+    CTA_DESCRIPTION: "Book a free consultation — in 30 minutes we'll assess the automation potential in your company.",
+    NOT_FOUND: "We couldn't find that case study.",
+  },
+
   HOME_PAGE: {
     HERO: {
-      LABEL: "sysformer.com",
+      LABEL: "Sysformer · AI automation for business",
       TITLE: "Your team loses hours on repetitive tasks.",
       TITLE_HIGHLIGHT: "We automate that in weeks, not months.",
       SUBTITLE: "We help companies of 10-3000 people automate documentation, customer service, and back-office processes. Scalable approach — from a quick MVP in a few weeks to comprehensive enterprise implementations.",
       BUTTON_PRIMARY: "Free 30-min consultation",
-      BUTTON_SECONDARY: "AI for Business Newsletter →",
-      PROOF: "✓ No obligations · ✓ Walk away with a concrete plan · ✓ 100% free",
-    },
-    FEATURED_CASE: {
-      EMOJI: "🚀",
-      TEXT: "Cookie3 case study:",
-      DESCRIPTION: "We automated finance and BD processes — from 5 systems down to 2, saving hundreds of hours annually.",
-      LINK: "See details →",
+      BUTTON_SECONDARY: "AI for Business newsletter",
+      PROOF: ["No obligations", "Walk away with a concrete plan", "100% free"],
+      FLOW: {
+        TAG: "Example workflow",
+        TITLE: "Supplier invoice approval",
+        STEPS: [
+          { label: "Invoice lands in the inbox", tool: "E-mail" },
+          { label: "AI extracts data and line items", tool: "OCR + LLM" },
+          { label: "Matched against the purchase order", tool: "ERP" },
+          { label: "One-click approval", tool: "Slack" },
+          { label: "Posted and archived", tool: "Accounting" },
+        ],
+        RUNNING: "Running",
+        DONE: "Completed",
+        FOOTER: "No manual data re-entry",
+      },
     },
     FOR_WHO: {
+      EYEBROW: "Who it's for",
       TITLE: "Who is AI automation for?",
       CARDS: [
         {
-          icon: "👨‍💼",
+          icon: "board",
           title: "For executives looking to cut costs",
           description: "Your team is growing but the budget isn't? Automation lets you scale operations without proportional cost increases. Instead of hiring — automate.",
         },
         {
-          icon: "👨‍💻",
+          icon: "code",
           title: "For technical leaders",
           description: "You have ideas for automation but lack the hands to implement them? We join your team, transfer knowledge, and leave a solution you can maintain on your own.",
         },
         {
-          icon: "🏢",
+          icon: "building",
           title: "For companies of 10-3000 people",
           description: "Too big for manual processes, too small for your own AI team? We're an agile partner — no corporate overhead, with startup speed and enterprise experience.",
         },
       ],
     },
     WHY_US: {
-      TITLE: "Why sysformer.com?",
+      EYEBROW: "Why us",
+      TITLE: "Why Sysformer?",
       CARDS: [
         {
-          icon: "⚡",
           title: "Startup speed, enterprise experience",
           description: "Small, agile team = no corporate bureaucracy. From first meeting to working MVP in 6 weeks, not 6 months.",
         },
         {
-          icon: "💰",
           title: "Competitive pricing",
           description: "We don't have a 200-person overhead to cover. You pay for value, not office buildings and middle management.",
         },
         {
-          icon: "🔧",
           title: "Tech-agnostic",
           description: "GPT-4, Claude, Llama, custom models — we match technology to the problem, not the other way around. No vendor lock-in.",
         },
         {
-          icon: "🤝",
           title: "Partner, not vendor",
           description: "We transfer knowledge, document everything, train your team. After implementation, you're independent.",
         },
       ],
     },
-    CASE_STUDY: {
-      BADGE: "Case Study",
-      TITLE: "Cookie3 — automating finance and BD in Web3",
-      INTRO: "Cookie3 is a Web3 analytics platform helping blockchain projects understand their users. Rapid growth meant chaos in processes — growing documentation, scattered systems, manual tasks eating up team time.",
-      WHAT_WE_DID: {
-        TITLE: "What we did:",
-        ITEMS: [
-          "🔄 Automated financial processes — from invoicing to reporting",
-          "📊 Streamlined Business Development workflow",
-          "📁 Organized documentation and information flow",
-          "🔗 Integrated systems: from 5 tools down to 2",
-        ],
-      },
-      RESULTS: {
-        TITLE: "Results:",
-        ITEMS: [
-          { number: "5 → 2", label: "systems" },
-          { number: "100+", label: "hours saved / month" },
-          { number: "1", label: "single source of truth" },
-        ],
-      },
+    CASE_STUDIES: {
+      EYEBROW: "Case studies",
+      TITLE: "Results you can measure",
+      READ_MORE: "Read the case study",
       CTA: "Want similar results? Let's talk",
     },
     NEWSLETTER: {
-      TITLE: "🤖 AI for Business — weekly",
+      EYEBROW: "Newsletter",
+      TITLE: "AI for Business — weekly",
       INTRO: "A practical newsletter without buzzwords. Every week:",
       BENEFITS: [
-        "✓ AI tools worth knowing (we test them so you don't have to)",
-        "✓ Real-world case studies",
-        "✓ Actionable tips to implement starting Monday",
+        "AI tools worth knowing (we test them so you don't have to)",
+        "Real-world case studies",
+        "Actionable tips to implement starting Monday",
       ],
       COMMUNITY: "Join the community of AI leaders.",
       PLACEHOLDER: "Your business email",
@@ -370,17 +338,20 @@ const en: SiteContent = {
       DISCLAIMER: "Zero spam. Unsubscribe in one click.",
     },
     SOLUTIONS: {
-      TITLE: "Our Solutions",
+      EYEBROW: "Services",
+      TITLE: "Our solutions",
       DESCRIPTION: "We've been there too — and we found the answer in technology and smart automation. We dedicated time to analyzing tools, tested them in practice, and kept only those that genuinely simplify work. We organize processes, connect systems, introduce AI where it makes sense — effectively building a coherent, functioning work ecosystem. The result? Less chaos, faster decisions, and more time for key tasks.",
       SUBHEADING: "How can we help?",
       CARDS: {
         TRAINING: {
+          TAG: "Training program",
           TITLE: "Training",
           DESCRIPTION: "Comprehensive educational program on work optimization, automation, security & privacy, and AI",
           LINK: "Learn more",
           URL: "/training",
         },
         FLOWONE: {
+          TAG: "Implementation",
           TITLE: "FlowOne SYSTEM",
           DESCRIPTION: "Implementation of an advanced system for data management and business process automation using low-code tools.",
           LINK: "Learn more",
@@ -389,15 +360,17 @@ const en: SiteContent = {
       },
     },
     TESTIMONIALS: {
+      EYEBROW: "Testimonials",
       TITLE: "What our clients say",
     },
     CONTACT: {
+      EYEBROW: "Contact",
       TITLE: "Book a free consultation",
       SUBTITLE: "30 minutes, zero obligations. You'll walk away with:",
       BENEFITS: [
-        "✓ An assessment of automation potential in your company",
-        "✓ 2-3 concrete ideas for implementation",
-        "✓ An estimated timeline for execution",
+        "An assessment of automation potential in your company",
+        "2-3 concrete ideas for implementation",
+        "An estimated timeline for execution",
       ],
     },
     CTA: {
@@ -410,6 +383,7 @@ const en: SiteContent = {
   NAV: {
     TRAINING: "Training",
     IMPLEMENTATIONS: "Implementations",
+    CASE_STUDIES: "Case studies",
     TEAM: "Team",
     CONTACT: "Contact",
     URLS: {
@@ -522,11 +496,11 @@ const en: SiteContent = {
 
   NEWSLETTER_STATUS: {
     LOADING: "Subscribing...",
-    SUCCESS: "✓ Subscribed!",
+    SUCCESS: "Subscribed!",
     ERROR: "Error — please try again",
   },
 
-  MOBILE_CTA: "Free consultation →",
+  MOBILE_CTA: "Free consultation",
 };
 
 export default en;

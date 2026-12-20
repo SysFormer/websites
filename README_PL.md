@@ -1,203 +1,61 @@
-# SysFlow Landing Page - React + TypeScript + Vite
+# Sysformer / potega.ai — strona firmowa
 
-Nowoczesny landing page oparty na oficjalnej stronie SysFlow.one - software house specjalizujący się w automatyzacji, AI, bezpieczeństwie i systemach zarządzania danymi.
+Jedna baza kodu (React 18 + TypeScript + Vite), z której budują się dwie strony:
 
-## 🚀 Technologie
+| Wersja | Domena | Build |
+|---|---|---|
+| PL | potega.ai | `VITE_SITE=pl npm run build` |
+| EN | sysformer.com | `VITE_SITE=en npm run build` |
 
-- **React 18** - biblioteka UI
-- **TypeScript** - typowanie statyczne
-- **Vite** - szybkie narzędzie budowania
-- **CSS Modules** - modułowe style
-- **Yarn** - menedżer pakietów
-
-## 📁 Struktura Projektu
-
-```
-sysfow/
-├── src/
-│   ├── components/
-│   │   ├── home/               # Komponenty głównych sekcji
-│   │   │   ├── Hero.tsx         - Sekcja hero z nagłówkiem
-│   │   │   ├── Problems.tsx     - Problemy firm
-│   │   │   ├── Solutions.tsx    - Nasze rozwiązania
-│   │   │   ├── Training.tsx     - Szczegóły szkolenia
-│   │   │   ├── FlowOne.tsx      - System FlowOne
-│   │   │   ├── Team.tsx         - Zespół
-│   │   │   ├── WhyChoose.tsx    - Dlaczego wybrać
-│   │   │   ├── CTA.tsx          - Call to action
-│   │   │   └── Contact.tsx      - Kontakt
-│   │   ├── layout/             # Nawigacja i footer
-│   │   │   └── index.tsx
-│   │   └── shared/             # Współdzielone komponenty
-│   │       └── Icons.tsx
-│   ├── hooks/                  # Custom hooki
-│   │   ├── useRevealOnIntersect.ts
-│   │   └── useScrollToSection.ts
-│   ├── constants/              # Stałe i dane
-│   │   └── index.ts
-│   ├── styles/                 # Globalne style
-│   │   └── global.css
-│   ├── App.tsx                 # Główny komponent
-│   └── main.tsx                # Punkt wejścia
-├── public/                     # Pliki statyczne (favicon, media)
-│   ├── image/
-│   │   ├── logo.png            - favicon oraz znak firmowy
-│   │   ├── kurdziel.jpg
-│   │   └── ribeiro.jpg
-│   └── video/
-│       ├── hero.mp4
-│       └── video1.mp4
-├── index.html
-├── package.json
-├── tsconfig.json
-├── vite.config.ts
-└── README_PL.md
-```
-
-## 🛠 Instalacja
-
-### Wymagania
-- Node.js >= 16
-- Yarn >= 1.22
-
-### Kroki
-
-1. **Zainstaluj zależności:**
-```bash
-yarn install
-```
-
-2. **Uruchom serwer deweloperski:**
-```bash
-yarn dev
-```
-
-3. **Otwórz w przeglądarce:**
-```
-http://localhost:5173
-```
-
-## 📦 Dostępne Komendy
+## Uruchomienie
 
 ```bash
-# Uruchom serwer deweloperski
-yarn dev
-
-# Zbuduj projekt do produkcji
-yarn build
-
-# Sprawdź linting
-yarn lint
-
-# Podejrzyj build produkcyjny
-yarn preview
+npm ci
 ```
 
-## ✨ Funkcje
-
-- ✅ **Responsywny design** - działa na wszystkich urządzeniach
-- ✅ **TypeScript** - pełne typowanie
-- ✅ **CSS Modules** - izolowane style
-- ✅ **Custom Hooks** - useRevealOnIntersect, useScrollToSection
-- ✅ **Smooth scrolling** - płynne przewijanie między sekcjami
-- ✅ **Animacje** - eleganckie animacje przy scrollowaniu (Intersection Observer)
-- ✅ **SEO-friendly** - zoptymalizowana struktura HTML
-- ✅ **Fast Refresh** - natychmiastowe odświeżanie w trybie dev
-
-## 📱 Sekcje Strony
-
-1. **Hero** - główny nagłówek z CTA i nawigacją
-2. **Problems** - wyzwania i problemy firm
-3. **Solutions** - nasze rozwiązania i oferta SysFlow
-4. **Training** - szczegóły programu szkoleniowego
-   - 8 spotkań po 60 minut
-   - Cena: 12,000 PLN
-   - Pełna agenda z 9 modułami
-   - Funkcje wyróżniające
-5. **FlowOne** - system FlowOne do automatyzacji
-   - Cel wdrożenia
-   - 5-etapowy proces wdrożenia
-   - 6 obszarów automatyzacji
-6. **Team** - prezentacja zespołu SysFlow
-7. **WhyChoose** - dlaczego warto wybrać SysFlow + filozofia
-8. **CTA** - call to action z krokami do rozpoczęcia współpracy
-9. **Contact** - dane kontaktowe + stopka
-
-## 🎨 Customizacja
-
-### Kolory
-
-Edytuj zmienne CSS w `src/styles/global.css`:
-
-```css
-:root {
-  --primary-color: #2563eb;
-  --secondary-color: #1e40af;
-  --text-dark: #1f2937;
-  --text-gray: #6b7280;
-  --bg-light: #f9fafb;
-  --bg-white: #ffffff;
-}
+```bash
+npm run dev
 ```
 
-### Treści
+Język w trybie dev przełącza parametr `?lang=pl` lub `?lang=en` (zapisuje się w `localStorage`).
 
-Wszystkie stałe dane znajdują się w `src/constants/index.ts`:
-- Dane kontaktowe
-- Członkowie zespołu
-- Punkty agendy szkolenia
-- Obszary automatyzacji
-- i więcej...
+Pozostałe komendy: `npm run build`, `npm run lint`, `npm run preview`.
 
-### Czcionki
+## Deploy
 
-Używana czcionka: **Inter** (Google Fonts)
+Push na `main` uruchamia `.github/workflows/deploy.yml`: buduje obie wersje i wypycha je na
+`gh-pages` w repozytoriach `SysFormer/website-PL` i `SysFormer/website-EN`. Plik `CNAME`
+generuje się przy buildzie (`vite.config.ts`).
 
-Zmień w `index.html`:
-```html
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+## Struktura
+
+```
+src/
+├── components/
+│   ├── home/        sekcje stron (HeroFlow, CaseStudies, Testimonials, FlowOne, Training, Team…)
+│   ├── layout/      Navbar i Footer
+│   └── shared/      Icons, Reveal, PageHero, ContactCta, ThemeToggle
+├── constants/
+│   ├── pl.ts, en.ts cała treść strony w obu językach
+│   └── links.ts     adresy zewnętrzne (Calendly, newsletter)
+├── i18n/            typy treści i wykrywanie języka po domenie
+├── pages/           HomePage, SzkoleniePage, WdrozeniaPage, CaseStudyPage, strony prawne
+└── styles/global.css  system designu: tokeny, typografia, przyciski, animacje
 ```
 
-## 🔧 Dalszy Rozwój
+## Jak coś zmienić
 
-Możliwe rozszerzenia:
-- [ ] Formularz kontaktowy z walidacją
-- [ ] Integracja z API/CRM
-- [ ] Blog/aktualności
-- [ ] Galeria projektów
-- [ ] Testimonials/opinie klientów
-- [ ] Wersja wielojęzyczna (i18n)
-- [ ] Dark mode
-- [ ] Progressive Web App (PWA)
-- [ ] Animacje z Framer Motion
-- [ ] Testy jednostkowe (Vitest)
-- [ ] Testy E2E (Playwright/Cypress)
+- **Treści** — `src/constants/pl.ts` i `en.ts`. Kształt danych pilnuje `src/i18n/types.ts`,
+  więc brakujące tłumaczenie wyjdzie jako błąd kompilacji.
+- **Nowe case study** — dopisz obiekt do tablicy `CASE_STUDIES` w obu plikach z treścią.
+  Karta na stronie głównej i podstrona `/case-studies/<slug>` powstają automatycznie.
+- **Logo klienta** — plik do `public/image/clients/` i wpis w `CLIENTS` w
+  `src/components/home/TrustedBy.tsx`. Logotypy są renderowane jednym kolorem (filtr CSS),
+  więc najlepiej sprawdza się SVG lub PNG z przezroczystym tłem.
+- **Kolory i typografia** — zmienne CSS na górze `src/styles/global.css` (motyw ciemny i jasny).
+  Fonty (Bricolage Grotesque, Geist, Geist Mono) są hostowane lokalnie przez `@fontsource-variable`.
 
-## 📞 Kontakt
+## Kontakt
 
-- **Email:** contact@sysformer.com
-- **Tel:** +48 692 311 723
-
-## 📄 Licencja
-
-Projekt stworzony na podstawie strony [SysFormer.com](https://sysformer.com/)
-
-## 🤝 Contribucja
-
-1. Fork projektu
-2. Stwórz branch (`git checkout -b feature/AmazingFeature`)
-3. Commit zmiany (`git commit -m 'Add some AmazingFeature'`)
-4. Push do brancha (`git push origin feature/AmazingFeature`)
-5. Otwórz Pull Request
-
-## 📚 Dokumentacja
-
-- [React](https://react.dev/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev/)
-- [CSS Modules](https://github.com/css-modules/css-modules)
-
----
-
-**Zbudowano z ❤️ dla SysFlow**
-
+- contact@sysformer.com
+- +48 692 311 723

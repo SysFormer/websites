@@ -34,7 +34,6 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
     // Apply theme to document
     document.documentElement.setAttribute('data-theme', theme);
     localStorage.setItem('theme', theme);
-    console.log('Theme changed to:', theme); // Debug
   }, [theme]);
 
   const toggleTheme = () => {
