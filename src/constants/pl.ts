@@ -423,6 +423,7 @@ const pl: SiteContent = {
   },
 
   NAV: {
+    HOME: "Strona główna",
     TRAINING: "Szkolenie",
     IMPLEMENTATIONS: "Wdrożenia",
     CASE_STUDIES: "Case studies",

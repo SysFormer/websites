@@ -179,6 +179,7 @@ export interface SiteContent {
   };
 
   NAV: {
+    HOME: string;
     TRAINING: string;
     IMPLEMENTATIONS: string;
     CASE_STUDIES: string;
