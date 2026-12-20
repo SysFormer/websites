@@ -23,6 +23,12 @@ const CLIENTS: Client[] = [
     fullColor: true,
   },
   {
+    name: "Oxide",
+    logo: asset("image/clients/oxide.svg"),
+    url: "https://oxide.pl/",
+    height: 26,
+  },
+  {
     name: "Cookie3",
     logo: asset("image/clients/cookie3.svg"),
     url: "https://www.cookie3.com/",

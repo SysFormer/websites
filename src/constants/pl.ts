@@ -209,9 +209,9 @@ const pl: SiteContent = {
       industry: "Energia odnawialna",
       country: "Polska",
       scope: "Automatyzacje procesów, agenci AI, szkolenia, polityka AI, monitoring",
-      title: "Automatyzacje i agenci AI, którzy oddają zespołom tysiące godzin pracy",
-      summary: "Dla Columbus Energy automatyzujemy procesy, wdrażamy agentów AI i szkolimy zespoły — od zarządu po inżynierię. Efekt: tysiące godzin powtarzalnej pracy mniej.",
-      heroStat: { number: "Tysiące", label: "godzin pracy oszczędzonych dzięki automatyzacjom i agentom AI" },
+      title: "Automatyzacje i agenci AI, którzy oddają zespołom ponad 2000 godzin pracy",
+      summary: "Dla Columbus Energy automatyzujemy procesy, wdrażamy agentów AI i szkolimy zespoły — od zarządu po inżynierię. Efekt: ponad 2000 godzin powtarzalnej pracy mniej.",
+      heroStat: { number: "2000+", label: "godzin pracy oszczędzonych dzięki automatyzacjom i agentom AI" },
       results: [
         { number: "90", label: "pracowników pracuje z AI na co dzień" },
         { number: "4", label: "działy po dedykowanych szkoleniach: zarząd, dział prawny, księgowość, IT" },
@@ -253,7 +253,7 @@ const pl: SiteContent = {
       outcomes: {
         title: "Efekt",
         items: [
-          { lead: "Tysiące godzin pracy oszczędzone", text: "powtarzalne zadania przejęły automatyzacje i agenci AI" },
+          { lead: "Ponad 2000 godzin pracy oszczędzone", text: "powtarzalne zadania przejęły automatyzacje i agenci AI" },
           { lead: "AI w codziennej pracy", text: "90 pracowników korzysta z niego na co dzień, od zarządu po inżynierię" },
           { lead: "Samodzielne zespoły", text: "działy przechodzą od szkoleń do własnych codziennych workflowów, zaczynając od księgowości" },
           { lead: "Jasne zasady", text: "polityka korzystania z AI uzgodniona z kierownictwem IT" },

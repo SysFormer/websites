@@ -26,18 +26,18 @@
   --ink-2: #555a56;
   --ink-3: #868c88;
 
-  /* Sky is the brand block colour; it always carries near-black text.
+  /* Green is the brand block colour; it always carries near-black text.
      --tint is the flat version for small marks, --block-bg the soft gradient for large blocks. */
-  --tint: #bcdaf5;
+  --tint: #b9f5d3;
   --on-tint: #0b0b0b;
-  --block-bg: radial-gradient(70% 90% at 12% 0%, rgba(255, 255, 255, 0.7) 0%, transparent 60%),
-    radial-gradient(55% 70% at 92% 18%, rgba(255, 255, 255, 0.4) 0%, transparent 62%),
-    linear-gradient(175deg, #a3cbf0 0%, #c4def6 55%, #e3effa 100%);
-  --portrait-bg: radial-gradient(90% 60% at 22% 8%, rgba(255, 255, 255, 0.75) 0%, transparent 62%),
-    radial-gradient(70% 50% at 88% 30%, rgba(255, 255, 255, 0.45) 0%, transparent 60%),
-    linear-gradient(180deg, #9cc6ee 0%, #c3ddf5 52%, #e9f3fb 100%);
-  --accent: #1763c6;
-  --accent-soft: #eaf3fd;
+  --block-bg: radial-gradient(70% 90% at 12% 0%, rgba(255, 255, 255, 0.65) 0%, transparent 60%),
+    radial-gradient(55% 70% at 92% 18%, rgba(255, 255, 255, 0.35) 0%, transparent 62%),
+    linear-gradient(175deg, #9bdfbd 0%, #c0efd6 55%, #e3f8ec 100%);
+  --portrait-bg: radial-gradient(90% 60% at 22% 8%, rgba(255, 255, 255, 0.7) 0%, transparent 62%),
+    radial-gradient(70% 50% at 88% 30%, rgba(255, 255, 255, 0.4) 0%, transparent 60%),
+    linear-gradient(180deg, #8fd8b4 0%, #bdeed3 52%, #e6f9ee 100%);
+  --accent: #0b8a4c;
+  --accent-soft: #e9fbf1;
 
   --btn-bg: #0b0b0b;
   --btn-fg: #ffffff;
@@ -60,14 +60,14 @@
   --ink-2: #aab1ac;
   --ink-3: #727a75;
 
-  --tint: #b7d8f6;
+  --tint: #b9f5d3;
   --on-tint: #0b0b0b;
-  --accent: #b7d8f6;
-  --accent-soft: rgba(183, 216, 246, 0.12);
+  --accent: #b9f5d3;
+  --accent-soft: rgba(185, 245, 211, 0.12);
 
-  --btn-bg: #b7d8f6;
+  --btn-bg: #b9f5d3;
   --btn-fg: #0b0b0b;
-  --btn-bg-hover: #d5e9fb;
+  --btn-bg-hover: #d6fae5;
 
   --logo-filter: brightness(0) invert(1);
   --shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8);
@@ -205,7 +205,7 @@ p {
   color: var(--ink-3);
 }
 
-/* Numbered sky-tint dot, used for steps and indexed lists */
+/* Numbered tint dot, used for steps and indexed lists */
 .num {
   display: grid;
   place-items: center;
@@ -271,7 +271,7 @@ p {
   border-color: var(--ink);
 }
 
-/* On a sky block */
+/* On a tinted block */
 .btn--ink {
   background: var(--on-tint);
   color: #ffffff;

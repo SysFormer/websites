@@ -6,6 +6,10 @@ import { ArrowRightIcon } from "../shared/Icons";
 import { Reveal } from "../shared/Reveal";
 import styles from "./CaseStudies.module.css";
 
+/** Words ("Thousands") and long figures ("2000+") need a smaller size to fit the tile */
+const statSize = (value: string, word: string, long: string) =>
+  !/\d/.test(value) ? word : value.length >= 5 ? long : "";
+
 export const CaseStudies: React.FC = () => {
   const { content } = useContent();
   const copy = content.HOME_PAGE.CASE_STUDIES;
@@ -22,7 +26,7 @@ export const CaseStudies: React.FC = () => {
           {content.CASE_STUDIES.map((study) => (
             <Reveal as="article" key={study.slug} className={styles.card}>
               <Link to={`/${CASE_STUDIES_PATH}/${study.slug}`} className={styles.stat}>
-                <span className={/\d/.test(study.heroStat.number) ? styles.statNumber : `${styles.statNumber} ${styles.statWord}`}>
+                <span className={`${styles.statNumber} ${statSize(study.heroStat.number, styles.statWord, styles.statLong)}`}>
                   {study.heroStat.number}
                 </span>
                 <span className={styles.statLabel}>{study.heroStat.label}</span>

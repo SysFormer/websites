@@ -209,9 +209,9 @@ const en: SiteContent = {
       industry: "Renewable energy",
       country: "Poland",
       scope: "Process automation, AI agents, training, AI policy, monitoring",
-      title: "Automations and AI agents that give teams back thousands of working hours",
-      summary: "For Columbus Energy we automate processes, deploy AI agents and train teams, from the management board to engineering. The result: thousands of hours of repetitive work taken off people's desks.",
-      heroStat: { number: "Thousands", label: "of working hours saved by automations and AI agents" },
+      title: "Automations and AI agents that give teams back over 2,000 working hours",
+      summary: "For Columbus Energy we automate processes, deploy AI agents and train teams, from the management board to engineering. The result: over 2,000 hours of repetitive work taken off people's desks.",
+      heroStat: { number: "2000+", label: "working hours saved by automations and AI agents" },
       results: [
         { number: "90", label: "employees working with AI every day" },
         { number: "4", label: "departments with dedicated training: management, legal, accounting, IT" },
@@ -253,7 +253,7 @@ const en: SiteContent = {
       outcomes: {
         title: "Results",
         items: [
-          { lead: "Thousands of working hours saved", text: "automations and AI agents took over repetitive tasks" },
+          { lead: "Over 2,000 working hours saved", text: "automations and AI agents took over repetitive tasks" },
           { lead: "AI in daily work", text: "90 employees use it every day, from the management board to engineering" },
           { lead: "Self-sufficient teams", text: "departments move from training to their own daily workflows, starting with accounting" },
           { lead: "Clear rules", text: "an AI usage policy agreed with IT leadership" },

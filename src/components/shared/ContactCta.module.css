@@ -1,4 +1,4 @@
-/* Full-bleed sky band that closes every page */
+/* Full-bleed green band that closes every page */
 .section {
   padding: clamp(3.5rem, 8vw, 6.5rem) 0;
   background: var(--block-bg);

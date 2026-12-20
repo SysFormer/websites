@@ -71,6 +71,10 @@
   letter-spacing: -0.05em;
 }
 
+.heroStatLong {
+  font-size: clamp(5rem, 17vw, 12rem);
+}
+
 .heroStatLabel {
   font-size: clamp(1.1rem, 1.8vw, 1.4rem);
   font-weight: 600;
