@@ -29,6 +29,9 @@
   /* Mint is the brand block colour; it always carries near-black text */
   --mint: #b9f5d3;
   --on-mint: #0b0b0b;
+  --portrait-bg: radial-gradient(90% 60% at 22% 8%, rgba(255, 255, 255, 0.75) 0%, transparent 62%),
+    radial-gradient(70% 50% at 88% 30%, rgba(255, 255, 255, 0.45) 0%, transparent 60%),
+    linear-gradient(180deg, #9cc6ee 0%, #c3ddf5 52%, #e9f3fb 100%);
   --accent: #0b8a4c;
   --accent-soft: #e9fbf1;
 

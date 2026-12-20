@@ -10,14 +10,14 @@
   align-content: start;
 }
 
-/* Portraits are background-free cut-outs, so every person sits on the same mint backdrop */
+/* Portraits are background-free cut-outs, so every person sits on the same soft sky backdrop */
 .photo {
   width: 100%;
   aspect-ratio: 4 / 5;
   margin-bottom: 0.9rem;
   object-fit: cover;
   object-position: center top;
-  background: var(--mint);
+  background: var(--portrait-bg);
 }
 
 .member h3 {
