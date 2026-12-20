@@ -1,16 +1,12 @@
 import React from "react";
 import { useContent } from "@hooks/useContent";
-import { useLanguage } from "../../i18n/context";
-import { CheckIcon } from "../shared/Icons";
+import { CALENDLY_URL } from "../../constants/links";
+import { ArrowRightIcon, CheckIcon } from "../shared/Icons";
 import { Reveal } from "../shared/Reveal";
 import styles from "./Training.module.css";
 
-const NUMBER_LOCALE = { pl: "pl-PL", en: "en-US" } as const;
-const CURRENCY = "PLN";
-
 export const Training: React.FC = () => {
   const { content } = useContent();
-  const { locale } = useLanguage();
   const copy = content.TRAINING_COMPONENT;
 
   return (
@@ -34,12 +30,13 @@ export const Training: React.FC = () => {
             </ul>
           </div>
 
-          <Reveal className={styles.priceBox}>
-            <p className={styles.priceLabel}>{copy.PRICE.TITLE}</p>
-            <p className={styles.price}>
-              {copy.PRICE.VALUE.toLocaleString(NUMBER_LOCALE[locale])} <span>{CURRENCY}</span>
-            </p>
-            <p className={styles.priceNote}>{copy.PRICE.NOTE}</p>
+          <Reveal className={styles.bookBox}>
+            <h3>{copy.BOOK.TITLE}</h3>
+            <p>{copy.BOOK.DESCRIPTION}</p>
+            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn--ink">
+              {copy.BOOK.BUTTON}
+              <ArrowRightIcon />
+            </a>
           </Reveal>
         </div>
       </section>

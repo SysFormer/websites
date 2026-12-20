@@ -32,7 +32,7 @@ generuje się przy buildzie (`vite.config.ts`).
 ```
 src/
 ├── components/
-│   ├── home/        sekcje stron (CaseStudies, Testimonials, FlowOne, Training, Team…)
+│   ├── home/        sekcje stron (CaseStudies, Testimonials, ImplementationProcess, Deliverables, Training, Team…)
 │   ├── layout/      Navbar i Footer
 │   └── shared/      Icons, Reveal, PageHero, ContactCta, ThemeToggle
 ├── constants/
@@ -63,5 +63,5 @@ src/
 
 ## Kontakt
 
-- contact@sysformer.com
+- kontakt@sysformer.com
 - +48 692 311 723

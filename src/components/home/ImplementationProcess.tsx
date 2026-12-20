@@ -1,30 +1,15 @@
 import React from "react";
 import { useContent } from "../../hooks/useContent";
 import { Reveal } from "../shared/Reveal";
-import styles from "./FlowOne.module.css";
+import styles from "./ImplementationProcess.module.css";
 
-export const FlowOne: React.FC = () => {
+export const ImplementationProcess: React.FC = () => {
   const { content } = useContent();
-  const copy = content.FLOW_ONE_COMPONENT;
+  const copy = content.IMPLEMENTATION;
 
   return (
     <>
-      <section id="flowone" className="section">
-        <div className={`container ${styles.intro}`}>
-          <div className="section-head">
-            <h2 className="section-title">{copy.TITLE}</h2>
-            <p className="section-lead">{copy.DESCRIPTION}</p>
-          </div>
-
-          <Reveal className={styles.goal}>
-            <h3>{copy.GOAL.TITLE}</h3>
-            <p>{copy.GOAL.DESCRIPTION}</p>
-            <p className={styles.billing}>{copy.GOAL.BILLING}</p>
-          </Reveal>
-        </div>
-      </section>
-
-      <section className="section section--sunken">
+      <section id="proces" className="section section--sunken">
         <div className={`container ${styles.process}`}>
           <h2 className={`section-title ${styles.processTitle}`}>{copy.PROCESS_TITLE}</h2>
           <ol className={styles.steps}>

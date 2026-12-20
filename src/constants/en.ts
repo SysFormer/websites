@@ -2,15 +2,13 @@ import type { SiteContent } from '../i18n/types';
 
 const en: SiteContent = {
   CONTACT: {
-    email: "contact@sysformer.com",
+    email: "kontakt@sysformer.com",
     phone: "+48 692 311 723",
     phoneLink: "tel:+48692311723",
-    emailLink: "mailto:contact@sysformer.com",
-    address: "Warsaw, Poland",
+    emailLink: "mailto:kontakt@sysformer.com",
+    address: "Kraków, Poland",
     linkedin: "https://www.linkedin.com/company/sysflow-one",
   },
-
-  TRAINING_PRICE: 12000,
 
   TEAM_MEMBERS: [
     {
@@ -196,7 +194,7 @@ const en: SiteContent = {
     {
       content: "I would like to thank you for the opportunity to work with you. You have tremendous knowledge, which I deeply admire. The way you handle everything and automate it is just amazing! I really appreciate that you had the patience and explained everything so we could understand as much as possible ourselves and develop these systems independently, which got me a bit hooked on automations. I hope we will have the opportunity to work together again in the future!",
       author: "Krystian Czarnecki",
-      role: "FP&A Analyst",
+      role: "FP&A Analyst, Cookie3",
       image: `${import.meta.env.BASE_URL}image/krystian-czarnecki-photo.jpeg`,
     },
   ],
@@ -209,13 +207,14 @@ const en: SiteContent = {
       industry: "Renewable energy",
       country: "Poland",
       scope: "Process automation, AI agents, training, AI policy, monitoring",
-      title: "Automations and AI agents that give teams back over 2,000 working hours",
-      summary: "For Columbus Energy we automate processes, deploy AI agents and train teams, from the management board to engineering. The result: over 2,000 hours of repetitive work taken off people's desks.",
-      heroStat: { number: "2000+", label: "working hours saved by automations and AI agents" },
+      title: "Dozens of automations and AI agents that save over 2,000 working hours a month",
+      summary: "For Columbus Energy we automate processes, deploy AI agents and train teams, from the management board to engineering. The result: over 2,000 hours of repetitive work taken off people's desks every month.",
+      heroStat: { number: "2000+", label: "working hours saved every month by automations and AI agents" },
       results: [
+        { number: "600", label: "hours a month saved by the CRM optimization alone" },
+        { number: "Dozens", label: "of automations in production" },
         { number: "90", label: "employees working with AI every day" },
         { number: "4", label: "departments with dedicated training: management, legal, accounting, IT" },
-        { number: "17", label: "people in the IT team trained to work with AI in engineering" },
       ],
       sections: [
         {
@@ -230,7 +229,7 @@ const en: SiteContent = {
         items: [
           {
             title: "Process automation",
-            description: "We mapped how each team works and automated the repetitive tasks that took the most time.",
+            description: "We mapped how each team works and put dozens of automations of repetitive tasks into production. The CRM optimization alone saves 600 working hours a month.",
           },
           {
             title: "AI agents",
@@ -238,7 +237,7 @@ const en: SiteContent = {
           },
           {
             title: "Role-based training",
-            description: "Separate sessions for management, legal, accounting and the IT team (developers, PMs, QA, data engineers), each built around that team's real work.",
+            description: "Separate sessions for management, legal, accounting and the 17-person IT team (developers, PMs, QA, data engineers), each built around that team's real work.",
           },
           {
             title: "Clear rules",
@@ -253,7 +252,7 @@ const en: SiteContent = {
       outcomes: {
         title: "Results",
         items: [
-          { lead: "Over 2,000 working hours saved", text: "automations and AI agents took over repetitive tasks" },
+          { lead: "Over 2,000 working hours saved every month", text: "dozens of automations and AI agents took over repetitive tasks" },
           { lead: "AI in daily work", text: "90 employees use it every day, from the management board to engineering" },
           { lead: "Self-sufficient teams", text: "departments move from training to their own daily workflows, starting with accounting" },
           { lead: "Clear rules", text: "an AI usage policy agreed with IT leadership" },
@@ -318,13 +317,13 @@ const en: SiteContent = {
 
   HOME_PAGE: {
     HERO: {
-      LABEL: "Sysformer · AI automation for business",
+      LABEL: "AI automation for business",
       TITLE: "Your team loses hours on repetitive tasks.",
       TITLE_HIGHLIGHT: "We automate that in weeks, not months.",
       SUBTITLE: "We help companies of 10-3000 people automate documentation, customer service, and back-office processes. Scalable approach — from a quick MVP in a few weeks to comprehensive enterprise implementations.",
       BUTTON_PRIMARY: "Free 30-min consultation",
       BUTTON_SECONDARY: "AI for Business newsletter",
-      PROOF: ["No obligations", "Walk away with a concrete plan", "100% free"],
+      PROOF: ["2000+ hours saved every month at Columbus Energy", "100+ hours a month at Cookie3", "Dozens of automations in production"],
     },
     FOR_WHO: {
       EYEBROW: "Who it's for",
@@ -389,28 +388,6 @@ const en: SiteContent = {
       BUTTON: "Subscribe for free",
       DISCLAIMER: "Zero spam. Unsubscribe in one click.",
     },
-    SOLUTIONS: {
-      EYEBROW: "Services",
-      TITLE: "Our solutions",
-      DESCRIPTION: "We've been there too — and we found the answer in technology and smart automation. We dedicated time to analyzing tools, tested them in practice, and kept only those that genuinely simplify work. We organize processes, connect systems, introduce AI where it makes sense — effectively building a coherent, functioning work ecosystem. The result? Less chaos, faster decisions, and more time for key tasks.",
-      SUBHEADING: "How can we help?",
-      CARDS: {
-        TRAINING: {
-          TAG: "Training program",
-          TITLE: "Training",
-          DESCRIPTION: "Comprehensive educational program on work optimization, automation, security & privacy, and AI",
-          LINK: "Learn more",
-          URL: "/training",
-        },
-        FLOWONE: {
-          TAG: "Implementation",
-          TITLE: "FlowOne SYSTEM",
-          DESCRIPTION: "Implementation of an advanced system for data management and business process automation using low-code tools.",
-          LINK: "Learn more",
-          URL: "/implementations",
-        },
-      },
-    },
     TESTIMONIALS: {
       EYEBROW: "Testimonials",
       TITLE: "What our clients say",
@@ -461,7 +438,7 @@ const en: SiteContent = {
 
   IMPLEMENTATIONS_PAGE: {
     HERO: {
-      LABEL: "Sysformer / FlowOne",
+      LABEL: "Sysformer / Implementations",
       TITLE: "Automation and Data Management Systems",
       SUBTITLE: "Comprehensive implementation of automation systems. From audit, through data migration, to full automation of processes in your company.",
       BUTTON_PRIMARY: "Book a Meeting",
@@ -478,18 +455,45 @@ const en: SiteContent = {
     TITLE: "Does your company struggle with...",
   },
 
-  FLOW_ONE_COMPONENT: {
-    TITLE: "FlowOne SYSTEM: Intelligent Data Center",
-    DESCRIPTION: "FlowOne SYSTEM is a comprehensive solution that centralizes data from all company systems and automates key processes. We use AI technologies and Low-Code/No-Code platforms to deliver a system perfectly tailored to your company.",
-    GOAL: {
-      TITLE: "Implementation Goal",
-      DESCRIPTION: "Streamlining work by automating repetitive tasks and centralizing data in one intuitive system. No more jumping between dozens of applications – everything in one place.",
-      BILLING: "Billing model: FTE/success fee",
-    },
-    PROCESS_TITLE: "FlowOne SYSTEM Implementation Process",
+  DELIVERABLES: {
+    EYEBROW: "Services",
+    TITLE: "What we deliver",
+    LEAD: "Every engagement is built from the same six parts, in the proportions your company needs.",
+    ITEMS: [
+      {
+        title: "AI agents",
+        description: "Text and voice agents that take over repetitive tasks and work inside your systems, not next to them.",
+      },
+      {
+        title: "Monitoring",
+        description: "Every automation and agent is monitored: you can see it is running and you know right away when something needs attention.",
+      },
+      {
+        title: "A new way of working",
+        description: "Role-based training and hands-on work with teams, so AI becomes a daily habit and doesn't stay on slides.",
+      },
+      {
+        title: "Security",
+        description: "An AI usage policy, managed access and clear rules for working with company data.",
+      },
+      {
+        title: "Optimization",
+        description: "We tidy up and speed up the processes you already run. Optimizing a CRM alone saves one client 600 working hours a month.",
+      },
+      {
+        title: "MCP servers",
+        description: "We build MCP servers that connect AI models to your systems and data, so agents get safe, controlled access.",
+      },
+    ],
+    LINK_IMPLEMENTATIONS: "See how we implement",
+    LINK_TRAINING: "Training for teams",
+  },
+
+  IMPLEMENTATION: {
+    PROCESS_TITLE: "Implementation process",
     AREAS: {
-      TITLE: "Sample Automation Areas",
-      SUBTITLE: "FlowOne SYSTEM can be adapted to almost any business process. Here are the most frequently automated areas:",
+      TITLE: "Sample automation areas",
+      SUBTITLE: "Automation can be adapted to almost any business process. These are the areas we automate most often:",
     },
   },
 
@@ -505,10 +509,10 @@ const en: SiteContent = {
     TITLE: "Training: Transform How Your Team Works",
     DESCRIPTION: "Our comprehensive training consists of 8 meetings that will equip your team with practical knowledge and tools for immediate application. Each meeting lasts 60 minutes and ends with concrete implementation tips. The goal is a significant effect after each meeting.",
     FEATURES_TITLE: "What distinguishes our training?",
-    PRICE: {
-      TITLE: "Cost",
-      VALUE: 12000,
-      NOTE: "Some presented applications are paid – the decision to purchase them belongs to the participants.",
+    BOOK: {
+      TITLE: "We shape the program around your team",
+      DESCRIPTION: "In a 30-minute call we agree who we train and on what. You leave with a ready training plan.",
+      BUTTON: "Book a meeting",
     },
     AGENDA: {
       TITLE: "Training Agenda",

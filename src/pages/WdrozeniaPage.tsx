@@ -1,6 +1,7 @@
 import React from "react";
 import { Navbar, Footer } from "@components/layout";
-import { FlowOne } from "@components/home/FlowOne";
+import { Deliverables } from "@components/home/Deliverables";
+import { ImplementationProcess } from "@components/home/ImplementationProcess";
 import { WhyChoose } from "@components/home/WhyChoose";
 import { Team } from "@components/home/Team";
 import { PageHero } from "@components/shared/PageHero";
@@ -22,12 +23,13 @@ export const WdrozeniaPage: React.FC = () => {
             {HERO.BUTTON_PRIMARY}
             <ArrowRightIcon />
           </a>
-          <a href="#flowone" className="btn btn--ghost">
+          <a href="#proces" className="btn btn--ghost">
             {HERO.BUTTON_SECONDARY}
           </a>
         </PageHero>
 
-        <FlowOne />
+        <Deliverables />
+        <ImplementationProcess />
         <WhyChoose />
         <Team />
 

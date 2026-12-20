@@ -7,10 +7,10 @@ const site = process.env.VITE_SITE || 'pl'
 const siteConfig = {
   pl: {
     lang: 'pl',
-    title: 'potega.ai — Automatyzacja AI dla firm | Szybko, bez korporacyjnych procesów',
+    title: 'Sysformer — Automatyzacja AI dla firm | Szybko, bez korporacyjnych procesów',
     description: 'Automatyzujemy procesy biznesowe z AI dla firm 10-3000 osób. Od audytu do wdrożenia w 6 tygodni. Bezpłatna konsultacja.',
     ogUrl: 'https://potega.ai',
-    ogTitle: 'potega.ai — Automatyzacja AI dla firm',
+    ogTitle: 'Sysformer — Automatyzacja AI dla firm',
     ogDescription: 'Twój zespół traci godziny na powtarzalne zadania. Automatyzujemy to w tygodnie, nie miesiące.',
     gaId: 'G-V6SYQC92S5',
     cname: 'potega.ai',

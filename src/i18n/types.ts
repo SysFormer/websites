@@ -89,7 +89,6 @@ export interface SiteContent {
     linkedin: string;
   };
 
-  TRAINING_PRICE: number;
 
   TEAM_MEMBERS: TeamMember[];
   TRAINING_FEATURES: string[];
@@ -156,19 +155,6 @@ export interface SiteContent {
       BUTTON: string;
       DISCLAIMER: string;
     };
-    SOLUTIONS: {
-      EYEBROW: string;
-      TITLE: string;
-      DESCRIPTION: string;
-      SUBHEADING: string;
-      CARDS: Record<'TRAINING' | 'FLOWONE', {
-        TAG: string;
-        TITLE: string;
-        DESCRIPTION: string;
-        LINK: string;
-        URL: string;
-      }>;
-    };
     TESTIMONIALS: {
       EYEBROW: string;
       TITLE: string;
@@ -232,14 +218,16 @@ export interface SiteContent {
     TITLE: string;
   };
 
-  FLOW_ONE_COMPONENT: {
+  DELIVERABLES: {
+    EYEBROW: string;
     TITLE: string;
-    DESCRIPTION: string;
-    GOAL: {
-      TITLE: string;
-      DESCRIPTION: string;
-      BILLING: string;
-    };
+    LEAD: string;
+    ITEMS: Array<{ title: string; description: string }>;
+    LINK_IMPLEMENTATIONS: string;
+    LINK_TRAINING: string;
+  };
+
+  IMPLEMENTATION: {
     PROCESS_TITLE: string;
     AREAS: {
       TITLE: string;
@@ -259,10 +247,10 @@ export interface SiteContent {
     TITLE: string;
     DESCRIPTION: string;
     FEATURES_TITLE: string;
-    PRICE: {
+    BOOK: {
       TITLE: string;
-      VALUE: number;
-      NOTE: string;
+      DESCRIPTION: string;
+      BUTTON: string;
     };
     AGENDA: {
       TITLE: string;

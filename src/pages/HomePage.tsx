@@ -1,15 +1,14 @@
 import React from "react";
-import { Link } from "react-router-dom";
 import { Navbar, Footer } from "@components/layout";
 import { TrustedBy } from "@components/home/TrustedBy";
 import { CaseStudies } from "@components/home/CaseStudies";
+import { Deliverables } from "@components/home/Deliverables";
 import { Testimonials } from "@components/home/Testimonials";
 import { Newsletter } from "@components/home/Newsletter";
 import { ContactCta } from "@components/shared/ContactCta";
 import { Reveal } from "@components/shared/Reveal";
 import {
   ArrowRightIcon,
-  ArrowUpRightIcon,
   BoardIcon,
   BuildingIcon,
   CheckIcon,
@@ -28,7 +27,7 @@ const AUDIENCE_ICONS: Record<AudienceIcon, React.FC> = {
 
 export const HomePage: React.FC = () => {
   const { content } = useContent();
-  const { HERO, FOR_WHO, WHY_US, SOLUTIONS, CONTACT, CTA } = content.HOME_PAGE;
+  const { HERO, FOR_WHO, WHY_US, CONTACT, CTA } = content.HOME_PAGE;
 
   return (
     <>
@@ -114,37 +113,7 @@ export const HomePage: React.FC = () => {
           </div>
         </section>
 
-        {/* OFERTA */}
-        <section id="oferta" className="section">
-          <div className="container">
-            <div className={styles.solutionsHead}>
-              <div className="section-head">
-                <p className="eyebrow">{SOLUTIONS.EYEBROW}</p>
-                <h2 className="section-title">{SOLUTIONS.TITLE}</h2>
-              </div>
-              <p className={styles.solutionsLead}>{SOLUTIONS.DESCRIPTION}</p>
-            </div>
-
-            <h3 className={styles.solutionsSubheading}>{SOLUTIONS.SUBHEADING}</h3>
-            <div className={styles.solutionsGrid}>
-              {[SOLUTIONS.CARDS.TRAINING, SOLUTIONS.CARDS.FLOWONE].map((card, index) => (
-                <Reveal key={card.URL} delay={index * 90}>
-                  <Link to={card.URL} className={styles.solutionCard}>
-                    <span className={styles.solutionTop}>
-                      <span className={styles.solutionTag}>{card.TAG}</span>
-                      <span className={styles.solutionArrow}>
-                        <ArrowUpRightIcon size={20} />
-                      </span>
-                    </span>
-                    <span className={styles.solutionTitle}>{card.TITLE}</span>
-                    <span className={styles.solutionDescription}>{card.DESCRIPTION}</span>
-                    <span className={styles.solutionLink}>{card.LINK}</span>
-                  </Link>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
+        <Deliverables withLinks />
 
         <Newsletter />
 

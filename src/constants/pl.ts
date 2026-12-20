@@ -2,15 +2,13 @@ import type { SiteContent } from '../i18n/types';
 
 const pl: SiteContent = {
   CONTACT: {
-    email: "contact@sysformer.com",
+    email: "kontakt@sysformer.com",
     phone: "+48 692 311 723",
     phoneLink: "tel:+48692311723",
-    emailLink: "mailto:contact@sysformer.com",
-    address: "Warszawa, Polska",
+    emailLink: "mailto:kontakt@sysformer.com",
+    address: "Kraków, Polska",
     linkedin: "https://www.linkedin.com/company/sysflow-one",
   },
-
-  TRAINING_PRICE: 12000,
 
   TEAM_MEMBERS: [
     {
@@ -196,7 +194,7 @@ const pl: SiteContent = {
     {
       content: "Chciałbym podziękować za możliwość współpracy z wami. Macie ogromną wiedzę, za co niesamowicie was podziwiam. To jak wszystko potraficie ogarnąć i zautomatyzować to jest szok! Naprawdę doceniam, że mieliście cierpliwość i tłumaczyliście wszystko tak, żebyśmy jak najwięcej rozumieli sami i mogli rozwijać te systemy samodzielnie, przez co zaraziliście mnie trochę automatyzacjami. Mam nadzieję, że w przyszłości będziemy mieli okazję ponownie współpracować!",
       author: "Krystian Czarnecki",
-      role: "FP&A Analyst",
+      role: "FP&A Analyst, Cookie3",
       image: `${import.meta.env.BASE_URL}image/krystian-czarnecki-photo.jpeg`,
     },
   ],
@@ -209,13 +207,14 @@ const pl: SiteContent = {
       industry: "Energia odnawialna",
       country: "Polska",
       scope: "Automatyzacje procesów, agenci AI, szkolenia, polityka AI, monitoring",
-      title: "Automatyzacje i agenci AI, którzy oddają zespołom ponad 2000 godzin pracy",
-      summary: "Dla Columbus Energy automatyzujemy procesy, wdrażamy agentów AI i szkolimy zespoły — od zarządu po inżynierię. Efekt: ponad 2000 godzin powtarzalnej pracy mniej.",
-      heroStat: { number: "2000+", label: "godzin pracy oszczędzonych dzięki automatyzacjom i agentom AI" },
+      title: "Dziesiątki automatyzacji i agenci AI, którzy oszczędzają ponad 2000 godzin pracy miesięcznie",
+      summary: "Dla Columbus Energy automatyzujemy procesy, wdrażamy agentów AI i szkolimy zespoły — od zarządu po inżynierię. Efekt: ponad 2000 godzin powtarzalnej pracy mniej każdego miesiąca.",
+      heroStat: { number: "2000+", label: "godzin pracy oszczędzanych miesięcznie dzięki automatyzacjom i agentom AI" },
       results: [
+        { number: "600", label: "godzin miesięcznie oszczędza sama optymalizacja CRM-u" },
+        { number: "Dziesiątki", label: "wdrożonych automatyzacji" },
         { number: "90", label: "pracowników pracuje z AI na co dzień" },
         { number: "4", label: "działy po dedykowanych szkoleniach: zarząd, dział prawny, księgowość, IT" },
-        { number: "17", label: "osób w zespole IT przeszkolonych z pracy z AI w inżynierii" },
       ],
       sections: [
         {
@@ -230,7 +229,7 @@ const pl: SiteContent = {
         items: [
           {
             title: "Automatyzacje procesów",
-            description: "Zmapowaliśmy, jak pracuje każdy zespół, i zautomatyzowaliśmy powtarzalne zadania, które zajmowały najwięcej czasu.",
+            description: "Zmapowaliśmy, jak pracuje każdy zespół, i wdrożyliśmy dziesiątki automatyzacji powtarzalnych zadań. Sama optymalizacja CRM-u oszczędza 600 godzin pracy miesięcznie.",
           },
           {
             title: "Agenci AI",
@@ -238,7 +237,7 @@ const pl: SiteContent = {
           },
           {
             title: "Szkolenia dopasowane do ról",
-            description: "Osobne sesje dla zarządu, działu prawnego, księgowości i zespołu IT (developerzy, PM-owie, QA, inżynierowie danych), każda zbudowana wokół realnej pracy danego zespołu.",
+            description: "Osobne sesje dla zarządu, działu prawnego, księgowości i 17-osobowego zespołu IT (developerzy, PM-owie, QA, inżynierowie danych), każda zbudowana wokół realnej pracy danego zespołu.",
           },
           {
             title: "Jasne zasady",
@@ -253,7 +252,7 @@ const pl: SiteContent = {
       outcomes: {
         title: "Efekt",
         items: [
-          { lead: "Ponad 2000 godzin pracy oszczędzone", text: "powtarzalne zadania przejęły automatyzacje i agenci AI" },
+          { lead: "Ponad 2000 godzin pracy oszczędzanych miesięcznie", text: "powtarzalne zadania przejęły dziesiątki automatyzacji i agenci AI" },
           { lead: "AI w codziennej pracy", text: "90 pracowników korzysta z niego na co dzień, od zarządu po inżynierię" },
           { lead: "Samodzielne zespoły", text: "działy przechodzą od szkoleń do własnych codziennych workflowów, zaczynając od księgowości" },
           { lead: "Jasne zasady", text: "polityka korzystania z AI uzgodniona z kierownictwem IT" },
@@ -318,13 +317,13 @@ const pl: SiteContent = {
 
   HOME_PAGE: {
     HERO: {
-      LABEL: "potega.ai · Automatyzacja AI dla firm",
+      LABEL: "Automatyzacja AI dla firm",
       TITLE: "Twój zespół traci godziny na powtarzalne zadania.",
       TITLE_HIGHLIGHT: "Automatyzujemy to w tygodnie, nie miesiące.",
       SUBTITLE: "Pomagamy firmom 10-3000 osób automatyzować dokumentację, obsługę klienta i procesy back-office. Skalowalne podejście — od szybkiego MVP w kilka tygodni po kompleksowe wdrożenia enterprise.",
       BUTTON_PRIMARY: "Bezpłatna konsultacja 30 min",
       BUTTON_SECONDARY: "Newsletter AI dla biznesu",
-      PROOF: ["Bez zobowiązań", "Wyjdziesz z konkretnym planem", "100% za darmo"],
+      PROOF: ["2000+ godzin miesięcznie oszczędzanych w Columbus Energy", "100+ godzin miesięcznie w Cookie3", "Dziesiątki wdrożonych automatyzacji"],
     },
     FOR_WHO: {
       EYEBROW: "Dla kogo",
@@ -349,7 +348,7 @@ const pl: SiteContent = {
     },
     WHY_US: {
       EYEBROW: "Dlaczego my",
-      TITLE: "Dlaczego potega.ai?",
+      TITLE: "Dlaczego Sysformer?",
       CARDS: [
         {
           title: "Szybkość startupu, doświadczenie enterprise",
@@ -389,28 +388,6 @@ const pl: SiteContent = {
       BUTTON: "Zapisz się za darmo",
       DISCLAIMER: "Zero spamu. Wypisz się jednym kliknięciem.",
     },
-    SOLUTIONS: {
-      EYEBROW: "Oferta",
-      TITLE: "Nasze rozwiązania",
-      DESCRIPTION: "Też przez to przechodziliśmy — i odpowiedź znaleźliśmy w technologiach oraz mądrej automatyzacji. Poświęciliśmy czas na analizę narzędzi, przetestowaliśmy je w praktyce i zostawiliśmy tylko te, które realnie upraszczają pracę. Porządkujemy procesy, łączymy systemy, wprowadzamy AI tam, gdzie ma sens — aż w końcu układamy spójny, działający ekosystem pracy. Efekt? Mniej chaosu, szybsze decyzje i więcej czasu na kluczowe zadania.",
-      SUBHEADING: "Jak możemy pomóc?",
-      CARDS: {
-        TRAINING: {
-          TAG: "Program szkoleniowy",
-          TITLE: "Szkolenie",
-          DESCRIPTION: "Kompleksowy program edukacyjny z optymalizacji pracy, automatyzacji, bezpieczeństwa i prywatności oraz AI",
-          LINK: "Dowiedz się więcej",
-          URL: "/szkolenie",
-        },
-        FLOWONE: {
-          TAG: "Wdrożenie",
-          TITLE: "FlowOne SYSTEM",
-          DESCRIPTION: "Wdrożenie zaawansowanego systemu do zarządzania danymi i automatyzacji procesów biznesowych przy wykorzystaniu narzędzi typu low-code.",
-          LINK: "Dowiedz się więcej",
-          URL: "/wdrozenia",
-        },
-      },
-    },
     TESTIMONIALS: {
       EYEBROW: "Opinie",
       TITLE: "Co mówią nasi klienci",
@@ -434,7 +411,7 @@ const pl: SiteContent = {
 
   NAV: {
     TRAINING: "Szkolenie",
-    IMPLEMENTATIONS: "FlowOne",
+    IMPLEMENTATIONS: "Wdrożenia",
     CASE_STUDIES: "Case studies",
     TEAM: "Zespół",
     CONTACT: "Kontakt",
@@ -461,7 +438,7 @@ const pl: SiteContent = {
 
   IMPLEMENTATIONS_PAGE: {
     HERO: {
-      LABEL: "Sysformer / FlowOne",
+      LABEL: "Sysformer / Wdrożenia",
       TITLE: "Automatyzacja i Systemy Zarządzania Danymi",
       SUBTITLE: "Kompleksowe wdrożenia systemów automatyzacji. Od audytu, przez migrację danych, po pełną automatyzację procesów w Twojej firmie.",
       BUTTON_PRIMARY: "Umów spotkanie",
@@ -478,18 +455,45 @@ const pl: SiteContent = {
     TITLE: "Czy w firmie w której pracujesz…",
   },
 
-  FLOW_ONE_COMPONENT: {
-    TITLE: "FlowOne SYSTEM: Inteligentne Centrum Danych",
-    DESCRIPTION: "FlowOne SYSTEM to kompleksowe rozwiązanie, które centralizuje dane z wszystkich systemów firmowych i automatyzuje kluczowe procesy. Wykorzystujemy technologie AI oraz platformy Low-Code/No-Code, aby dostarczyć system idealnie dopasowany do Twojej firmy.",
-    GOAL: {
-      TITLE: "Cel wdrożenia",
-      DESCRIPTION: "Usprawnienie pracy poprzez automatyzację powtarzalnych zadań i scentralizowanie danych w jednym, intuicyjnym systemie. Koniec z przeskakiwaniem między dziesiątkami aplikacji – wszystko w jednym miejscu.",
-      BILLING: "Model rozliczeniowy: FTE/success fee",
-    },
-    PROCESS_TITLE: "Proces Wdrożenia FlowOne SYSTEM",
+  DELIVERABLES: {
+    EYEBROW: "Oferta",
+    TITLE: "Co dowozimy w projektach",
+    LEAD: "Każde wdrożenie składamy z tych samych sześciu elementów — w proporcjach dopasowanych do firmy.",
+    ITEMS: [
+      {
+        title: "Agenci AI",
+        description: "Agenci tekstowi i głosowi, którzy przejmują powtarzalne zadania i pracują w Twoich systemach, a nie obok nich.",
+      },
+      {
+        title: "Monitoring",
+        description: "Każda automatyzacja i każdy agent są monitorowani: widać, że działają, i od razu wiadomo, gdy coś wymaga reakcji.",
+      },
+      {
+        title: "Reorganizacja stylu pracy",
+        description: "Szkolenia dopasowane do ról i wspólna praca z zespołami, żeby AI weszło do codziennych nawyków, a nie zostało na slajdach.",
+      },
+      {
+        title: "Bezpieczeństwo",
+        description: "Polityka korzystania z AI, zarządzane dostępy i jasne zasady pracy z danymi firmowymi.",
+      },
+      {
+        title: "Optymalizacja",
+        description: "Porządkujemy i przyspieszamy procesy, które już działają. Sama optymalizacja CRM-u oszczędza u klienta 600 godzin pracy miesięcznie.",
+      },
+      {
+        title: "Serwery MCP",
+        description: "Budujemy serwery MCP, które łączą modele AI z Twoimi systemami i danymi, żeby agenci mieli do nich bezpieczny, kontrolowany dostęp.",
+      },
+    ],
+    LINK_IMPLEMENTATIONS: "Zobacz, jak wdrażamy",
+    LINK_TRAINING: "Szkolenia dla zespołów",
+  },
+
+  IMPLEMENTATION: {
+    PROCESS_TITLE: "Proces wdrożenia",
     AREAS: {
-      TITLE: "Przykładowe Obszary Automatyzacji",
-      SUBTITLE: "FlowOne SYSTEM można dostosować do niemal każdego procesu biznesowego. Oto najczęściej automatyzowane obszary:",
+      TITLE: "Przykładowe obszary automatyzacji",
+      SUBTITLE: "Automatyzację można dopasować do niemal każdego procesu biznesowego. Oto obszary, które automatyzujemy najczęściej:",
     },
   },
 
@@ -505,10 +509,10 @@ const pl: SiteContent = {
     TITLE: "Szkolenie: Przekształć Sposób Pracy Zespołu",
     DESCRIPTION: "Nasze kompleksowe szkolenie to 8 spotkań, które wyposażą Twój zespół w praktyczną wiedzę i narzędzia do natychmiastowego zastosowania. Każde spotkanie trwa 60 minut i kończy się konkretnymi wskazówkami implementacyjnymi. Celem jest znaczący efekt po każdym spotkaniu.",
     FEATURES_TITLE: "Co wyróżnia nasze szkolenie?",
-    PRICE: {
-      TITLE: "Koszt",
-      VALUE: 12000,
-      NOTE: "Niektóre prezentowane aplikacje są płatne – decyzja o ich zakupie należy do uczestników.",
+    BOOK: {
+      TITLE: "Program układamy pod Twój zespół",
+      DESCRIPTION: "Na 30-minutowym spotkaniu ustalimy, kogo szkolimy i z czego. Wyjdziesz z gotowym planem szkolenia.",
+      BUTTON: "Umów spotkanie",
     },
     AGENDA: {
       TITLE: "Agenda Szkolenia",
