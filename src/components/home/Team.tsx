@@ -1,40 +1,68 @@
-import React from 'react';
-import { useContent } from '../../hooks/useContent';
-import { useRevealOnIntersect } from '@hooks/useRevealOnIntersect';
-import styles from './Team.module.css';
+import React, { useId, useState } from "react";
+import { useContent } from "../../hooks/useContent";
+import type { TeamMember } from "../../i18n/types";
+import { Reveal } from "../shared/Reveal";
+import styles from "./Team.module.css";
+
+interface MemberCardProps {
+  member: TeamMember;
+  delay: number;
+  showMore: string;
+  showLess: string;
+}
+
+const MemberCard: React.FC<MemberCardProps> = ({ member, delay, showMore, showLess }) => {
+  const [open, setOpen] = useState(false);
+  const moreId = useId();
+
+  return (
+    <Reveal as="li" delay={delay} className={styles.member}>
+      <img src={member.image} alt={member.name} className={styles.photo} loading="lazy" />
+      <h3>{member.name}</h3>
+      <p className={styles.role}>{member.role}</p>
+      {member.bio && <p className={styles.bio}>{member.bio}</p>}
+      {member.more && (
+        <>
+          <p id={moreId} className={styles.bio} hidden={!open}>
+            {member.more}
+          </p>
+          <button
+            type="button"
+            className={styles.toggle}
+            aria-expanded={open}
+            aria-controls={moreId}
+            onClick={() => setOpen((value) => !value)}
+          >
+            {open ? showLess : showMore}
+          </button>
+        </>
+      )}
+    </Reveal>
+  );
+};
 
 export const Team: React.FC = () => {
   const { content } = useContent();
-  const { ref, isVisible } = useRevealOnIntersect();
+  const copy = content.TEAM_COMPONENT;
 
   return (
-    <section id="team" className={`${styles.section} section section--dark`} ref={ref}>
+    <section id="team" className="section section--sunken">
       <div className="container">
-        <h2 className={styles.sectionTitle}>{content.TEAM_COMPONENT.TITLE}</h2>
-        <p className={styles.sectionDescription}>{content.TEAM_COMPONENT.DESCRIPTION}</p>
-        <div className={styles.teamGrid}>
-          {content.TEAM_MEMBERS.map((member, index) => (
-            <div
-              key={index}
-              className={`${styles.teamMember} ${isVisible ? styles.visible : ''}`}
-              style={{ animationDelay: `${index * 0.15}s` }}
-            >
-              <div className={styles.memberAvatar}>
-                <img
-                  src={member.image}
-                  alt={member.name}
-                  className={styles.memberImage}
-                  loading="lazy"
-                />
-                <div className={styles.memberGradient}></div>
-              </div>
-              <div className={styles.teamMemberContent}>
-                <h3>{member.name}</h3>
-                <p className={styles.memberRole}>{member.role}</p>
-              </div>
-            </div>
-          ))}
+        <div className="section-head">
+          <h2 className="section-title">{copy.TITLE}</h2>
+          <p className="section-lead">{copy.DESCRIPTION}</p>
         </div>
+        <ul className={styles.grid}>
+          {content.TEAM_MEMBERS.map((member, index) => (
+            <MemberCard
+              key={member.name}
+              member={member}
+              delay={index * 70}
+              showMore={copy.SHOW_MORE}
+              showLess={copy.SHOW_LESS}
+            />
+          ))}
+        </ul>
       </div>
     </section>
   );

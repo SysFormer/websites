@@ -1,8 +1,12 @@
 import React from "react";
 import { Navbar, Footer } from "../components/layout";
+import { useContent } from "../hooks/useContent";
+import { COMPANY, companyIdentification, SITES_LABEL } from "../constants/company";
 import styles from "./LegalPage.module.css";
 
 export const PrivacyPolicyPage: React.FC = () => {
+  const { content } = useContent();
+  const { email, emailLink } = content.CONTACT;
   return (
     <>
       <Navbar />
@@ -10,16 +14,16 @@ export const PrivacyPolicyPage: React.FC = () => {
         <div className="container">
           <article className={styles.content}>
             <h1 className={styles.title}>Polityka Prywatności</h1>
-            <p className={styles.lastUpdated}>Ostatnia aktualizacja: 7 lutego 2026</p>
+            <p className={styles.lastUpdated}>Ostatnia aktualizacja: 20 grudnia 2026</p>
 
             <section className={styles.section}>
               <h2>1. Administrator danych</h2>
               <p>
-                Administratorem Twoich danych osobowych jest WealthHive OÜ z siedzibą w Estonii,
-                Kentmanni tn 4, 10116 Tallinn, numer rejestracyjny: 16390486.
+                Administratorem Twoich danych osobowych jest {companyIdentification()} (dalej: {COMPANY.shortName}),
+                właściciel serwisów {SITES_LABEL}.
               </p>
               <p>
-                Kontakt: <a href="mailto:kontakt@potega.ai">kontakt@potega.ai</a>
+                Kontakt: <a href={emailLink}>{email}</a>
               </p>
             </section>
 
@@ -111,7 +115,7 @@ export const PrivacyPolicyPage: React.FC = () => {
               <h2>10. Kontakt</h2>
               <p>
                 W sprawach związanych z ochroną danych osobowych możesz skontaktować się z nami
-                pod adresem: <a href="mailto:kontakt@potega.ai">kontakt@potega.ai</a>
+                pod adresem: <a href={emailLink}>{email}</a>
               </p>
             </section>
           </article>

@@ -2,136 +2,140 @@ import type { SiteContent } from '../i18n/types';
 
 const en: SiteContent = {
   CONTACT: {
-    email: "contact@sysformer.com",
+    email: "kontakt@sysformer.com",
     phone: "+48 692 311 723",
     phoneLink: "tel:+48692311723",
-    emailLink: "mailto:contact@sysformer.com",
-    address: "Warsaw, Poland",
+    emailLink: "mailto:kontakt@sysformer.com",
+    address: "Kraków, Poland",
     linkedin: "https://www.linkedin.com/company/sysflow-one",
   },
-
-  TRAINING_PRICE: 12000,
 
   TEAM_MEMBERS: [
     {
       name: "Michał Kurdziel",
       role: "CEO & Founder",
-      image: `${import.meta.env.BASE_URL}image/kurdziel.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/kurdziel.webp`,
+      bio: "Founder of SysFormers with over 20 years in IT, from developer to CEO. Sets the architecture direction and turns clients' business processes into automation projects.",
+      more: "Runs AI training and workshops for management boards and teams. On client engagements he leads IT teams: roadmap, priorities, standardised hosting and monitoring. He wants clients to be self-sufficient after a rollout, not dependent on a vendor.",
     },
     {
       name: "Ricardo Ribeiro",
       role: "Automation Manager",
-      image: `${import.meta.env.BASE_URL}image/ribeiro.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/ribeiro.webp`,
+      bio: "Leads automation and AI agent rollouts from requirements to production. Builds voice, email and helpdesk agents.",
+      more: "Automates finance, accounting and legal processes and builds reports and dashboards for business departments. He starts by talking to the client's team: finding quick wins and estimating how much time can be won back. Tests new models and tools before they reach projects.",
     },
     {
       name: "Mateusz Król",
       role: "Automation Specialist",
-      image: `${import.meta.env.BASE_URL}image/mateusz.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/mateusz.webp`,
+      bio: "Builds web applications that replace manual work on data. Gathers requirements from business users and shows progress in demos.",
+      more: "Built, among others, an application for automatic sales rankings and contests for a marketing department, replacing graphics assembled by hand from BI data.",
     },
     {
       name: "Łukasz Corn",
       role: "Senior DevSecOps",
-      image: `${import.meta.env.BASE_URL}image/lukasz.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/lukasz.webp`,
+      bio: "Designs cloud infrastructure and its security: GCP, Kubernetes, isolated dev, stage and prod environments.",
+      more: "Builds infrastructure as code (OpenTofu/Terraform, GitOps with Argo CD), runs security audits and sets up central logging and metrics. Supports migrations of legacy systems to the cluster and designs on-premise infrastructure for AI models.",
     },
     {
       name: "Artur Spychalla",
       role: "DevOps",
-      image: `${import.meta.env.BASE_URL}image/artur.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/artur.webp`,
+      bio: "Responsible for monitoring and Kubernetes deployments. Rolls out the observability stack: Grafana, Loki, Prometheus and tracing.",
+      more: "Helps development teams with containerisation and their first production deployments, and collects logs from applications running outside the cluster too. Looks after application access control, backups and post-rollout documentation.",
     },
   ],
 
   TRAINING_FEATURES: [
-    "Practical approach – minimum theory",
-    "Post-training support – access to the team for two weeks after completion",
-    "2 Case study consultations – 1.5h dedicated to your company's specific challenges",
-    "Group chat – ongoing answers to questions during the program",
-    "Self-study materials",
+    "Separate sessions per department – examples from the work of legal, accounting, operations or IT",
+    "Demos on your own systems – email, documents, CRM and ticketing instead of slides",
+    "A short session that ends with 2–3 tasks to put into practice right away",
+    "Ready-to-use materials – instructions, templates and a meeting summary",
+    "Security from the first minute – a human approves every AI action",
+    "What comes next – implementation workshops and automations built together with the team",
   ],
 
   AGENDA_ITEMS: [
     {
       number: "01",
-      title: "Introduction to AI World",
+      title: "Why AI at work",
       description:
-        "Understanding current capabilities of Artificial Intelligence and its application in business – from LLMs to image generation.",
+        "We level up the team and show what AI can do beyond chat: working on the company's data, files and systems.",
     },
     {
       number: "02",
-      title: "Workspace Organization",
+      title: "Setup and your own profile",
       description:
-        "Ergonomics, digital minimalism, and folder structures – the foundation of efficiency.",
+        "We set up the app, a quick-launch shortcut and a standing context about your role and tasks, so you don't repeat it in every prompt.",
     },
     {
       number: "03",
-      title: "Efficiency Tools",
+      title: "Connecting company tools",
       description:
-        "Methods supporting deep work and attention management in a world of distractions.",
+        "We connect email, calendar, documents and ticketing, then ask for the status of things across several sources at once.",
     },
     {
       number: "04",
-      title: "Global Keyboard Shortcuts",
+      title: "Models and human control",
       description:
-        "Configuration and practical applications that save hours weekly.",
+        "We pick the model for the task and turn on manual approval of actions. Nothing goes out to people unread.",
     },
     {
       number: "05",
-      title: "Recommended Tool Stack",
+      title: "Dashboards, reports, documents",
       description:
-        "A set of applications we use daily and that have proven themselves in practice.",
+        "We turn the team's data into a dashboard or report and share it inside the organization.",
     },
     {
       number: "06",
-      title: "Automations",
+      title: "Procedures and recurring tasks",
       description:
-        "Make, Zapier, and other no-code platforms to automate repetitive tasks.",
+        "Repetitive work becomes saved procedures, morning briefings and weekly reviews that run on their own.",
     },
     {
       number: "07",
-      title: "Databases",
+      title: "Security and sensitive data",
       description:
-        "Practical work with Airtable, Notion, and other information management systems.",
+        "Working with a CRM and portals that have no integration, sharing rules, sensitive data and checking AI results.",
     },
     {
       number: "08",
-      title: "Privacy and Security",
+      title: "Context in files",
       description:
-        "Company data protection, online anonymity, and safeguards against threats.",
+        "Module for technical teams: a living project context kept in files, linked with notes, email and meeting transcripts.",
     },
     {
       number: "09",
-      title: "Case Study Consultations",
+      title: "Shortcuts and computer automation",
       description:
-        "Dedicated 1.5h to solving specific challenges in your organization.",
+        "Optional module: launcher, global shortcuts, clipboard manager and OCR that save seconds on every action.",
     },
   ],
 
   PROCESS_STEPS: [
     {
-      image: `${import.meta.env.BASE_URL}image/banner-audit.png`,
       title: "Audit and Analysis",
       description:
         "We diagnose current systems, identify processes for automation, and prioritize based on best ROI.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-migration.png`,
       title: "Data Migration",
       description:
         "Data transfer from existing systems to a unified platform - creating a single source of truth for your company data.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-automation.png`,
       title: "Process Automation",
       description:
         "Implementation of automation according to priorities – starting with actions bringing the most value added.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-improvement.png`,
       title: "Iterative Improvement",
       description:
         "Continuous system refinement based on feedback until it reaches full functionality meeting company needs.",
     },
     {
-      image: `${import.meta.env.BASE_URL}image/banner-knowledge.png`,
       title: "Knowledge Transfer",
       description:
         "We train the team, explain operating mechanisms – you gain autonomy in system development.",
@@ -143,116 +147,50 @@ const en: SiteContent = {
       title: "Finance and Accounting",
       description:
         "Automatic tracking of costs and revenues from crypto wallets, fintechs (Revolut, Wise, Zen). Real-time asset value monitoring. Generating financial reports without manual work.",
-      image:
-        "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop",
     },
     {
       title: "HR Management",
       description:
         "Central employee database, automation of onboarding processes, leave and time tracking. All HR information in one place.",
-      image:
-        "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&h=600&fit=crop",
     },
     {
       title: "Document Workflow",
       description:
         "Automatic document circulation, electronic approval flows, intelligent archiving. No more lost documents or unclear status.",
-      image:
-        "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&h=600&fit=crop",
     },
     {
       title: "Reporting and Analytics",
       description:
         "Visualization of key business metrics, automated dashboards, alerts on significant events. Make decisions based on current data.",
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
     },
     {
       title: "Sales and Marketing Processes",
       description:
         "Automation of sales activities, CRM integration with other systems, tracking leads and conversions. Maximize sales team efficiency.",
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
     },
     {
       title: "Custom Integrations",
       description:
         "Every company is different – we can automate practically any repetitive process in your organization. Ask about possibilities!",
-      image:
-        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
     },
   ],
 
   WHY_CHOOSE_ITEMS: [
     {
-      icon: "💼",
       title: "Practical Experience",
       description: "we implement working systems that make life easier",
-      image: `${import.meta.env.BASE_URL}image/banner-experience.png`,
     },
     {
-      icon: "🎓",
       title: "Education",
       description: "we don't just implement, we teach",
-      image: `${import.meta.env.BASE_URL}image/banner-education.png`,
     },
     {
-      icon: "🚀",
       title: "Latest Technologies",
       description: "AI, Low-Code/No-Code",
-      image: `${import.meta.env.BASE_URL}image/banner-automation.png`,
     },
     {
-      icon: "🔄",
       title: "Iterative Approach",
       description: "system grows with the company",
-      image: `${import.meta.env.BASE_URL}image/banner-improvement.png`,
-    },
-  ],
-
-  PROBLEMS: [
-    {
-      image:
-        "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&h=600&fit=crop",
-      text: "Hunting for documents scattered across chats, emails, and multiple apps?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&h=600&fit=crop",
-      text: "Modern tools that sit underutilized because no one knows how to unlock their full potential?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&h=600&fit=crop",
-      text: "Making AI work effectively for your team instead of just adding to the noise?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop",
-      text: "A fragmented tech stack where every department operates in its own silo?",
-    },
-  ],
-
-  PROBLEMS_WDROZENIA: [
-    {
-      image:
-        "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=600&fit=crop",
-      text: "Your team loses hours manually rewriting data between systems?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=600&fit=crop",
-      text: "Reports and summaries require tedious work in Excel every week?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&h=600&fit=crop",
-      text: "Lacking a single source of truth for company data?",
-    },
-    {
-      image:
-        "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=600&fit=crop",
-      text: "Business processes are too slow and prone to human errors?",
     },
   ],
 
@@ -267,137 +205,214 @@ const en: SiteContent = {
     {
       content: "I would like to thank you for the opportunity to work with you. You have tremendous knowledge, which I deeply admire. The way you handle everything and automate it is just amazing! I really appreciate that you had the patience and explained everything so we could understand as much as possible ourselves and develop these systems independently, which got me a bit hooked on automations. I hope we will have the opportunity to work together again in the future!",
       author: "Krystian Czarnecki",
-      role: "FP&A Analyst",
+      role: "FP&A Analyst, Cookie3",
       image: `${import.meta.env.BASE_URL}image/krystian-czarnecki-photo.jpeg`,
     },
   ],
 
+  CASE_STUDIES: [
+    {
+      slug: "columbus-energy",
+      // Waiting for the client's sign-off; remove this line to publish
+      draft: true,
+      client: "Columbus Energy",
+      url: "https://columbusenergy.pl/",
+      industry: "Renewable energy",
+      country: "Poland",
+      scope: "Process automation, AI agents, training, AI policy, monitoring",
+      title: "Dozens of automations and AI agents that save over 2,000 working hours a month",
+      summary: "For Columbus Energy we automate processes, deploy AI agents and train teams, from the management board to engineering. The result: over 2,000 hours of repetitive work taken off people's desks every month.",
+      heroStat: { number: "2000+", label: "working hours saved every month by automations and AI agents" },
+      results: [
+        { number: "600", label: "hours a month saved by optimizing IT systems alone" },
+        { number: "Dozens", label: "of automations in production" },
+        { number: "90", label: "employees working with AI every day" },
+        { number: "4", label: "departments with dedicated training: management, legal, accounting, IT" },
+      ],
+      sections: [
+        {
+          title: "The client",
+          paragraphs: [
+            "Columbus Energy is a publicly listed Polish energy company working in solar PV, energy storage and energy management. We started with process automation. Since then the work has grown to cover AI agents, training for every department and rolling AI out across the whole organization.",
+          ],
+        },
+      ],
+      steps: {
+        title: "How we help",
+        items: [
+          {
+            title: "Process automation",
+            description: "We mapped how each team works and put dozens of automations of repetitive tasks into production. Optimizing IT systems alone saves 600 working hours a month.",
+          },
+          {
+            title: "AI agents",
+            description: "We deployed AI agents that take over repetitive tasks and support teams in their daily work.",
+          },
+          {
+            title: "Role-based training",
+            description: "Separate sessions for management, legal, accounting and the 17-person IT team (developers, PMs, QA, data engineers), each built around that team's real work.",
+          },
+          {
+            title: "Clear rules",
+            description: "Together with IT leadership we wrote the company's AI usage policy, so teams know what they can use AI for and how.",
+          },
+          {
+            title: "Monitoring",
+            description: "The deployed automations and agents are monitored, so it is clear they are running and problems show up right away.",
+          },
+        ],
+      },
+      outcomes: {
+        title: "Results",
+        items: [
+          { lead: "Over 2,000 working hours saved every month", text: "dozens of automations and AI agents took over repetitive tasks" },
+          { lead: "AI in daily work", text: "90 employees use it every day, from the management board to engineering" },
+          { lead: "Self-sufficient teams", text: "departments move from training to their own daily workflows, starting with accounting" },
+          { lead: "Clear rules", text: "an AI usage policy agreed with IT leadership" },
+          { lead: "Monitoring in place", text: "automations and agents under constant watch" },
+        ],
+        closing: "We now apply the same approach (automation, AI agents, role-based training, clear rules, monitoring) at other large companies.",
+      },
+    },
+    {
+      slug: "cookie3",
+      client: "Cookie3",
+      logo: `${import.meta.env.BASE_URL}image/clients/cookie3.svg`,
+      url: "https://www.cookie3.com/",
+      industry: "Web3 analytics",
+      scope: "Finance, Business Development, documentation",
+      title: "Cookie3 — automating finance and BD in Web3",
+      summary: "We automated finance and BD processes — from 5 systems down to 2, saving hundreds of hours annually.",
+      heroStat: { number: "100+", label: "hours saved / month" },
+      results: [
+        { number: "5 → 2", label: "systems" },
+        { number: "100+", label: "hours saved / month" },
+        { number: "1", label: "single source of truth" },
+      ],
+      sections: [
+        {
+          title: "The client",
+          paragraphs: [
+            "Cookie3 is a Web3 analytics platform helping blockchain projects understand their users.",
+          ],
+        },
+        {
+          title: "The challenge",
+          paragraphs: [
+            "Rapid growth meant chaos in processes — growing documentation, scattered systems, manual tasks eating up team time.",
+          ],
+        },
+      ],
+      outcomes: {
+        title: "What we did",
+        items: [
+          { text: "Automated financial processes — from invoicing to reporting" },
+          { text: "Streamlined Business Development workflow" },
+          { text: "Organized documentation and information flow" },
+          { text: "Integrated systems: from 5 tools down to 2" },
+        ],
+      },
+      testimonialAuthor: "Wojtek Mrówka",
+    },
+  ],
+
+  CASE_STUDY_PAGE: {
+    EYEBROW: "Case study",
+    BACK: "Back to home",
+    CLIENT: "Client",
+    INDUSTRY: "Industry",
+    SCOPE: "Scope",
+    RESULTS: "Results",
+    CTA_TITLE: "Want similar results?",
+    CTA_DESCRIPTION: "Book a free consultation — in 30 minutes we'll assess the automation potential in your company.",
+    NOT_FOUND: "We couldn't find that case study.",
+  },
+
   HOME_PAGE: {
     HERO: {
-      LABEL: "sysformer.com",
+      LABEL: "AI automation for business",
       TITLE: "Your team loses hours on repetitive tasks.",
       TITLE_HIGHLIGHT: "We automate that in weeks, not months.",
       SUBTITLE: "We help companies of 10-3000 people automate documentation, customer service, and back-office processes. Scalable approach — from a quick MVP in a few weeks to comprehensive enterprise implementations.",
       BUTTON_PRIMARY: "Free 30-min consultation",
-      BUTTON_SECONDARY: "AI for Business Newsletter →",
-      PROOF: "✓ No obligations · ✓ Walk away with a concrete plan · ✓ 100% free",
-    },
-    FEATURED_CASE: {
-      EMOJI: "🚀",
-      TEXT: "Cookie3 case study:",
-      DESCRIPTION: "We automated finance and BD processes — from 5 systems down to 2, saving hundreds of hours annually.",
-      LINK: "See details →",
+      BUTTON_SECONDARY: "AI for Business newsletter",
+      PROOF: ["2000+ working hours saved for clients every month", "100+ hours a month at Cookie3", "Dozens of automations in production"],
     },
     FOR_WHO: {
+      EYEBROW: "Who it's for",
       TITLE: "Who is AI automation for?",
       CARDS: [
         {
-          icon: "👨‍💼",
+          icon: "board",
           title: "For executives looking to cut costs",
           description: "Your team is growing but the budget isn't? Automation lets you scale operations without proportional cost increases. Instead of hiring — automate.",
         },
         {
-          icon: "👨‍💻",
+          icon: "code",
           title: "For technical leaders",
           description: "You have ideas for automation but lack the hands to implement them? We join your team, transfer knowledge, and leave a solution you can maintain on your own.",
         },
         {
-          icon: "🏢",
+          icon: "building",
           title: "For companies of 10-3000 people",
           description: "Too big for manual processes, too small for your own AI team? We're an agile partner — no corporate overhead, with startup speed and enterprise experience.",
         },
       ],
     },
     WHY_US: {
-      TITLE: "Why sysformer.com?",
+      EYEBROW: "Why us",
+      TITLE: "Why SysFormers?",
       CARDS: [
         {
-          icon: "⚡",
           title: "Startup speed, enterprise experience",
           description: "Small, agile team = no corporate bureaucracy. From first meeting to working MVP in 6 weeks, not 6 months.",
         },
         {
-          icon: "💰",
           title: "Competitive pricing",
           description: "We don't have a 200-person overhead to cover. You pay for value, not office buildings and middle management.",
         },
         {
-          icon: "🔧",
           title: "Tech-agnostic",
           description: "GPT-4, Claude, Llama, custom models — we match technology to the problem, not the other way around. No vendor lock-in.",
         },
         {
-          icon: "🤝",
           title: "Partner, not vendor",
           description: "We transfer knowledge, document everything, train your team. After implementation, you're independent.",
         },
       ],
     },
-    CASE_STUDY: {
-      BADGE: "Case Study",
-      TITLE: "Cookie3 — automating finance and BD in Web3",
-      INTRO: "Cookie3 is a Web3 analytics platform helping blockchain projects understand their users. Rapid growth meant chaos in processes — growing documentation, scattered systems, manual tasks eating up team time.",
-      WHAT_WE_DID: {
-        TITLE: "What we did:",
-        ITEMS: [
-          "🔄 Automated financial processes — from invoicing to reporting",
-          "📊 Streamlined Business Development workflow",
-          "📁 Organized documentation and information flow",
-          "🔗 Integrated systems: from 5 tools down to 2",
-        ],
-      },
-      RESULTS: {
-        TITLE: "Results:",
-        ITEMS: [
-          { number: "5 → 2", label: "systems" },
-          { number: "100+", label: "hours saved / month" },
-          { number: "1", label: "single source of truth" },
-        ],
-      },
+    CASE_STUDIES: {
+      EYEBROW: "Case studies",
+      TITLE: "Results you can measure",
+      READ_MORE: "Read the case study",
       CTA: "Want similar results? Let's talk",
     },
     NEWSLETTER: {
-      TITLE: "🤖 AI for Business — weekly",
+      EYEBROW: "Newsletter",
+      TITLE: "AI for Business — weekly",
       INTRO: "A practical newsletter without buzzwords. Every week:",
       BENEFITS: [
-        "✓ AI tools worth knowing (we test them so you don't have to)",
-        "✓ Real-world case studies",
-        "✓ Actionable tips to implement starting Monday",
+        "AI tools worth knowing (we test them so you don't have to)",
+        "Real-world case studies",
+        "Actionable tips to implement starting Monday",
       ],
       COMMUNITY: "Join the community of AI leaders.",
       PLACEHOLDER: "Your business email",
       BUTTON: "Subscribe for free",
       DISCLAIMER: "Zero spam. Unsubscribe in one click.",
     },
-    SOLUTIONS: {
-      TITLE: "Our Solutions",
-      DESCRIPTION: "We've been there too — and we found the answer in technology and smart automation. We dedicated time to analyzing tools, tested them in practice, and kept only those that genuinely simplify work. We organize processes, connect systems, introduce AI where it makes sense — effectively building a coherent, functioning work ecosystem. The result? Less chaos, faster decisions, and more time for key tasks.",
-      SUBHEADING: "How can we help?",
-      CARDS: {
-        TRAINING: {
-          TITLE: "Training",
-          DESCRIPTION: "Comprehensive educational program on work optimization, automation, security & privacy, and AI",
-          LINK: "Learn more",
-          URL: "/training",
-        },
-        FLOWONE: {
-          TITLE: "FlowOne SYSTEM",
-          DESCRIPTION: "Implementation of an advanced system for data management and business process automation using low-code tools.",
-          LINK: "Learn more",
-          URL: "/implementations",
-        },
-      },
-    },
     TESTIMONIALS: {
+      EYEBROW: "Testimonials",
       TITLE: "What our clients say",
     },
     CONTACT: {
+      EYEBROW: "Contact",
       TITLE: "Book a free consultation",
       SUBTITLE: "30 minutes, zero obligations. You'll walk away with:",
       BENEFITS: [
-        "✓ An assessment of automation potential in your company",
-        "✓ 2-3 concrete ideas for implementation",
-        "✓ An estimated timeline for execution",
+        "An assessment of automation potential in your company",
+        "2-3 concrete ideas for implementation",
+        "An estimated timeline for execution",
       ],
     },
     CTA: {
@@ -408,8 +423,10 @@ const en: SiteContent = {
   },
 
   NAV: {
+    HOME: "Home",
     TRAINING: "Training",
     IMPLEMENTATIONS: "Implementations",
+    CASE_STUDIES: "Case studies",
     TEAM: "Team",
     CONTACT: "Contact",
     URLS: {
@@ -420,11 +437,11 @@ const en: SiteContent = {
 
   TRAINING_PAGE: {
     HERO: {
-      LABEL: "Sysformer / Training",
-      TITLE: "Transform the Way Your Team Works",
-      SUBTITLE: "Comprehensive training program: 8 meetings that will equip your team with practical knowledge and tools for immediate application.",
+      LABEL: "SysFormers / Training",
+      TITLE: "AI training shaped around your team's work",
+      SUBTITLE: "Short, practical sessions for specific departments. We work on your tools and tasks, and the team leaves with a working setup and a list of first use cases.",
       BUTTON_PRIMARY: "Book a Meeting",
-      BUTTON_SECONDARY: "Training",
+      BUTTON_SECONDARY: "See the program",
     },
     CTA: {
       TITLE: "Book training for your team",
@@ -435,7 +452,7 @@ const en: SiteContent = {
 
   IMPLEMENTATIONS_PAGE: {
     HERO: {
-      LABEL: "Sysformer / FlowOne",
+      LABEL: "SysFormers / Implementations",
       TITLE: "Automation and Data Management Systems",
       SUBTITLE: "Comprehensive implementation of automation systems. From audit, through data migration, to full automation of processes in your company.",
       BUTTON_PRIMARY: "Book a Meeting",
@@ -452,18 +469,45 @@ const en: SiteContent = {
     TITLE: "Does your company struggle with...",
   },
 
-  FLOW_ONE_COMPONENT: {
-    TITLE: "FlowOne SYSTEM: Intelligent Data Center",
-    DESCRIPTION: "FlowOne SYSTEM is a comprehensive solution that centralizes data from all company systems and automates key processes. We use AI technologies and Low-Code/No-Code platforms to deliver a system perfectly tailored to your company.",
-    GOAL: {
-      TITLE: "Implementation Goal",
-      DESCRIPTION: "Streamlining work by automating repetitive tasks and centralizing data in one intuitive system. No more jumping between dozens of applications – everything in one place.",
-      BILLING: "Billing model: FTE/success fee",
-    },
-    PROCESS_TITLE: "FlowOne SYSTEM Implementation Process",
+  DELIVERABLES: {
+    EYEBROW: "Services",
+    TITLE: "What we deliver",
+    LEAD: "Every engagement is built from the same six parts, in the proportions your company needs.",
+    ITEMS: [
+      {
+        title: "AI agents",
+        description: "Text and voice agents that take over repetitive tasks and work inside your systems, not next to them.",
+      },
+      {
+        title: "Monitoring",
+        description: "Every automation and agent is monitored: you can see it is running and you know right away when something needs attention.",
+      },
+      {
+        title: "A new way of working",
+        description: "Role-based training and hands-on work with teams, so AI becomes a daily habit and doesn't stay on slides.",
+      },
+      {
+        title: "Security",
+        description: "An AI usage policy, managed access and clear rules for working with company data.",
+      },
+      {
+        title: "Optimization",
+        description: "We tidy up and speed up the processes you already run. Optimizing IT systems alone saves one client 600 working hours a month.",
+      },
+      {
+        title: "MCP servers",
+        description: "We build MCP servers that connect AI models to your systems and data, so agents get safe, controlled access.",
+      },
+    ],
+    LINK_IMPLEMENTATIONS: "See how we implement",
+    LINK_TRAINING: "Training for teams",
+  },
+
+  IMPLEMENTATION: {
+    PROCESS_TITLE: "Implementation process",
     AREAS: {
-      TITLE: "Sample Automation Areas",
-      SUBTITLE: "FlowOne SYSTEM can be adapted to almost any business process. Here are the most frequently automated areas:",
+      TITLE: "Sample automation areas",
+      SUBTITLE: "Automation can be adapted to almost any business process. These are the areas we automate most often:",
     },
   },
 
@@ -476,23 +520,25 @@ const en: SiteContent = {
   },
 
   TRAINING_COMPONENT: {
-    TITLE: "Training: Transform How Your Team Works",
-    DESCRIPTION: "Our comprehensive training consists of 8 meetings that will equip your team with practical knowledge and tools for immediate application. Each meeting lasts 60 minutes and ends with concrete implementation tips. The goal is a significant effect after each meeting.",
+    TITLE: "What the training looks like",
+    DESCRIPTION: "We train department by department. Management, legal, accounting, operations and IT get the same foundations, but examples from their own work. A session takes 60–75 minutes and ends with 2–3 concrete tasks to put into practice. After 1–2 weeks we come back to the questions and cases the team collected along the way.",
     FEATURES_TITLE: "What distinguishes our training?",
-    PRICE: {
-      TITLE: "Cost",
-      VALUE: 12000,
-      NOTE: "Some presented applications are paid – the decision to purchase them belongs to the participants.",
+    BOOK: {
+      TITLE: "We shape the program around your team",
+      DESCRIPTION: "In a 30-minute call we agree who we train and on what. You leave with a ready training plan.",
+      BUTTON: "Book a meeting",
     },
     AGENDA: {
-      TITLE: "Training Agenda",
-      SUBTITLE: "We adapt the program to the specifics of your company, but the standard agenda covers the following modules:",
+      TITLE: "Training program",
+      SUBTITLE: "We pick the scope for each department. Modules 1–7 are the core of every training; 8 and 9 are added where they make sense.",
     },
   },
 
   TEAM_COMPONENT: {
-    TITLE: "Sysformer Team",
+    TITLE: "SysFormers Team",
     DESCRIPTION: "Behind the company's success are experienced specialists with a passion for optimization and automation.",
+    SHOW_MORE: "Show more",
+    SHOW_LESS: "Show less",
   },
 
   CTA_COMPONENT: {
@@ -522,11 +568,11 @@ const en: SiteContent = {
 
   NEWSLETTER_STATUS: {
     LOADING: "Subscribing...",
-    SUCCESS: "✓ Subscribed!",
+    SUCCESS: "Subscribed!",
     ERROR: "Error — please try again",
   },
 
-  MOBILE_CTA: "Free consultation →",
+  MOBILE_CTA: "Free consultation",
 };
 
 export default en;

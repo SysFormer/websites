@@ -10,8 +10,8 @@ export const useRevealOnIntersect = (
   options: UseRevealOnIntersectOptions = {}
 ) => {
   const {
-    threshold = 0.15,
-    rootMargin = "0px 0px -100px 0px",
+    threshold = 0.1,
+    rootMargin = "0px 0px -60px 0px",
     triggerOnce = true,
   } = options;
   const ref = useRef<HTMLDivElement>(null);

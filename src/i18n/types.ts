@@ -4,6 +4,10 @@ export interface TeamMember {
   name: string;
   role: string;
   image: string;
+  /** Two or three sentences, always visible */
+  bio?: string;
+  /** Shown after "show more" */
+  more?: string;
 }
 
 export interface AgendaItem {
@@ -13,7 +17,6 @@ export interface AgendaItem {
 }
 
 export interface ProcessStep {
-  image: string;
   title: string;
   description: string;
 }
@@ -21,19 +24,56 @@ export interface ProcessStep {
 export interface AutomationArea {
   title: string;
   description: string;
-  image: string;
 }
 
 export interface WhyChooseItem {
-  icon: string;
   title: string;
   description: string;
-  image: string;
 }
 
-export interface Problem {
-  image: string;
-  text: string;
+export type AudienceIcon = 'board' | 'code' | 'building';
+
+export interface CaseStudySection {
+  title: string;
+  paragraphs: string[];
+}
+
+export interface Stat {
+  number: string;
+  label: string;
+}
+
+export interface CaseStudy {
+  slug: string;
+  /** Not published yet: no card on the home page and no page under /case-studies */
+  draft?: boolean;
+  client: string;
+  /** Optional client logo; the client name is shown as text without it */
+  logo?: string;
+  url?: string;
+  industry: string;
+  country?: string;
+  scope: string;
+  title: string;
+  /** Lead paragraph, also used on the home page card */
+  summary: string;
+  /** The one number the case study is remembered by */
+  heroStat: Stat;
+  results: Stat[];
+  sections: CaseStudySection[];
+  /** Numbered process, e.g. how the rollout went */
+  steps?: {
+    title: string;
+    items: Array<{ title: string; description: string }>;
+  };
+  /** Outcome list; `lead` is rendered bold in front of `text` */
+  outcomes?: {
+    title: string;
+    items: Array<{ lead?: string; text: string }>;
+    closing?: string;
+  };
+  /** Matches Testimonial.author to show the client's quote on the case study page */
+  testimonialAuthor?: string;
 }
 
 export interface Testimonial {
@@ -55,7 +95,6 @@ export interface SiteContent {
     linkedin: string;
   };
 
-  TRAINING_PRICE: number;
 
   TEAM_MEMBERS: TeamMember[];
   TRAINING_FEATURES: string[];
@@ -63,9 +102,21 @@ export interface SiteContent {
   PROCESS_STEPS: ProcessStep[];
   AUTOMATION_AREAS: AutomationArea[];
   WHY_CHOOSE_ITEMS: WhyChooseItem[];
-  PROBLEMS: Problem[];
-  PROBLEMS_WDROZENIA: Problem[];
   TESTIMONIALS: Testimonial[];
+
+  CASE_STUDIES: CaseStudy[];
+
+  CASE_STUDY_PAGE: {
+    EYEBROW: string;
+    BACK: string;
+    CLIENT: string;
+    INDUSTRY: string;
+    SCOPE: string;
+    RESULTS: string;
+    CTA_TITLE: string;
+    CTA_DESCRIPTION: string;
+    NOT_FOUND: string;
+  };
 
   HOME_PAGE: {
     HERO: {
@@ -75,48 +126,33 @@ export interface SiteContent {
       SUBTITLE: string;
       BUTTON_PRIMARY: string;
       BUTTON_SECONDARY: string;
-      PROOF: string;
-    };
-    FEATURED_CASE: {
-      EMOJI: string;
-      TEXT: string;
-      DESCRIPTION: string;
-      LINK: string;
+      PROOF: string[];
     };
     FOR_WHO: {
+      EYEBROW: string;
       TITLE: string;
       CARDS: Array<{
-        icon: string;
+        icon: AudienceIcon;
         title: string;
         description: string;
       }>;
     };
     WHY_US: {
+      EYEBROW: string;
       TITLE: string;
       CARDS: Array<{
-        icon: string;
         title: string;
         description: string;
       }>;
     };
-    CASE_STUDY: {
-      BADGE: string;
+    CASE_STUDIES: {
+      EYEBROW: string;
       TITLE: string;
-      INTRO: string;
-      WHAT_WE_DID: {
-        TITLE: string;
-        ITEMS: string[];
-      };
-      RESULTS: {
-        TITLE: string;
-        ITEMS: Array<{
-          number: string;
-          label: string;
-        }>;
-      };
+      READ_MORE: string;
       CTA: string;
     };
     NEWSLETTER: {
+      EYEBROW: string;
       TITLE: string;
       INTRO: string;
       BENEFITS: string[];
@@ -125,29 +161,12 @@ export interface SiteContent {
       BUTTON: string;
       DISCLAIMER: string;
     };
-    SOLUTIONS: {
-      TITLE: string;
-      DESCRIPTION: string;
-      SUBHEADING: string;
-      CARDS: {
-        TRAINING: {
-          TITLE: string;
-          DESCRIPTION: string;
-          LINK: string;
-          URL: string;
-        };
-        FLOWONE: {
-          TITLE: string;
-          DESCRIPTION: string;
-          LINK: string;
-          URL: string;
-        };
-      };
-    };
     TESTIMONIALS: {
+      EYEBROW: string;
       TITLE: string;
     };
     CONTACT: {
+      EYEBROW: string;
       TITLE: string;
       SUBTITLE: string;
       BENEFITS: string[];
@@ -160,8 +179,10 @@ export interface SiteContent {
   };
 
   NAV: {
+    HOME: string;
     TRAINING: string;
     IMPLEMENTATIONS: string;
+    CASE_STUDIES: string;
     TEAM: string;
     CONTACT: string;
     URLS: {
@@ -204,14 +225,16 @@ export interface SiteContent {
     TITLE: string;
   };
 
-  FLOW_ONE_COMPONENT: {
+  DELIVERABLES: {
+    EYEBROW: string;
     TITLE: string;
-    DESCRIPTION: string;
-    GOAL: {
-      TITLE: string;
-      DESCRIPTION: string;
-      BILLING: string;
-    };
+    LEAD: string;
+    ITEMS: Array<{ title: string; description: string }>;
+    LINK_IMPLEMENTATIONS: string;
+    LINK_TRAINING: string;
+  };
+
+  IMPLEMENTATION: {
     PROCESS_TITLE: string;
     AREAS: {
       TITLE: string;
@@ -231,10 +254,10 @@ export interface SiteContent {
     TITLE: string;
     DESCRIPTION: string;
     FEATURES_TITLE: string;
-    PRICE: {
+    BOOK: {
       TITLE: string;
-      VALUE: number;
-      NOTE: string;
+      DESCRIPTION: string;
+      BUTTON: string;
     };
     AGENDA: {
       TITLE: string;
@@ -245,6 +268,8 @@ export interface SiteContent {
   TEAM_COMPONENT: {
     TITLE: string;
     DESCRIPTION: string;
+    SHOW_MORE: string;
+    SHOW_LESS: string;
   };
 
   CTA_COMPONENT: {
