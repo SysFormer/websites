@@ -35,7 +35,6 @@ export const ImplementationProcess: React.FC = () => {
           <ul className={styles.areas}>
             {content.AUTOMATION_AREAS.map((area, index) => (
               <Reveal as="li" key={area.title} delay={(index % 3) * 70} className={styles.area}>
-                <span className="num">{index + 1}</span>
                 <h3>{area.title}</h3>
                 <p>{area.description}</p>
               </Reveal>

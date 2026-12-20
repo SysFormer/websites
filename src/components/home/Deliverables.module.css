@@ -21,10 +21,9 @@
 }
 
 .item h3 {
-  margin-top: 0.5rem;
-  font-size: 1.3rem;
-  line-height: 1.2;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.45rem, 2.1vw, 1.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
 }
 
 .item p {

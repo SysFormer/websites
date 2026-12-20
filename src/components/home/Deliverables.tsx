@@ -26,15 +26,14 @@ export const Deliverables: React.FC<DeliverablesProps> = ({ withLinks = false, s
           <p className="section-lead">{copy.LEAD}</p>
         </div>
 
-        <ol className={sunken ? `${styles.grid} ${styles.onSunken}` : styles.grid}>
+        <ul className={sunken ? `${styles.grid} ${styles.onSunken}` : styles.grid}>
           {copy.ITEMS.map((item, index) => (
             <Reveal as="li" key={item.title} delay={(index % 3) * 70} className={styles.item}>
-              <span className="num">{index + 1}</span>
               <h3>{item.title}</h3>
               <p>{item.description}</p>
             </Reveal>
           ))}
-        </ol>
+        </ul>
 
         {withLinks && (
           <div className={styles.links}>

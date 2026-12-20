@@ -4,6 +4,10 @@ export interface TeamMember {
   name: string;
   role: string;
   image: string;
+  /** Two or three sentences, always visible */
+  bio?: string;
+  /** Shown after "show more" */
+  more?: string;
 }
 
 export interface AgendaItem {
@@ -263,6 +267,8 @@ export interface SiteContent {
   TEAM_COMPONENT: {
     TITLE: string;
     DESCRIPTION: string;
+    SHOW_MORE: string;
+    SHOW_LESS: string;
   };
 
   CTA_COMPONENT: {

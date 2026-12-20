@@ -526,6 +526,8 @@ const en: SiteContent = {
   TEAM_COMPONENT: {
     TITLE: "SysFormers Team",
     DESCRIPTION: "Behind the company's success are experienced specialists with a passion for optimization and automation.",
+    SHOW_MORE: "Show more",
+    SHOW_LESS: "Show less",
   },
 
   CTA_COMPONENT: {

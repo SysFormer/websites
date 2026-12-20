@@ -526,6 +526,8 @@ const pl: SiteContent = {
   TEAM_COMPONENT: {
     TITLE: "Zespół SysFormers",
     DESCRIPTION: "Za sukcesem firmy stoją doświadczeni specjaliści z pasją do optymalizacji i automatyzacji.",
+    SHOW_MORE: "Więcej",
+    SHOW_LESS: "Mniej",
   },
 
   CTA_COMPONENT: {
