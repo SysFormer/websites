@@ -224,7 +224,7 @@ const pl: SiteContent = {
       summary: "Dla Columbus Energy automatyzujemy procesy, wdrażamy agentów AI i szkolimy zespoły — od zarządu po inżynierię. Efekt: ponad 2000 godzin powtarzalnej pracy mniej każdego miesiąca.",
       heroStat: { number: "2000+", label: "godzin pracy oszczędzanych miesięcznie dzięki automatyzacjom i agentom AI" },
       results: [
-        { number: "600", label: "godzin miesięcznie oszczędza sama optymalizacja CRM-u" },
+        { number: "600", label: "godzin miesięcznie oszczędza sama optymalizacja systemów informatycznych" },
         { number: "Dziesiątki", label: "wdrożonych automatyzacji" },
         { number: "90", label: "pracowników pracuje z AI na co dzień" },
         { number: "4", label: "działy po dedykowanych szkoleniach: zarząd, dział prawny, księgowość, IT" },
@@ -242,7 +242,7 @@ const pl: SiteContent = {
         items: [
           {
             title: "Automatyzacje procesów",
-            description: "Zmapowaliśmy, jak pracuje każdy zespół, i wdrożyliśmy dziesiątki automatyzacji powtarzalnych zadań. Sama optymalizacja CRM-u oszczędza 600 godzin pracy miesięcznie.",
+            description: "Zmapowaliśmy, jak pracuje każdy zespół, i wdrożyliśmy dziesiątki automatyzacji powtarzalnych zadań. Sama optymalizacja systemów informatycznych oszczędza 600 godzin pracy miesięcznie.",
           },
           {
             title: "Agenci AI",
@@ -491,7 +491,7 @@ const pl: SiteContent = {
       },
       {
         title: "Optymalizacja",
-        description: "Porządkujemy i przyspieszamy procesy, które już działają. Sama optymalizacja CRM-u oszczędza u klienta 600 godzin pracy miesięcznie.",
+        description: "Porządkujemy i przyspieszamy procesy, które już działają. Sama optymalizacja systemów informatycznych oszczędza u klienta 600 godzin pracy miesięcznie.",
       },
       {
         title: "Serwery MCP",

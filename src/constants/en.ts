@@ -224,7 +224,7 @@ const en: SiteContent = {
       summary: "For Columbus Energy we automate processes, deploy AI agents and train teams, from the management board to engineering. The result: over 2,000 hours of repetitive work taken off people's desks every month.",
       heroStat: { number: "2000+", label: "working hours saved every month by automations and AI agents" },
       results: [
-        { number: "600", label: "hours a month saved by the CRM optimization alone" },
+        { number: "600", label: "hours a month saved by optimizing IT systems alone" },
         { number: "Dozens", label: "of automations in production" },
         { number: "90", label: "employees working with AI every day" },
         { number: "4", label: "departments with dedicated training: management, legal, accounting, IT" },
@@ -242,7 +242,7 @@ const en: SiteContent = {
         items: [
           {
             title: "Process automation",
-            description: "We mapped how each team works and put dozens of automations of repetitive tasks into production. The CRM optimization alone saves 600 working hours a month.",
+            description: "We mapped how each team works and put dozens of automations of repetitive tasks into production. Optimizing IT systems alone saves 600 working hours a month.",
           },
           {
             title: "AI agents",
@@ -491,7 +491,7 @@ const en: SiteContent = {
       },
       {
         title: "Optimization",
-        description: "We tidy up and speed up the processes you already run. Optimizing a CRM alone saves one client 600 working hours a month.",
+        description: "We tidy up and speed up the processes you already run. Optimizing IT systems alone saves one client 600 working hours a month.",
       },
       {
         title: "MCP servers",
