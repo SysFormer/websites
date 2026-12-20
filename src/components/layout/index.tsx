@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useContent } from "../../hooks/useContent";
 import { ThemeToggle } from "../shared/ThemeToggle";
+import { LanguageSwitch } from "../shared/LanguageSwitch";
 import { asset } from "../../constants/links";
 import styles from "./layout.module.css";
 
@@ -87,6 +88,7 @@ export const Navbar: React.FC = () => {
         </nav>
 
         <div className={styles.actions}>
+          <LanguageSwitch />
           <ThemeToggle />
           <button type="button" className={`btn btn--primary ${styles.cta}`} onClick={() => goToSection("kontakt")}>
             {NAV.CONTACT}

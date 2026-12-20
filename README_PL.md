@@ -17,7 +17,16 @@ npm ci
 npm run dev
 ```
 
-Język w trybie dev przełącza parametr `?lang=pl` lub `?lang=en` (zapisuje się w `localStorage`).
+## Język
+
+Obie wersje językowe są w każdym buildzie; w belce jest przycisk PL/EN. Język wybierany jest w tej kolejności:
+
+1. parametr `?lang=pl` lub `?lang=en` w adresie,
+2. wcześniejszy wybór odwiedzającego (`localStorage`),
+3. domena `potega.ai` → polski,
+4. język przeglądarki (polski → PL, pozostałe → EN).
+
+Adresy podstron są tłumaczone (`/szkolenie` ↔ `/training`, `/wdrozenia` ↔ `/implementations`): link w jednym języku otwiera się też w drugim i jest podmieniany na właściwy. Strony prawne są tylko po polsku.
 
 Pozostałe komendy: `npm run build`, `npm run lint`, `npm run preview`.
 
@@ -38,7 +47,7 @@ src/
 ├── constants/
 │   ├── pl.ts, en.ts cała treść strony w obu językach
 │   └── links.ts     adresy zewnętrzne (Calendly, newsletter)
-├── i18n/            typy treści i wykrywanie języka po domenie
+├── i18n/            typy treści, wykrywanie języka, tłumaczenie adresów podstron
 ├── pages/           HomePage, SzkoleniePage, WdrozeniaPage, CaseStudyPage, strony prawne
 └── styles/global.css  system designu: tokeny, typografia, przyciski, animacje
 ```

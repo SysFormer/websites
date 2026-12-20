@@ -86,6 +86,15 @@ export interface Testimonial {
 }
 
 export interface SiteContent {
+  META: {
+    /** Browser tab title */
+    TITLE: string;
+  };
+  LANGUAGE_SWITCH: {
+    /** Code shown on the button, i.e. the language it switches to */
+    TARGET_CODE: string;
+    LABEL: string;
+  };
   CONTACT: {
     email: string;
     phone: string;

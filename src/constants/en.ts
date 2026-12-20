@@ -1,6 +1,15 @@
 import type { SiteContent } from '../i18n/types';
 
 const en: SiteContent = {
+  META: {
+    TITLE: "SysFormers — AI Automation for Business | Fast, without corporate overhead",
+  },
+
+  LANGUAGE_SWITCH: {
+    TARGET_CODE: "PL",
+    LABEL: "Przełącz na polski",
+  },
+
   CONTACT: {
     email: "kontakt@sysformer.com",
     phone: "+48 692 311 723",
