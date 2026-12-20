@@ -18,16 +18,12 @@
   gap: 1rem;
   padding: clamp(1.75rem, 3.5vw, 2.75rem);
   border: 1px solid var(--line-strong);
-  border-radius: var(--radius-lg);
   background: var(--bg-raised);
   box-shadow: var(--shadow);
 }
 
 .priceLabel {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.875rem;
   color: var(--ink-3);
 }
 
@@ -58,7 +54,6 @@
   grid-template-columns: repeat(3, 1fr);
   gap: 1px;
   border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
   background: var(--line);
   overflow: hidden;
 }
@@ -69,14 +64,6 @@
   align-content: start;
   padding: clamp(1.5rem, 2.6vw, 2.25rem);
   background: var(--bg-sunken);
-}
-
-.agendaNumber {
-  margin-bottom: 1rem;
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  letter-spacing: 0.06em;
-  color: var(--accent);
 }
 
 .agendaItem h3 {

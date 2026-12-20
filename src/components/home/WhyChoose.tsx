@@ -15,7 +15,7 @@ export const WhyChoose: React.FC = () => {
           <ol className={styles.list}>
             {content.WHY_CHOOSE_ITEMS.map((item, index) => (
               <Reveal as="li" key={item.title} className={styles.item}>
-                <span className={styles.index}>{String(index + 1).padStart(2, "0")}</span>
+                <span className="num">{index + 1}</span>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
               </Reveal>

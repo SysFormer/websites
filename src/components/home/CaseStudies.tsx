@@ -21,15 +21,15 @@ export const CaseStudies: React.FC = () => {
         <div className={styles.list}>
           {content.CASE_STUDIES.map((study) => (
             <Reveal as="article" key={study.slug} className={styles.card}>
+              <Link to={`/${CASE_STUDIES_PATH}/${study.slug}`} className={styles.stat}>
+                <span className={styles.statNumber}>{study.heroStat.number}</span>
+                <span className={styles.statLabel}>{study.heroStat.label}</span>
+              </Link>
+
               <div className={styles.body}>
-                <div className={styles.meta}>
-                  {study.logo ? (
-                    <img src={study.logo} alt={study.client} className={styles.logo} />
-                  ) : (
-                    <span className={styles.client}>{study.client}</span>
-                  )}
-                  <span className={styles.industry}>{study.industry}</span>
-                </div>
+                <p className="eyebrow">
+                  {[study.client, study.industry, study.country].filter(Boolean).join(" · ")}
+                </p>
                 <h3 className={styles.title}>{study.title}</h3>
                 <p className={styles.summary}>{study.summary}</p>
                 <Link to={`/${CASE_STUDIES_PATH}/${study.slug}`} className="text-link">
@@ -37,15 +37,6 @@ export const CaseStudies: React.FC = () => {
                   <ArrowRightIcon />
                 </Link>
               </div>
-
-              <dl className={styles.results}>
-                {study.results.map((result) => (
-                  <div key={result.label} className={styles.result}>
-                    <dt>{result.number}</dt>
-                    <dd>{result.label}</dd>
-                  </div>
-                ))}
-              </dl>
             </Reveal>
           ))}
         </div>

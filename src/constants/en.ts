@@ -16,27 +16,27 @@ const en: SiteContent = {
     {
       name: "Michał Kurdziel",
       role: "CEO & Founder",
-      image: `${import.meta.env.BASE_URL}image/kurdziel.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/kurdziel.webp`,
     },
     {
       name: "Ricardo Ribeiro",
       role: "Automation Manager",
-      image: `${import.meta.env.BASE_URL}image/ribeiro.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/ribeiro.webp`,
     },
     {
       name: "Mateusz Król",
       role: "Automation Specialist",
-      image: `${import.meta.env.BASE_URL}image/mateusz.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/mateusz.webp`,
     },
     {
       name: "Łukasz Corn",
       role: "Senior DevSecOps",
-      image: `${import.meta.env.BASE_URL}image/lukasz.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/lukasz.webp`,
     },
     {
       name: "Artur Spychalla",
       role: "DevOps",
-      image: `${import.meta.env.BASE_URL}image/artur.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/artur.webp`,
     },
   ],
 
@@ -203,6 +203,61 @@ const en: SiteContent = {
 
   CASE_STUDIES: [
     {
+      slug: "columbus-energy",
+      client: "Columbus Energy",
+      url: "https://columbusenergy.pl/",
+      industry: "Renewable energy",
+      country: "Poland",
+      scope: "Claude rollout, AI policy, training",
+      title: "An automation project that turned into a company-wide Claude rollout",
+      summary: "We came in to automate processes. Claude ended up as a standard working tool across the company, from the board and legal to accounting and engineering.",
+      heroStat: { number: "90", label: "employees with Claude licenses" },
+      results: [
+        { number: "90", label: "Claude licenses across the company" },
+        { number: "4", label: "departments with dedicated training: management, legal, accounting, IT" },
+        { number: "17", label: "people in the IT team trained on Claude, Claude Code and Cowork" },
+      ],
+      sections: [
+        {
+          title: "The client",
+          paragraphs: [
+            "Columbus Energy is a publicly listed Polish energy company working in solar PV, energy storage and energy management. We were engaged for process automation. As the work progressed, the client asked us to bring Claude to the whole organization.",
+          ],
+        },
+      ],
+      steps: {
+        title: "How we rolled it out",
+        items: [
+          {
+            title: "Discovery",
+            description: "Mapped how each team works and where Claude saves the most time.",
+          },
+          {
+            title: "Governance",
+            description: "Wrote the company AI usage policy with IT leadership and moved teams onto company-managed Claude licenses.",
+          },
+          {
+            title: "Role-based training",
+            description: "Separate sessions for management, legal, accounting and the IT team (developers, PMs, QA, data engineers), each built around that team's real work.",
+          },
+          {
+            title: "Rollout into daily work",
+            description: "Worked alongside teams to turn training into everyday use: Claude Code and Cowork for engineering, Claude for documents, analysis and communication elsewhere.",
+          },
+        ],
+      },
+      outcomes: {
+        title: "Outcome",
+        items: [
+          { lead: "Claude is a company standard", text: "90 employees work with it every day" },
+          { lead: "Clear rules", text: "an AI usage policy agreed with IT leadership" },
+          { lead: "Engineering on Claude Code and Cowork", text: "with shared team context kept in CLAUDE.md" },
+          { lead: "Departments moving from training to daily workflows", text: "starting with accounting" },
+        ],
+        closing: "We now run the same approach (discovery, governance, role-based training, rollout into daily work) for other large companies.",
+      },
+    },
+    {
       slug: "cookie3",
       client: "Cookie3",
       logo: `${import.meta.env.BASE_URL}image/clients/cookie3.svg`,
@@ -211,29 +266,35 @@ const en: SiteContent = {
       scope: "Finance, Business Development, documentation",
       title: "Cookie3 — automating finance and BD in Web3",
       summary: "We automated finance and BD processes — from 5 systems down to 2, saving hundreds of hours annually.",
-      intro: "Cookie3 is a Web3 analytics platform helping blockchain projects understand their users.",
+      heroStat: { number: "100+", label: "hours saved / month" },
+      results: [
+        { number: "5 → 2", label: "systems" },
+        { number: "100+", label: "hours saved / month" },
+        { number: "1", label: "single source of truth" },
+      ],
       sections: [
+        {
+          title: "The client",
+          paragraphs: [
+            "Cookie3 is a Web3 analytics platform helping blockchain projects understand their users.",
+          ],
+        },
         {
           title: "The challenge",
           paragraphs: [
             "Rapid growth meant chaos in processes — growing documentation, scattered systems, manual tasks eating up team time.",
           ],
         },
-        {
-          title: "What we did",
-          items: [
-            "Automated financial processes — from invoicing to reporting",
-            "Streamlined Business Development workflow",
-            "Organized documentation and information flow",
-            "Integrated systems: from 5 tools down to 2",
-          ],
-        },
       ],
-      results: [
-        { number: "5 → 2", label: "systems" },
-        { number: "100+", label: "hours saved / month" },
-        { number: "1", label: "single source of truth" },
-      ],
+      outcomes: {
+        title: "What we did",
+        items: [
+          { text: "Automated financial processes — from invoicing to reporting" },
+          { text: "Streamlined Business Development workflow" },
+          { text: "Organized documentation and information flow" },
+          { text: "Integrated systems: from 5 tools down to 2" },
+        ],
+      },
       testimonialAuthor: "Wojtek Mrówka",
     },
   ],

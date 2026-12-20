@@ -19,15 +19,9 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
       return saved;
     }
 
-    // Check system preference
-    if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
-      document.documentElement.setAttribute('data-theme', 'light');
-      return 'light';
-    }
-
-    // Default to dark
-    document.documentElement.setAttribute('data-theme', 'dark');
-    return 'dark';
+    // Light is the designed default; dark is opt-in via the toggle
+    document.documentElement.setAttribute('data-theme', 'light');
+    return 'light';
   });
 
   useEffect(() => {

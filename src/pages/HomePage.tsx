@@ -38,7 +38,6 @@ export const HomePage: React.FC = () => {
       <main>
         {/* HERO */}
         <section className={styles.hero}>
-          <div className={styles.heroGrid} aria-hidden="true" />
           <div className={`container ${styles.heroInner}`}>
             <div className={styles.heroCopy}>
               <p className="eyebrow">{HERO.LABEL}</p>
@@ -111,7 +110,7 @@ export const HomePage: React.FC = () => {
             <ol className={styles.whyGrid}>
               {WHY_US.CARDS.map((card, index) => (
                 <Reveal as="li" key={card.title} delay={index * 70} className={styles.whyCard}>
-                  <span className={styles.whyIndex}>{String(index + 1).padStart(2, "0")}</span>
+                  <span className="num">{index + 1}</span>
                   <h3>{card.title}</h3>
                   <p>{card.description}</p>
                 </Reveal>

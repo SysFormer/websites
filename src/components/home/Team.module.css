@@ -10,20 +10,14 @@
   align-content: start;
 }
 
+/* Portraits are background-free cut-outs, so every person sits on the same mint backdrop */
 .photo {
   width: 100%;
   aspect-ratio: 4 / 5;
   margin-bottom: 0.9rem;
-  border-radius: var(--radius);
   object-fit: cover;
   object-position: center top;
-  background: var(--bg-raised);
-  filter: grayscale(1);
-  transition: filter 0.4s;
-}
-
-.member:hover .photo {
-  filter: none;
+  background: var(--mint);
 }
 
 .member h3 {
@@ -33,11 +27,8 @@
 }
 
 .member p {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--ink-3);
+  font-size: 0.9rem;
+  color: var(--ink-2);
 }
 
 @media (max-width: 980px) {

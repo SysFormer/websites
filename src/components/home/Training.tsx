@@ -54,7 +54,7 @@ export const Training: React.FC = () => {
           <ol className={styles.agenda}>
             {content.AGENDA_ITEMS.map((item, index) => (
               <Reveal as="li" key={item.number} delay={(index % 3) * 70} className={styles.agendaItem}>
-                <span className={styles.agendaNumber}>{item.number}</span>
+                <span className="num">{Number(item.number)}</span>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
               </Reveal>

@@ -2,7 +2,7 @@ import React, { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Navbar, Footer } from "@components/layout";
 import { ContactCta } from "@components/shared/ContactCta";
-import { ArrowLeftIcon, CheckIcon } from "@components/shared/Icons";
+import { ArrowLeftIcon } from "@components/shared/Icons";
 import { Reveal } from "@components/shared/Reveal";
 import { TestimonialCard } from "@components/home/Testimonials";
 import { useContent } from "../hooks/useContent";
@@ -17,7 +17,7 @@ export const CaseStudyPage: React.FC = () => {
   useEffect(() => {
     if (!study) return;
     const previous = document.title;
-    document.title = `${study.title} | Sysformer`;
+    document.title = `${study.client} — case study | Sysformer`;
     return () => {
       document.title = previous;
     };
@@ -46,45 +46,35 @@ export const CaseStudyPage: React.FC = () => {
   }
 
   const testimonial = content.TESTIMONIALS.find((item) => item.author === study.testimonialAuthor);
-  const facts = [
-    { label: copy.CLIENT, value: study.client, url: study.url },
-    { label: copy.INDUSTRY, value: study.industry },
-    { label: copy.SCOPE, value: study.scope },
-  ];
 
   return (
     <>
       <Navbar />
       <main>
         <header className={styles.hero}>
-          <div className={styles.heroGrid} aria-hidden="true" />
           <div className={`container ${styles.heroInner}`}>
             {backLink}
-            <p className="eyebrow">{copy.EYEBROW}</p>
+            <p className="eyebrow">
+              {study.url ? (
+                <a href={study.url} target="_blank" rel="noopener noreferrer" className={styles.clientLink}>
+                  {study.client}
+                </a>
+              ) : (
+                study.client
+              )}
+              {[study.industry, study.country].filter(Boolean).map((item) => ` · ${item}`)}
+            </p>
             <h1 className={styles.title}>{study.title}</h1>
-            <p className={styles.intro}>{study.intro}</p>
-
-            <dl className={styles.facts}>
-              {facts.map((fact) => (
-                <div key={fact.label}>
-                  <dt>{fact.label}</dt>
-                  <dd>
-                    {fact.url ? (
-                      <a href={fact.url} target="_blank" rel="noopener noreferrer">
-                        {fact.value}
-                      </a>
-                    ) : (
-                      fact.value
-                    )}
-                  </dd>
-                </div>
-              ))}
-            </dl>
+            <p className={styles.lead}>{study.summary}</p>
           </div>
         </header>
 
-        <section className={styles.resultsBand} aria-label={copy.RESULTS}>
-          <dl className={`container ${styles.results}`}>
+        <section className="container" aria-label={copy.RESULTS}>
+          <div className={styles.heroStat}>
+            <p className={styles.heroStatNumber}>{study.heroStat.number}</p>
+            <p className={styles.heroStatLabel}>{study.heroStat.label}</p>
+          </div>
+          <dl className={styles.results}>
             {study.results.map((result) => (
               <div key={result.label} className={styles.result}>
                 <dt>{result.number}</dt>
@@ -98,21 +88,45 @@ export const CaseStudyPage: React.FC = () => {
           {study.sections.map((section) => (
             <Reveal as="section" key={section.title} className={styles.block}>
               <h2>{section.title}</h2>
-              <div className={styles.blockContent}>
-                {section.paragraphs?.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
-                {section.items && (
-                  <ul className="check-list">
-                    {section.items.map((item) => (
-                      <li key={item}>
-                        <CheckIcon />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
+              {section.paragraphs.map((paragraph) => (
+                <p key={paragraph} className={styles.prose}>
+                  {paragraph}
+                </p>
+              ))}
             </Reveal>
           ))}
+
+          {study.steps && (
+            <Reveal as="section" className={styles.block}>
+              <h2>{study.steps.title}</h2>
+              <ol className={styles.steps}>
+                {study.steps.items.map((step, index) => (
+                  <li key={step.title}>
+                    <span className="num">{index + 1}</span>
+                    <div>
+                      <h3>{step.title}</h3>
+                      <p>{step.description}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </Reveal>
+          )}
+
+          {study.outcomes && (
+            <Reveal as="section" className={styles.block}>
+              <h2>{study.outcomes.title}</h2>
+              <ul className={styles.outcomes}>
+                {study.outcomes.items.map((item) => (
+                  <li key={item.text}>
+                    {item.lead && <strong>{item.lead}: </strong>}
+                    {item.text}
+                  </li>
+                ))}
+              </ul>
+              {study.outcomes.closing && <p className={styles.prose}>{study.outcomes.closing}</p>}
+            </Reveal>
+          )}
 
           {testimonial && (
             <Reveal className={styles.testimonial}>

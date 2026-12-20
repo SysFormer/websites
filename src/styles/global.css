@@ -11,65 +11,68 @@
   box-sizing: border-box;
 }
 
+/* Light is the default look; dark is opt-in through the theme toggle. */
 :root,
-[data-theme='dark'] {
-  color-scheme: dark;
-
-  --bg: #090c0a;
-  --bg-raised: #0f1411;
-  --bg-sunken: #060807;
-  --line: rgba(232, 240, 235, 0.1);
-  --line-strong: rgba(232, 240, 235, 0.2);
-
-  --ink: #eef2ef;
-  --ink-2: #a8b2ac;
-  --ink-3: #6c7771;
-
-  --accent: #3ddc84;
-  --accent-soft: rgba(61, 220, 132, 0.12);
-  --accent-solid: #3ddc84;
-  --on-accent: #04140b;
-
-  --logo-filter: brightness(0) invert(1);
-  --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
-  --grid-line: rgba(232, 240, 235, 0.05);
-}
-
 [data-theme='light'] {
   color-scheme: light;
 
-  --bg: #f5f4ee;
-  --bg-raised: #fcfbf8;
-  --bg-sunken: #eceae2;
-  --line: rgba(16, 24, 19, 0.12);
-  --line-strong: rgba(16, 24, 19, 0.24);
+  --bg: #ffffff;
+  --bg-raised: #ffffff;
+  --bg-sunken: #f5f6f5;
+  --line: #e2e4e2;
+  --line-strong: #c9ccc9;
 
-  --ink: #101813;
-  --ink-2: #48534c;
-  --ink-3: #78827c;
+  --ink: #0b0b0b;
+  --ink-2: #555a56;
+  --ink-3: #868c88;
 
-  --accent: #0c7a43;
-  --accent-soft: rgba(12, 122, 67, 0.1);
-  --accent-solid: #3ddc84;
-  --on-accent: #04140b;
+  /* Mint is the brand block colour; it always carries near-black text */
+  --mint: #b9f5d3;
+  --on-mint: #0b0b0b;
+  --accent: #0b8a4c;
+  --accent-soft: #e9fbf1;
+
+  --btn-bg: #0b0b0b;
+  --btn-fg: #ffffff;
+  --btn-bg-hover: #2b2e2c;
 
   --logo-filter: brightness(0);
-  --shadow: 0 24px 60px -28px rgba(16, 24, 19, 0.25);
-  --grid-line: rgba(16, 24, 19, 0.06);
+  --shadow: 0 30px 60px -30px rgba(11, 11, 11, 0.18);
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b0c0b;
+  --bg-raised: #121412;
+  --bg-sunken: #060706;
+  --line: rgba(255, 255, 255, 0.13);
+  --line-strong: rgba(255, 255, 255, 0.24);
+
+  --ink: #f4f6f4;
+  --ink-2: #aab1ac;
+  --ink-3: #727a75;
+
+  --mint: #b9f5d3;
+  --on-mint: #0b0b0b;
+  --accent: #b9f5d3;
+  --accent-soft: rgba(185, 245, 211, 0.12);
+
+  --btn-bg: #b9f5d3;
+  --btn-fg: #0b0b0b;
+  --btn-bg-hover: #d6fae5;
+
+  --logo-filter: brightness(0) invert(1);
+  --shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.8);
 }
 
 :root {
-  --font-display: 'Bricolage Grotesque Variable', 'Geist Variable', system-ui, sans-serif;
-  --font-body: 'Geist Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --font-mono: 'Geist Mono Variable', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-display: 'Space Grotesk Variable', system-ui, sans-serif;
+  --font-body: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
-  --radius-sm: 8px;
-  --radius: 14px;
-  --radius-lg: 22px;
-
-  --container: 1200px;
+  --container: 1160px;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
-  --section-y: clamp(4.5rem, 9vw, 8rem);
+  --section-y: clamp(4.5rem, 9vw, 7.5rem);
   --nav-h: 72px;
 
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -126,7 +129,7 @@ h2,
 h3,
 h4 {
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 700;
   color: var(--ink);
   text-wrap: balance;
 }
@@ -136,14 +139,13 @@ p {
 }
 
 ::selection {
-  background: var(--accent-solid);
-  color: var(--on-accent);
+  background: var(--mint);
+  color: var(--on-mint);
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--ink);
   outline-offset: 3px;
-  border-radius: 4px;
 }
 
 /* --------------------------------------------------------------------------
@@ -174,9 +176,9 @@ p {
 }
 
 .section-title {
-  font-size: clamp(1.9rem, 3.6vw, 3rem);
-  line-height: 1.06;
-  letter-spacing: -0.03em;
+  font-size: clamp(2rem, 3.8vw, 3.1rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
 }
 
 .section-lead {
@@ -190,30 +192,26 @@ p {
    Primitives
    -------------------------------------------------------------------------- */
 
+/* Quiet meta line above a heading */
 .eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.95rem;
   color: var(--ink-3);
 }
 
-.eyebrow::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--accent);
+/* Numbered mint dot, used for steps and indexed lists */
+.num {
+  display: grid;
+  place-items: center;
   flex: none;
-}
-
-.eyebrow b {
-  font-weight: 500;
-  color: var(--accent);
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  background: var(--mint);
+  color: var(--on-mint);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1;
 }
 
 .btn {
@@ -227,7 +225,7 @@ p {
   border: 1px solid transparent;
   font-family: var(--font-body);
   font-size: 0.95rem;
-  font-weight: 550;
+  font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.005em;
   text-align: center;
@@ -249,12 +247,12 @@ p {
 }
 
 .btn--primary {
-  background: var(--accent-solid);
-  color: var(--on-accent);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
 }
 
 .btn--primary:hover {
-  background: #5cf09c;
+  background: var(--btn-bg-hover);
 }
 
 .btn--ghost {
@@ -266,22 +264,23 @@ p {
   border-color: var(--ink);
 }
 
+/* On a mint block */
 .btn--ink {
-  background: var(--on-accent);
-  color: #f2f6f3;
+  background: var(--on-mint);
+  color: #ffffff;
 }
 
 .btn--ink:hover {
-  background: #0b2416;
+  background: #2b2e2c;
 }
 
-.btn--on-accent {
-  border-color: rgba(4, 20, 11, 0.35);
-  color: var(--on-accent);
+.btn--on-mint {
+  border-color: rgba(11, 11, 11, 0.35);
+  color: var(--on-mint);
 }
 
-.btn--on-accent:hover {
-  border-color: var(--on-accent);
+.btn--on-mint:hover {
+  border-color: var(--on-mint);
 }
 
 .btn--block {
@@ -297,8 +296,11 @@ p {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  font-weight: 550;
-  color: var(--accent);
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
   transition: gap 0.25s var(--ease);
 }
 

@@ -16,27 +16,27 @@ const pl: SiteContent = {
     {
       name: "Michał Kurdziel",
       role: "CEO & Founder",
-      image: `${import.meta.env.BASE_URL}image/kurdziel.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/kurdziel.webp`,
     },
     {
       name: "Ricardo Ribeiro",
       role: "Automation Manager",
-      image: `${import.meta.env.BASE_URL}image/ribeiro.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/ribeiro.webp`,
     },
     {
       name: "Mateusz Król",
       role: "Automation Specialist",
-      image: `${import.meta.env.BASE_URL}image/mateusz.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/mateusz.webp`,
     },
     {
       name: "Łukasz Corn",
       role: "Senior DevSecOps",
-      image: `${import.meta.env.BASE_URL}image/lukasz.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/lukasz.webp`,
     },
     {
       name: "Artur Spychalla",
       role: "DevOps",
-      image: `${import.meta.env.BASE_URL}image/artur.jpg`,
+      image: `${import.meta.env.BASE_URL}image/team/artur.webp`,
     },
   ],
 
@@ -203,6 +203,61 @@ const pl: SiteContent = {
 
   CASE_STUDIES: [
     {
+      slug: "columbus-energy",
+      client: "Columbus Energy",
+      url: "https://columbusenergy.pl/",
+      industry: "Energia odnawialna",
+      country: "Polska",
+      scope: "Wdrożenie Claude, polityka AI, szkolenia",
+      title: "Projekt automatyzacji, który przerodził się we wdrożenie Claude w całej firmie",
+      summary: "Przyszliśmy automatyzować procesy. Claude został standardowym narzędziem pracy w całej firmie — od zarządu i działu prawnego po księgowość i inżynierię.",
+      heroStat: { number: "90", label: "pracowników z licencjami Claude" },
+      results: [
+        { number: "90", label: "licencji Claude w całej firmie" },
+        { number: "4", label: "działy z dedykowanymi szkoleniami: zarząd, dział prawny, księgowość, IT" },
+        { number: "17", label: "osób w zespole IT przeszkolonych z Claude, Claude Code i Cowork" },
+      ],
+      sections: [
+        {
+          title: "Klient",
+          paragraphs: [
+            "Columbus Energy to notowana na giełdzie polska spółka energetyczna, działająca w obszarze fotowoltaiki, magazynów energii i zarządzania energią. Zaczęliśmy od automatyzacji procesów. W trakcie prac klient poprosił nas o wdrożenie Claude w całej organizacji.",
+          ],
+        },
+      ],
+      steps: {
+        title: "Jak to wdrożyliśmy",
+        items: [
+          {
+            title: "Discovery",
+            description: "Zmapowaliśmy, jak pracuje każdy zespół i gdzie Claude oszczędza najwięcej czasu.",
+          },
+          {
+            title: "Governance",
+            description: "Razem z kierownictwem IT napisaliśmy firmową politykę korzystania z AI i przenieśliśmy zespoły na licencje Claude zarządzane przez firmę.",
+          },
+          {
+            title: "Szkolenia dopasowane do ról",
+            description: "Osobne sesje dla zarządu, działu prawnego, księgowości i zespołu IT (developerzy, PM-owie, QA, inżynierowie danych), każda zbudowana wokół realnej pracy danego zespołu.",
+          },
+          {
+            title: "Wdrożenie w codzienną pracę",
+            description: "Pracowaliśmy razem z zespołami, żeby szkolenia przełożyły się na codzienne użycie: Claude Code i Cowork w inżynierii, Claude do dokumentów, analiz i komunikacji w pozostałych działach.",
+          },
+        ],
+      },
+      outcomes: {
+        title: "Efekt",
+        items: [
+          { lead: "Claude jest standardem w firmie", text: "90 pracowników korzysta z niego na co dzień" },
+          { lead: "Jasne zasady", text: "polityka korzystania z AI uzgodniona z kierownictwem IT" },
+          { lead: "Inżynieria na Claude Code i Cowork", text: "ze wspólnym kontekstem zespołu utrzymywanym w CLAUDE.md" },
+          { lead: "Działy przechodzą od szkoleń do codziennych workflowów", text: "zaczynając od księgowości" },
+        ],
+        closing: "To samo podejście (discovery, governance, szkolenia dopasowane do ról, wdrożenie w codzienną pracę) stosujemy teraz w innych dużych firmach.",
+      },
+    },
+    {
       slug: "cookie3",
       client: "Cookie3",
       logo: `${import.meta.env.BASE_URL}image/clients/cookie3.svg`,
@@ -211,29 +266,35 @@ const pl: SiteContent = {
       scope: "Finanse, Business Development, dokumentacja",
       title: "Cookie3 — automatyzacja finansów i BD w Web3",
       summary: "Zautomatyzowaliśmy finanse i procesy BD — z 5 systemów do 2, setki godzin oszczędności rocznie.",
-      intro: "Cookie3 to platforma Web3 analytics pomagająca projektom blockchain zrozumieć swoich użytkowników.",
+      heroStat: { number: "100+", label: "godzin oszczędności / miesiąc" },
+      results: [
+        { number: "5 → 2", label: "systemów" },
+        { number: "100+", label: "godzin oszczędności / miesiąc" },
+        { number: "1", label: "źródło prawdy dla danych" },
+      ],
       sections: [
+        {
+          title: "Klient",
+          paragraphs: [
+            "Cookie3 to platforma Web3 analytics pomagająca projektom blockchain zrozumieć swoich użytkowników.",
+          ],
+        },
         {
           title: "Wyzwanie",
           paragraphs: [
             "Szybki wzrost oznaczał chaos w procesach — rosnąca dokumentacja, rozproszone systemy, ręczne zadania zjadające czas zespołu.",
           ],
         },
-        {
-          title: "Co zrobiliśmy",
-          items: [
-            "Zautomatyzowaliśmy procesy finansowe — od faktur po raportowanie",
-            "Usprawniliśmy workflow Business Development",
-            "Uporządkowaliśmy dokumentację i przepływ informacji",
-            "Zintegrowaliśmy systemy: z 5 narzędzi do 2",
-          ],
-        },
       ],
-      results: [
-        { number: "5 → 2", label: "systemów" },
-        { number: "100+", label: "godzin oszczędności / miesiąc" },
-        { number: "1", label: "źródło prawdy dla danych" },
-      ],
+      outcomes: {
+        title: "Co zrobiliśmy",
+        items: [
+          { text: "Zautomatyzowaliśmy procesy finansowe — od faktur po raportowanie" },
+          { text: "Usprawniliśmy workflow Business Development" },
+          { text: "Uporządkowaliśmy dokumentację i przepływ informacji" },
+          { text: "Zintegrowaliśmy systemy: z 5 narzędzi do 2" },
+        ],
+      },
       testimonialAuthor: "Wojtek Mrówka",
     },
   ],

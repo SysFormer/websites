@@ -42,7 +42,7 @@ export const ContactCta: React.FC<ContactCtaProps> = ({ title, description, bene
                 {button}
                 <ArrowRightIcon />
               </a>
-              <a href={content.CONTACT.phoneLink} className="btn btn--on-accent">
+              <a href={content.CONTACT.phoneLink} className="btn btn--on-mint">
                 {content.CONTACT.phone}
               </a>
             </div>

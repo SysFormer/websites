@@ -31,23 +31,41 @@ export type AudienceIcon = 'board' | 'code' | 'building';
 
 export interface CaseStudySection {
   title: string;
-  paragraphs?: string[];
-  items?: string[];
+  paragraphs: string[];
+}
+
+export interface Stat {
+  number: string;
+  label: string;
 }
 
 export interface CaseStudy {
   slug: string;
   client: string;
+  /** Optional client logo; the client name is shown as text without it */
   logo?: string;
   url?: string;
   industry: string;
+  country?: string;
   scope: string;
   title: string;
-  /** One-liner used on cards and in the hero teaser */
+  /** Lead paragraph, also used on the home page card */
   summary: string;
-  intro: string;
+  /** The one number the case study is remembered by */
+  heroStat: Stat;
+  results: Stat[];
   sections: CaseStudySection[];
-  results: Array<{ number: string; label: string }>;
+  /** Numbered process, e.g. how the rollout went */
+  steps?: {
+    title: string;
+    items: Array<{ title: string; description: string }>;
+  };
+  /** Outcome list; `lead` is rendered bold in front of `text` */
+  outcomes?: {
+    title: string;
+    items: Array<{ lead?: string; text: string }>;
+    closing?: string;
+  };
   /** Matches Testimonial.author to show the client's quote on the case study page */
   testimonialAuthor?: string;
 }

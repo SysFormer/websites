@@ -5,13 +5,18 @@ import styles from "./TrustedBy.module.css";
 
 interface Client {
   name: string;
-  logo: string;
   url: string;
+  /** Without a logo file the name is set as a text wordmark */
+  logo?: string;
   /** Rendered logo height in px — tuned per mark so they read at equal optical size */
-  height: number;
+  height?: number;
 }
 
 const CLIENTS: Client[] = [
+  {
+    name: "Columbus Energy",
+    url: "https://columbusenergy.pl/",
+  },
   {
     name: "Cookie3",
     logo: asset("image/clients/cookie3.svg"),
@@ -37,7 +42,11 @@ export const TrustedBy: React.FC = () => {
           {CLIENTS.map((client) => (
             <li key={client.name}>
               <a href={client.url} target="_blank" rel="noopener noreferrer" className={styles.client}>
-                <img src={client.logo} alt={client.name} style={{ height: client.height }} />
+                {client.logo ? (
+                  <img src={client.logo} alt={client.name} style={{ height: client.height }} />
+                ) : (
+                  <span className={styles.wordmark}>{client.name}</span>
+                )}
               </a>
             </li>
           ))}

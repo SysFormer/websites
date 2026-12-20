@@ -3,8 +3,6 @@ import { useContent } from "../../hooks/useContent";
 import { Reveal } from "../shared/Reveal";
 import styles from "./FlowOne.module.css";
 
-const pad = (index: number) => String(index + 1).padStart(2, "0");
-
 export const FlowOne: React.FC = () => {
   const { content } = useContent();
   const copy = content.FLOW_ONE_COMPONENT;
@@ -32,7 +30,7 @@ export const FlowOne: React.FC = () => {
           <ol className={styles.steps}>
             {content.PROCESS_STEPS.map((step, index) => (
               <Reveal as="li" key={step.title} className={styles.step}>
-                <span className={styles.stepIndex}>{pad(index)}</span>
+                <span className="num">{index + 1}</span>
                 <div>
                   <h3>{step.title}</h3>
                   <p>{step.description}</p>
@@ -52,7 +50,7 @@ export const FlowOne: React.FC = () => {
           <ul className={styles.areas}>
             {content.AUTOMATION_AREAS.map((area, index) => (
               <Reveal as="li" key={area.title} delay={(index % 3) * 70} className={styles.area}>
-                <span className={styles.areaIndex}>{pad(index)}</span>
+                <span className="num">{index + 1}</span>
                 <h3>{area.title}</h3>
                 <p>{area.description}</p>
               </Reveal>
