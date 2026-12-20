@@ -32,7 +32,7 @@ generuje się przy buildzie (`vite.config.ts`).
 ```
 src/
 ├── components/
-│   ├── home/        sekcje stron (HeroFlow, CaseStudies, Testimonials, FlowOne, Training, Team…)
+│   ├── home/        sekcje stron (CaseStudies, Testimonials, FlowOne, Training, Team…)
 │   ├── layout/      Navbar i Footer
 │   └── shared/      Icons, Reveal, PageHero, ContactCta, ThemeToggle
 ├── constants/
