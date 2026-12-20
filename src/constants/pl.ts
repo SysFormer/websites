@@ -39,67 +39,68 @@ const pl: SiteContent = {
   ],
 
   TRAINING_FEATURES: [
-    "Praktyczne podejście – minimum teorii",
-    "Wsparcie po szkoleniu – dostęp do zespołu dwa tygodniu po zakończeniu",
-    "2 Konsultacje case study – 1,5h dedykowane konkretnym wyzwaniom Twojej firmy",
-    "Grupowy czat – bieżące odpowiedzi na pytania podczas trwania programu",
-    "Materiały do samodzielnej pracy",
+    "Osobne sesje dla działów – przykłady z pracy prawników, księgowości, zespołów operacyjnych czy IT",
+    "Pokazy na Waszych systemach – poczta, dokumenty, CRM i system zgłoszeń zamiast slajdów",
+    "Krótka sesja zakończona 2–3 zadaniami do wdrożenia od razu",
+    "Gotowe materiały – instrukcje, szablony i podsumowanie spotkania",
+    "Bezpieczeństwo od pierwszej minuty – człowiek zatwierdza każdą akcję AI",
+    "Ciąg dalszy – warsztaty wdrożeniowe i automatyzacje budowane razem z zespołem",
   ],
 
   AGENDA_ITEMS: [
     {
       number: "01",
-      title: "Wprowadzenie i Mindset",
+      title: "Po co AI w pracy",
       description:
-        "Dlaczego optymalizacja pracy ma znaczenie i jak osiągać realne efekty. Organizacja szkolenia i pierwsze aplikacje.",
+        "Wyrównujemy poziom zespołu i pokazujemy, co AI potrafi poza czatem: pracę na danych, plikach i systemach firmy.",
     },
     {
       number: "02",
-      title: "Organizacja Stanowiska Pracy",
+      title: "Konfiguracja i własny profil",
       description:
-        "Ergonomia, cyfrowy minimalizm i struktury folderów – fundament efektywności.",
+        "Ustawiamy aplikację, skrót szybkiego wywołania i stały kontekst o roli i zadaniach, żeby nie powtarzać go w każdym poleceniu.",
     },
     {
       number: "03",
-      title: "Narzędzia Efektywności",
+      title: "Połączenie z narzędziami firmy",
       description:
-        "Metody wspierające głęboką pracę i zarządzanie uwagą w świecie rozpraszaczy.",
+        "Podłączamy pocztę, kalendarz, dokumenty i system zgłoszeń, a potem pytamy o status spraw z wielu źródeł naraz.",
     },
     {
       number: "04",
-      title: "Globalne Skróty Klawiaturowe",
+      title: "Modele i kontrola człowieka",
       description:
-        "Konfiguracja i praktyczne zastosowania, które oszczędzą godziny tygodniowo.",
+        "Dobieramy model do zadania i ustawiamy ręczne zatwierdzanie akcji. Nic nie wychodzi do ludzi bez przeczytania.",
     },
     {
       number: "05",
-      title: "Rekomendowany Stack Narzędzi",
+      title: "Dashboardy, raporty, dokumenty",
       description:
-        "Zestaw aplikacji, z których korzystamy na co dzień i które sprawdziły się w praktyce.",
+        "Z danych zespołu budujemy dashboard lub raport i udostępniamy go w organizacji.",
     },
     {
       number: "06",
-      title: "Automatyzacje",
+      title: "Procedury i zadania cykliczne",
       description:
-        "Make, Zapier i inne platformy no-code do automatyzacji powtarzalnych zadań.",
+        "Powtarzalne czynności zamieniamy w zapisane procedury, poranne briefingi i tygodniowe przeglądy, które robią się same.",
     },
     {
       number: "07",
-      title: "Bazy Danych",
+      title: "Bezpieczeństwo i dane wrażliwe",
       description:
-        "Praktyczna praca z Airtable, Notion i innymi systemami zarządzania informacją.",
+        "Praca z CRM-em i portalami bez integracji, zasady udostępniania, dane wrażliwe i weryfikacja wyników AI.",
     },
     {
       number: "08",
-      title: "Prywatność i Bezpieczeństwo",
+      title: "Kontekst w plikach",
       description:
-        "Ochrona danych firmowych, anonimowość online i zabezpieczenia przed zagrożeniami.",
+        "Moduł dla zespołów technicznych: żywy kontekst projektu w plikach, połączony z notatkami, pocztą i transkryptami spotkań.",
     },
     {
       number: "09",
-      title: "Konsultacje Case Study",
+      title: "Skróty i automatyzacja komputera",
       description:
-        "Dedykowane 1,5h na rozwiązanie konkretnych wyzwań w Twojej organizacji.",
+        "Moduł dodatkowy: launcher, globalne skróty, menedżer schowka i OCR, które oszczędzają sekundy przy każdej czynności.",
     },
   ],
 
@@ -424,10 +425,10 @@ const pl: SiteContent = {
   TRAINING_PAGE: {
     HERO: {
       LABEL: "Sysformer / Szkolenie",
-      TITLE: "Przekształć Sposób Pracy Swojego Zespołu",
-      SUBTITLE: "Kompleksowy program szkoleniowy: 8 spotkań, które wyposażą Twój zespół w praktyczną wiedzę i narzędzia do natychmiastowego zastosowania.",
+      TITLE: "Szkolenia AI dopasowane do pracy Twojego zespołu",
+      SUBTITLE: "Krótkie, praktyczne sesje dla konkretnych działów. Pracujemy na Waszych narzędziach i zadaniach, a zespół wychodzi z działającą konfiguracją i listą pierwszych zastosowań.",
       BUTTON_PRIMARY: "Umów spotkanie",
-      BUTTON_SECONDARY: "Szkolenie",
+      BUTTON_SECONDARY: "Zobacz program",
     },
     CTA: {
       TITLE: "Zarezerwuj szkolenie dla swojego zespołu",
@@ -506,8 +507,8 @@ const pl: SiteContent = {
   },
 
   TRAINING_COMPONENT: {
-    TITLE: "Szkolenie: Przekształć Sposób Pracy Zespołu",
-    DESCRIPTION: "Nasze kompleksowe szkolenie to 8 spotkań, które wyposażą Twój zespół w praktyczną wiedzę i narzędzia do natychmiastowego zastosowania. Każde spotkanie trwa 60 minut i kończy się konkretnymi wskazówkami implementacyjnymi. Celem jest znaczący efekt po każdym spotkaniu.",
+    TITLE: "Jak wygląda szkolenie",
+    DESCRIPTION: "Szkolimy działami. Zarząd, prawnicy, księgowość, zespoły operacyjne i IT dostają te same podstawy, ale przykłady z własnej pracy. Jedna sesja trwa 60–75 minut i kończy się 2–3 konkretnymi zadaniami do wdrożenia. Po 1–2 tygodniach wracamy do pytań i przypadków, które zespół zebrał w praktyce.",
     FEATURES_TITLE: "Co wyróżnia nasze szkolenie?",
     BOOK: {
       TITLE: "Program układamy pod Twój zespół",
@@ -515,8 +516,8 @@ const pl: SiteContent = {
       BUTTON: "Umów spotkanie",
     },
     AGENDA: {
-      TITLE: "Agenda Szkolenia",
-      SUBTITLE: "Program dostosowujemy do specyfiki Twojej firmy, ale standardowa agenda obejmuje następujące moduły:",
+      TITLE: "Program szkolenia",
+      SUBTITLE: "Zakres dobieramy do działu. Moduły 1–7 to trzon każdego szkolenia, 8 i 9 dodajemy tam, gdzie mają sens.",
     },
   },
 

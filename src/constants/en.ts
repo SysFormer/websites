@@ -39,67 +39,68 @@ const en: SiteContent = {
   ],
 
   TRAINING_FEATURES: [
-    "Practical approach – minimum theory",
-    "Post-training support – access to the team for two weeks after completion",
-    "2 Case study consultations – 1.5h dedicated to your company's specific challenges",
-    "Group chat – ongoing answers to questions during the program",
-    "Self-study materials",
+    "Separate sessions per department – examples from the work of legal, accounting, operations or IT",
+    "Demos on your own systems – email, documents, CRM and ticketing instead of slides",
+    "A short session that ends with 2–3 tasks to put into practice right away",
+    "Ready-to-use materials – instructions, templates and a meeting summary",
+    "Security from the first minute – a human approves every AI action",
+    "What comes next – implementation workshops and automations built together with the team",
   ],
 
   AGENDA_ITEMS: [
     {
       number: "01",
-      title: "Introduction to AI World",
+      title: "Why AI at work",
       description:
-        "Understanding current capabilities of Artificial Intelligence and its application in business – from LLMs to image generation.",
+        "We level up the team and show what AI can do beyond chat: working on the company's data, files and systems.",
     },
     {
       number: "02",
-      title: "Workspace Organization",
+      title: "Setup and your own profile",
       description:
-        "Ergonomics, digital minimalism, and folder structures – the foundation of efficiency.",
+        "We set up the app, a quick-launch shortcut and a standing context about your role and tasks, so you don't repeat it in every prompt.",
     },
     {
       number: "03",
-      title: "Efficiency Tools",
+      title: "Connecting company tools",
       description:
-        "Methods supporting deep work and attention management in a world of distractions.",
+        "We connect email, calendar, documents and ticketing, then ask for the status of things across several sources at once.",
     },
     {
       number: "04",
-      title: "Global Keyboard Shortcuts",
+      title: "Models and human control",
       description:
-        "Configuration and practical applications that save hours weekly.",
+        "We pick the model for the task and turn on manual approval of actions. Nothing goes out to people unread.",
     },
     {
       number: "05",
-      title: "Recommended Tool Stack",
+      title: "Dashboards, reports, documents",
       description:
-        "A set of applications we use daily and that have proven themselves in practice.",
+        "We turn the team's data into a dashboard or report and share it inside the organization.",
     },
     {
       number: "06",
-      title: "Automations",
+      title: "Procedures and recurring tasks",
       description:
-        "Make, Zapier, and other no-code platforms to automate repetitive tasks.",
+        "Repetitive work becomes saved procedures, morning briefings and weekly reviews that run on their own.",
     },
     {
       number: "07",
-      title: "Databases",
+      title: "Security and sensitive data",
       description:
-        "Practical work with Airtable, Notion, and other information management systems.",
+        "Working with a CRM and portals that have no integration, sharing rules, sensitive data and checking AI results.",
     },
     {
       number: "08",
-      title: "Privacy and Security",
+      title: "Context in files",
       description:
-        "Company data protection, online anonymity, and safeguards against threats.",
+        "Module for technical teams: a living project context kept in files, linked with notes, email and meeting transcripts.",
     },
     {
       number: "09",
-      title: "Case Study Consultations",
+      title: "Shortcuts and computer automation",
       description:
-        "Dedicated 1.5h to solving specific challenges in your organization.",
+        "Optional module: launcher, global shortcuts, clipboard manager and OCR that save seconds on every action.",
     },
   ],
 
@@ -424,10 +425,10 @@ const en: SiteContent = {
   TRAINING_PAGE: {
     HERO: {
       LABEL: "Sysformer / Training",
-      TITLE: "Transform the Way Your Team Works",
-      SUBTITLE: "Comprehensive training program: 8 meetings that will equip your team with practical knowledge and tools for immediate application.",
+      TITLE: "AI training shaped around your team's work",
+      SUBTITLE: "Short, practical sessions for specific departments. We work on your tools and tasks, and the team leaves with a working setup and a list of first use cases.",
       BUTTON_PRIMARY: "Book a Meeting",
-      BUTTON_SECONDARY: "Training",
+      BUTTON_SECONDARY: "See the program",
     },
     CTA: {
       TITLE: "Book training for your team",
@@ -506,8 +507,8 @@ const en: SiteContent = {
   },
 
   TRAINING_COMPONENT: {
-    TITLE: "Training: Transform How Your Team Works",
-    DESCRIPTION: "Our comprehensive training consists of 8 meetings that will equip your team with practical knowledge and tools for immediate application. Each meeting lasts 60 minutes and ends with concrete implementation tips. The goal is a significant effect after each meeting.",
+    TITLE: "What the training looks like",
+    DESCRIPTION: "We train department by department. Management, legal, accounting, operations and IT get the same foundations, but examples from their own work. A session takes 60–75 minutes and ends with 2–3 concrete tasks to put into practice. After 1–2 weeks we come back to the questions and cases the team collected along the way.",
     FEATURES_TITLE: "What distinguishes our training?",
     BOOK: {
       TITLE: "We shape the program around your team",
@@ -515,8 +516,8 @@ const en: SiteContent = {
       BUTTON: "Book a meeting",
     },
     AGENDA: {
-      TITLE: "Training Agenda",
-      SUBTITLE: "We adapt the program to the specifics of your company, but the standard agenda covers the following modules:",
+      TITLE: "Training program",
+      SUBTITLE: "We pick the scope for each department. Modules 1–7 are the core of every training; 8 and 9 are added where they make sense.",
     },
   },
 
