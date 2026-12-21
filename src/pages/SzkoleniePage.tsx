@@ -4,6 +4,7 @@ import { Training } from "@components/home/Training";
 import { Team } from "@components/home/Team";
 import { PageHero } from "@components/shared/PageHero";
 import { ContactCta } from "@components/shared/ContactCta";
+import { TileSection } from "@components/shared/TileSection";
 import { ArrowRightIcon } from "@components/shared/Icons";
 import { useContent } from "../hooks/useContent";
 import { CALENDLY_URL } from "../constants/links";
@@ -27,6 +28,11 @@ export const SzkoleniePage: React.FC = () => {
         </PageHero>
 
         <Training />
+        <TileSection
+          id="warianty"
+          copy={content.TRAINING_COMPONENT.VARIANTS}
+          items={content.TRAINING_COMPONENT.VARIANTS.ITEMS}
+        />
         <Team />
 
         <ContactCta title={CTA.TITLE} description={CTA.DESCRIPTION} button={CTA.BUTTON_PRIMARY} />

@@ -1,4 +1,5 @@
 import React, { useId, useState } from "react";
+import { Link } from "react-router-dom";
 import { useContent } from "../../hooks/useContent";
 import type { TeamMember } from "../../i18n/types";
 import { Reveal } from "../shared/Reveal";
@@ -9,9 +10,10 @@ interface MemberCardProps {
   delay: number;
   showMore: string;
   showLess: string;
+  serviceUrl: string;
 }
 
-const MemberCard: React.FC<MemberCardProps> = ({ member, delay, showMore, showLess }) => {
+const MemberCard: React.FC<MemberCardProps> = ({ member, delay, showMore, showLess, serviceUrl }) => {
   const [open, setOpen] = useState(false);
   const moreId = useId();
 
@@ -20,6 +22,11 @@ const MemberCard: React.FC<MemberCardProps> = ({ member, delay, showMore, showLe
       <img src={member.image} alt={member.name} className={styles.photo} loading="lazy" />
       <h3>{member.name}</h3>
       <p className={styles.role}>{member.role}</p>
+      {member.service && (
+        <Link to={serviceUrl} className={styles.service}>
+          {member.service}
+        </Link>
+      )}
       {member.bio && <p className={styles.bio}>{member.bio}</p>}
       {member.more && (
         <>
@@ -41,25 +48,36 @@ const MemberCard: React.FC<MemberCardProps> = ({ member, delay, showMore, showLe
   );
 };
 
-export const Team: React.FC = () => {
+interface TeamProps {
+  /** Names to show; everyone when left out */
+  only?: string[];
+  title?: string;
+  lead?: string;
+}
+
+export const Team: React.FC<TeamProps> = ({ only, title, lead }) => {
   const { content } = useContent();
   const copy = content.TEAM_COMPONENT;
+  const members = only
+    ? content.TEAM_MEMBERS.filter((member) => only.includes(member.name))
+    : content.TEAM_MEMBERS;
 
   return (
     <section id="team" className="section section--sunken">
       <div className="container">
         <div className="section-head">
-          <h2 className="section-title">{copy.TITLE}</h2>
-          <p className="section-lead">{copy.DESCRIPTION}</p>
+          <h2 className="section-title">{title ?? copy.TITLE}</h2>
+          <p className="section-lead">{lead ?? copy.DESCRIPTION}</p>
         </div>
         <ul className={styles.grid}>
-          {content.TEAM_MEMBERS.map((member, index) => (
+          {members.map((member, index) => (
             <MemberCard
               key={member.name}
               member={member}
               delay={index * 70}
               showMore={copy.SHOW_MORE}
               showLess={copy.SHOW_LESS}
+              serviceUrl={`/${content.NAV.URLS.PLATFORM}`}
             />
           ))}
         </ul>

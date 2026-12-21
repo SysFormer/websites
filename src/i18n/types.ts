@@ -8,6 +8,8 @@ export interface TeamMember {
   bio?: string;
   /** Shown after "show more" */
   more?: string;
+  /** Service the person runs; shown under the role as a link to the platform page */
+  service?: string;
 }
 
 export interface AgendaItem {
@@ -18,15 +20,29 @@ export interface AgendaItem {
 
 export interface ProcessStep {
   title: string;
+  /** Typical length of the step, e.g. "2–4 tygodnie" */
+  duration?: string;
   description: string;
+}
+
+/** A titled tile; `meta` is a short line above the description, `link` points at a page of the site */
+export interface Tile {
+  title: string;
+  description: string;
+  meta?: string;
+  link?: ServiceKey;
+}
+
+export type ServiceKey = 'IMPLEMENTATIONS' | 'PLATFORM' | 'TRAINING';
+
+/** Heading block shared by most sections */
+export interface SectionCopy {
+  EYEBROW?: string;
+  TITLE: string;
+  LEAD?: string;
 }
 
 export interface AutomationArea {
-  title: string;
-  description: string;
-}
-
-export interface WhyChooseItem {
   title: string;
   description: string;
 }
@@ -104,13 +120,10 @@ export interface SiteContent {
     linkedin: string;
   };
 
-
   TEAM_MEMBERS: TeamMember[];
   TRAINING_FEATURES: string[];
   AGENDA_ITEMS: AgendaItem[];
-  PROCESS_STEPS: ProcessStep[];
   AUTOMATION_AREAS: AutomationArea[];
-  WHY_CHOOSE_ITEMS: WhyChooseItem[];
   TESTIMONIALS: Testimonial[];
 
   CASE_STUDIES: CaseStudy[];
@@ -137,6 +150,8 @@ export interface SiteContent {
       BUTTON_SECONDARY: string;
       PROOF: string[];
     };
+    SERVICES: SectionCopy & { ITEMS: Tile[]; MORE: string };
+    PLATFORM_BAND: SectionCopy & { ITEMS: Tile[]; LINK: string };
     FOR_WHO: {
       EYEBROW: string;
       TITLE: string;
@@ -206,17 +221,20 @@ export interface SiteContent {
   };
 
   NAV: {
-    HOME: string;
+    SERVICES: string;
     TRAINING: string;
     IMPLEMENTATIONS: string;
+    PLATFORM: string;
     CASE_STUDIES: string;
     TEAM: string;
     CONTACT: string;
-    URLS: {
-      TRAINING: string;
-      IMPLEMENTATIONS: string;
-    };
+    URLS: Record<ServiceKey, string>;
   };
+
+  /** Standard of work, shown on the home page and the service pages */
+  SECURITY: SectionCopy & { ITEMS: Tile[] };
+
+  HOW_WE_WORK: SectionCopy & { STEPS: ProcessStep[]; NOTE: string };
 
   TRAINING_PAGE: {
     HERO: {
@@ -241,6 +259,8 @@ export interface SiteContent {
       BUTTON_PRIMARY: string;
       BUTTON_SECONDARY: string;
     };
+    ELEMENTS: SectionCopy & { ITEMS: Tile[] };
+    MCP: { EYEBROW: string; TITLE: string; PARAGRAPHS: string[] };
     CTA: {
       TITLE: string;
       DESCRIPTION: string;
@@ -248,8 +268,27 @@ export interface SiteContent {
     };
   };
 
-  PROBLEMS_COMPONENT: {
-    TITLE: string;
+  PLATFORM_PAGE: {
+    HERO: {
+      LABEL: string;
+      TITLE: string;
+      SUBTITLE: string;
+      BUTTON_PRIMARY: string;
+      BUTTON_SECONDARY: string;
+    };
+    SCOPE: SectionCopy & {
+      COLUMNS: [string, string, string];
+      ROWS: Array<[string, string, string]>;
+    };
+    OFFERS: SectionCopy & { ITEMS: Tile[] };
+    TOGETHER: { TITLE: string; TEXT: string; LINK: string };
+    TEAM_TITLE: string;
+    TEAM_LEAD: string;
+    CTA: {
+      TITLE: string;
+      DESCRIPTION: string;
+      BUTTON_PRIMARY: string;
+    };
   };
 
   DELIVERABLES: {
@@ -262,18 +301,9 @@ export interface SiteContent {
   };
 
   IMPLEMENTATION: {
-    PROCESS_TITLE: string;
     AREAS: {
       TITLE: string;
       SUBTITLE: string;
-    };
-  };
-
-  WHY_CHOOSE_COMPONENT: {
-    TITLE: string;
-    PHILOSOPHY: {
-      TITLE: string;
-      DESCRIPTION: string;
     };
   };
 
@@ -281,6 +311,7 @@ export interface SiteContent {
     TITLE: string;
     DESCRIPTION: string;
     FEATURES_TITLE: string;
+    VARIANTS: SectionCopy & { ITEMS: Tile[] };
     BOOK: {
       TITLE: string;
       DESCRIPTION: string;
@@ -299,18 +330,6 @@ export interface SiteContent {
     SHOW_LESS: string;
   };
 
-  CTA_COMPONENT: {
-    TITLE: string;
-    DESCRIPTION: string;
-    STEPS_TITLE: string;
-    STEPS: Array<{
-      BOLD: string;
-      TEXT: string;
-    }>;
-    BUTTON_PRIMARY: string;
-    BUTTON_SECONDARY: string;
-  };
-
   // Keys for strings that were hardcoded in PL components
   FOOTER: {
     PRIVACY_POLICY: string | null;
@@ -318,6 +337,8 @@ export interface SiteContent {
     PRIVACY_URL: string | null;
     TERMS_URL: string | null;
     COPYRIGHT: string;
+    SERVICES: string;
+    COMPANY: string;
   };
 
   TRUSTED_BY: {

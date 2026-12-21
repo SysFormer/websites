@@ -7,6 +7,8 @@ import { Testimonials } from "@components/home/Testimonials";
 import { Newsletter } from "@components/home/Newsletter";
 import { ContactForm } from "@components/home/ContactForm";
 import { ContactCta } from "@components/shared/ContactCta";
+import { TileSection } from "@components/shared/TileSection";
+import { HowWeWork } from "@components/home/ImplementationProcess";
 import { Reveal } from "@components/shared/Reveal";
 import {
   ArrowRightIcon,
@@ -15,6 +17,7 @@ import {
   CheckIcon,
   CodeIcon,
 } from "@components/shared/Icons";
+import { Link } from "react-router-dom";
 import { useContent } from "../hooks/useContent";
 import { CALENDLY_URL } from "../constants/links";
 import type { AudienceIcon } from "../i18n/types";
@@ -28,7 +31,7 @@ const AUDIENCE_ICONS: Record<AudienceIcon, React.FC> = {
 
 export const HomePage: React.FC = () => {
   const { content } = useContent();
-  const { HERO, FOR_WHO, WHY_US, CONTACT, CTA } = content.HOME_PAGE;
+  const { HERO, SERVICES, PLATFORM_BAND, FOR_WHO, WHY_US, CONTACT, CTA } = content.HOME_PAGE;
 
   return (
     <>
@@ -49,7 +52,7 @@ export const HomePage: React.FC = () => {
                   {HERO.BUTTON_PRIMARY}
                   <ArrowRightIcon />
                 </a>
-                <a href="#formularz" className="btn btn--ghost">
+                <a href="#uslugi" className="btn btn--ghost">
                   {HERO.BUTTON_SECONDARY}
                 </a>
               </div>
@@ -66,6 +69,8 @@ export const HomePage: React.FC = () => {
         </section>
 
         <TrustedBy />
+
+        <TileSection id="uslugi" copy={SERVICES} items={SERVICES.ITEMS} more={SERVICES.MORE} sunken />
 
         <CaseStudies />
 
@@ -114,7 +119,18 @@ export const HomePage: React.FC = () => {
           </div>
         </section>
 
-        <Deliverables withLinks />
+        <TileSection id="platforma" copy={PLATFORM_BAND} items={PLATFORM_BAND.ITEMS} columns={4}>
+          <Link to={`/${content.NAV.URLS.PLATFORM}`} className="btn btn--primary">
+            {PLATFORM_BAND.LINK}
+            <ArrowRightIcon />
+          </Link>
+        </TileSection>
+
+        <TileSection id="bezpieczenstwo" copy={content.SECURITY} items={content.SECURITY.ITEMS} sunken />
+
+        <HowWeWork sunken={false} />
+
+        <Deliverables withLinks sunken />
 
         <Newsletter />
 

@@ -1,0 +1,19 @@
+.mcp {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.mcpText {
+  display: grid;
+  gap: 1rem;
+  font-size: 1.075rem;
+  color: var(--ink-2);
+}
+
+@media (max-width: 860px) {
+  .mcp {
+    grid-template-columns: 1fr;
+  }
+}

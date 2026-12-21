@@ -6,11 +6,12 @@ import { useContent } from './hooks/useContent'
 import { HomePage } from './pages/HomePage'
 import { SzkoleniePage } from './pages/SzkoleniePage'
 import { WdrozeniaPage } from './pages/WdrozeniaPage'
+import { PlatformPage } from './pages/PlatformPage'
 import { CaseStudyPage } from './pages/CaseStudyPage'
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage'
 import { TermsOfUsePage } from './pages/TermsOfUsePage'
 import { CASE_STUDIES_PATH } from './constants/links'
-import { IMPLEMENTATION_SLUGS, TRAINING_SLUGS, translatePath } from './i18n/paths'
+import { SERVICE_SLUGS, translatePath } from './i18n/paths'
 
 /**
  * On navigation: jump to the section named in `location.state.scrollTo`
@@ -65,11 +66,14 @@ const AppRoutes: React.FC = () => {
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
-      {TRAINING_SLUGS.map((slug) => (
+      {SERVICE_SLUGS.TRAINING.map((slug) => (
         <Route key={slug} path={`/${slug}`} element={<SzkoleniePage />} />
       ))}
-      {IMPLEMENTATION_SLUGS.map((slug) => (
+      {SERVICE_SLUGS.IMPLEMENTATIONS.map((slug) => (
         <Route key={slug} path={`/${slug}`} element={<WdrozeniaPage />} />
+      ))}
+      {SERVICE_SLUGS.PLATFORM.map((slug) => (
+        <Route key={slug} path={`/${slug}`} element={<PlatformPage />} />
       ))}
       <Route path={`/${CASE_STUDIES_PATH}/:slug`} element={<CaseStudyPage />} />
       {locale === 'pl' && (
