@@ -308,7 +308,7 @@ const pl: SiteContent = {
       ITEMS: [
         {
           title: "Wdrożenia AI Enterprise",
-          description: "Własne serwery MCP do CRM i ERP, agenci dla działów, integracje systemów i monitoring agentów. Zaczynamy od inwentaryzacji procesów z estymacją godzin.",
+          description: "Własne serwery MCP do CRM i ERP, agenci dla działów, integracje systemów, monitoring agentów i szkolenia zespołów. Zaczynamy od inwentaryzacji procesów z estymacją godzin.",
           link: "IMPLEMENTATIONS",
         },
         {
@@ -541,14 +541,14 @@ const pl: SiteContent = {
     HERO: {
       LABEL: "SysFormers / Usługi",
       TITLE: "Wdrożenia AI Enterprise",
-      SUBTITLE: "Agenci AI, którzy pracują na danych z Twojego CRM, ERP i systemów operacyjnych, w granicach uprawnień pracownika. Od inwentaryzacji procesów po produkcję i monitoring.",
+      SUBTITLE: "Agenci AI, którzy pracują na danych z Twojego CRM, ERP i systemów operacyjnych, w granicach uprawnień pracownika. Od inwentaryzacji procesów, przez produkcję i monitoring, po przeszkolony zespół.",
       BUTTON_PRIMARY: "Umów 30-minutową rozmowę",
       BUTTON_SECONDARY: "Jak pracujemy",
     },
     ELEMENTS: {
       EYEBROW: "Zakres",
       TITLE: "Co dostajesz",
-      LEAD: "Pięć elementów, z których składamy każde wdrożenie. Własne serwery MCP są na pierwszym miejscu, bo bez dostępu do danych agent jest tylko czatem.",
+      LEAD: "Sześć elementów, z których składamy każde wdrożenie. Własne serwery MCP są na pierwszym miejscu, bo bez dostępu do danych agent jest tylko czatem.",
       ITEMS: [
         {
           title: "Własne serwery MCP",
@@ -569,6 +569,11 @@ const pl: SiteContent = {
         {
           title: "Monitoring agentów",
           description: "Wywołania, koszty i błędy każdego agenta w jednym miejscu.",
+        },
+        {
+          title: "Szkolenia zespołów",
+          description: "Szkolimy działy, które będą pracować z agentami, i zespół IT, który będzie je rozwijał. Bez tego wdrożenie trafia na produkcję, ale nie do codziennej pracy.",
+          link: "TRAINING",
         },
       ],
     },

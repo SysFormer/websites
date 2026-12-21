@@ -308,7 +308,7 @@ const en: SiteContent = {
       ITEMS: [
         {
           title: "Enterprise AI Implementations",
-          description: "Custom MCP servers for CRM and ERP, agents for departments, system integrations and agent monitoring. We start with a process inventory with estimated hours.",
+          description: "Custom MCP servers for CRM and ERP, agents for departments, system integrations, agent monitoring and team training. We start with a process inventory with estimated hours.",
           link: "IMPLEMENTATIONS",
         },
         {
@@ -540,14 +540,14 @@ const en: SiteContent = {
     HERO: {
       LABEL: "SysFormers / Services",
       TITLE: "Enterprise AI Implementations",
-      SUBTITLE: "AI agents that work on data from your CRM, ERP and operational systems, within each employee's permissions. From process inventory to production and monitoring.",
+      SUBTITLE: "AI agents that work on data from your CRM, ERP and operational systems, within each employee's permissions. From process inventory, through production and monitoring, to a trained team.",
       BUTTON_PRIMARY: "Book a 30-minute call",
       BUTTON_SECONDARY: "How we work",
     },
     ELEMENTS: {
       EYEBROW: "Scope",
       TITLE: "What you get",
-      LEAD: "The five parts every rollout is built from. Custom MCP servers come first: without access to data, an agent is just a chat.",
+      LEAD: "The six parts every rollout is built from. Custom MCP servers come first: without access to data, an agent is just a chat.",
       ITEMS: [
         {
           title: "Custom MCP servers",
@@ -568,6 +568,11 @@ const en: SiteContent = {
         {
           title: "Agent monitoring",
           description: "Calls, costs and errors of every agent in one place.",
+        },
+        {
+          title: "Team training",
+          description: "We train the departments that will work with the agents and the IT team that will develop them. Without it a rollout reaches production but not everyday work.",
+          link: "TRAINING",
         },
       ],
     },

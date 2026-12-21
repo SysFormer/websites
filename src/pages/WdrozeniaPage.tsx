@@ -29,7 +29,7 @@ export const WdrozeniaPage: React.FC = () => {
           </a>
         </PageHero>
 
-        <TileSection id="zakres" copy={ELEMENTS} items={ELEMENTS.ITEMS} />
+        <TileSection id="zakres" copy={ELEMENTS} items={ELEMENTS.ITEMS} more={content.HOME_PAGE.SERVICES.MORE} />
 
         <section id="mcp" className="section section--sunken">
           <div className={`container ${styles.mcp}`}>
