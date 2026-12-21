@@ -5,17 +5,6 @@ import en from '../constants/en';
 
 const CONTENT_MAP: Record<Locale, SiteContent> = { pl, en };
 
-/** First of the visitor's browser languages that the site is available in */
-function browserLocale(): Locale {
-  const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
-  for (const language of languages) {
-    const code = (language || '').toLowerCase();
-    if (code.startsWith('pl')) return 'pl';
-    if (code.startsWith('en')) return 'en';
-  }
-  return 'en';
-}
-
 function storedLocale(): Locale | null {
   try {
     const stored = localStorage.getItem('locale');
@@ -34,8 +23,8 @@ function storeLocale(locale: Locale) {
 }
 
 /**
- * Order: `?lang=` in the address, the visitor's earlier choice, the Polish domain,
- * then the browser language.
+ * Order: `?lang=` in the address, then the visitor's earlier choice, otherwise Polish.
+ * English is one click away in the menu.
  */
 function detectLocale(): Locale {
   const paramLang = new URLSearchParams(window.location.search).get('lang');
@@ -44,12 +33,7 @@ function detectLocale(): Locale {
     return paramLang;
   }
 
-  const stored = storedLocale();
-  if (stored) return stored;
-
-  if (window.location.hostname.includes('potega.ai')) return 'pl';
-
-  return browserLocale();
+  return storedLocale() ?? 'pl';
 }
 
 interface LanguageContextType {

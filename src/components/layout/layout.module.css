@@ -72,6 +72,57 @@
   background: var(--accent-soft);
 }
 
+/* ---------- Services dropdown ---------- */
+
+.services {
+  position: relative;
+}
+
+.navLinks .servicesToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.servicesToggle svg {
+  transition: transform 0.2s var(--ease);
+}
+
+.servicesOpen .servicesToggle svg {
+  transform: rotate(180deg);
+}
+
+.servicesMenu {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  min-width: 15rem;
+  display: grid;
+  padding: 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity 0.15s, transform 0.2s var(--ease), visibility 0.15s;
+}
+
+.servicesOpen .servicesMenu {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+
+.navLinks .servicesMenu a {
+  border-radius: 10px;
+}
+
+.navLinks .servicesMenu a:hover {
+  background: var(--accent-soft);
+}
+
 .actions {
   display: flex;
   align-items: center;
@@ -173,6 +224,43 @@
     color: var(--accent);
   }
 
+  .navLinks button.servicesToggle {
+    pointer-events: none;
+    padding-bottom: 0.25rem;
+    border-bottom: 0;
+    font-family: var(--font-body, inherit);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .servicesToggle svg {
+    display: none;
+  }
+
+  .servicesMenu {
+    position: static;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    visibility: inherit;
+    opacity: 1;
+    transform: none;
+  }
+
+  .navLinks .servicesMenu a {
+    border-radius: 0;
+  }
+
+  .navLinks .servicesMenu a:hover {
+    background: none;
+  }
+
   .navLinks .mobileCta {
     display: inline-flex;
     margin-top: 1.25rem;
@@ -223,6 +311,22 @@
 .footerCol a:hover,
 .footerLegal a:hover {
   color: var(--ink);
+}
+
+.footerHeading {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.footerCompany {
+  padding-bottom: 1.5rem;
+  max-width: 60rem;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: var(--ink-3);
 }
 
 .footerBottom {

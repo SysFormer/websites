@@ -4,24 +4,25 @@ import path from 'path'
 
 const site = process.env.VITE_SITE || 'pl'
 
+// Both domains open in Polish (English is a click away in the menu), so both carry Polish metadata
+const POLISH_META = {
+  lang: 'pl',
+  title: 'SysFormers — Automatyzacja AI klasy enterprise | Agenci AI, platforma, szkolenia',
+  description: 'Agenci AI na systemach Twojej firmy, z kontrolą dostępu i audytem. Wdrożenia AI z własnymi serwerami MCP, platforma i DevSecOps oraz szkolenia AI dla firm od 80 osób.',
+  ogTitle: 'SysFormers — Automatyzacja AI klasy enterprise',
+  ogDescription: 'Agenci AI na systemach Twojej firmy. Z kontrolą dostępu i audytem.',
+}
+
 const siteConfig = {
   pl: {
-    lang: 'pl',
-    title: 'SysFormers — Automatyzacja AI dla firm | Szybko, bez korporacyjnych procesów',
-    description: 'Automatyzujemy procesy biznesowe z AI dla firm 10-3000 osób. Od audytu do wdrożenia w 6 tygodni. Bezpłatna konsultacja.',
+    ...POLISH_META,
     ogUrl: 'https://potega.ai',
-    ogTitle: 'SysFormers — Automatyzacja AI dla firm',
-    ogDescription: 'Twój zespół traci godziny na powtarzalne zadania. Automatyzujemy to w tygodnie, nie miesiące.',
     gaId: 'G-V6SYQC92S5',
     cname: 'potega.ai',
   },
   en: {
-    lang: 'en',
-    title: 'SysFormers — AI Automation for Business | Fast, without corporate overhead',
-    description: 'We automate business processes with AI for companies of 10-3000 people. From audit to implementation in 6 weeks. Free consultation.',
+    ...POLISH_META,
     ogUrl: 'https://sysformer.com',
-    ogTitle: 'SysFormers — AI Automation for Business',
-    ogDescription: 'Your team loses hours on repetitive tasks. We automate that in weeks, not months.',
     gaId: 'G-3RWZCTSZ5Z',
     cname: 'sysformer.com',
   },

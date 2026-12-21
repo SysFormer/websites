@@ -2,7 +2,7 @@ import type { SiteContent } from '../i18n/types';
 
 const en: SiteContent = {
   META: {
-    TITLE: "SysFormers — AI Automation for Business | Fast, without corporate overhead",
+    TITLE: "SysFormers — AI Automation for Enterprise | AI agents, platform, training",
   },
 
   LANGUAGE_SWITCH: {
@@ -44,6 +44,7 @@ const en: SiteContent = {
     {
       name: "Łukasz Corn",
       role: "Senior DevSecOps",
+      service: "Platform & DevSecOps",
       image: `${import.meta.env.BASE_URL}image/team/lukasz.webp`,
       bio: "Designs cloud infrastructure and its security: GCP, Kubernetes, isolated dev, stage and prod environments.",
       more: "Builds infrastructure as code (OpenTofu/Terraform, GitOps with Argo CD), runs security audits and sets up central logging and metrics. Supports migrations of legacy systems to the cluster and designs on-premise infrastructure for AI models.",
@@ -51,6 +52,7 @@ const en: SiteContent = {
     {
       name: "Artur Spychalla",
       role: "DevOps",
+      service: "Platform & DevSecOps",
       image: `${import.meta.env.BASE_URL}image/team/artur.webp`,
       bio: "Responsible for monitoring and Kubernetes deployments. Rolls out the observability stack: Grafana, Loki, Prometheus and tracing.",
       more: "Helps development teams with containerisation and their first production deployments, and collects logs from applications running outside the cluster too. Looks after application access control, backups and post-rollout documentation.",
@@ -119,87 +121,34 @@ const en: SiteContent = {
       number: "09",
       title: "Shortcuts and computer automation",
       description:
-        "Optional module: launcher, global shortcuts, clipboard manager and OCR that save seconds on every action.",
-    },
-  ],
-
-  PROCESS_STEPS: [
-    {
-      title: "Audit and Analysis",
-      description:
-        "We diagnose current systems, identify processes for automation, and prioritize based on best ROI.",
-    },
-    {
-      title: "Data Migration",
-      description:
-        "Data transfer from existing systems to a unified platform - creating a single source of truth for your company data.",
-    },
-    {
-      title: "Process Automation",
-      description:
-        "Implementation of automation according to priorities – starting with actions bringing the most value added.",
-    },
-    {
-      title: "Iterative Improvement",
-      description:
-        "Continuous system refinement based on feedback until it reaches full functionality meeting company needs.",
-    },
-    {
-      title: "Knowledge Transfer",
-      description:
-        "We train the team, explain operating mechanisms – you gain autonomy in system development.",
+        "Add-on on request: launcher, global shortcuts, clipboard manager and OCR that save seconds on every action.",
     },
   ],
 
   AUTOMATION_AREAS: [
     {
-      title: "Finance and Accounting",
-      description:
-        "Automatic tracking of costs and revenues from crypto wallets, fintechs (Revolut, Wise, Zen). Real-time asset value monitoring. Generating financial reports without manual work.",
+      title: "Legal",
+      description: "Correspondence from scan to a ticket with a deadline: document type, case number and deadline recognised, register updated. A lawyer approves the result.",
     },
     {
-      title: "HR Management",
-      description:
-        "Central employee database, automation of onboarding processes, leave and time tracking. All HR information in one place.",
+      title: "Finance and accounting",
+      description: "Checking bank statements, handling invoices and moving data between the CRM and the accounting system without a spreadsheet in between.",
     },
     {
-      title: "Document Workflow",
-      description:
-        "Automatic document circulation, electronic approval flows, intelligent archiving. No more lost documents or unclear status.",
+      title: "Sales and marketing",
+      description: "Sales rankings, reports and contests calculated from warehouse data, without assembling them by hand.",
     },
     {
-      title: "Reporting and Analytics",
-      description:
-        "Visualization of key business metrics, automated dashboards, alerts on significant events. Make decisions based on current data.",
+      title: "Customer service",
+      description: "Email and helpdesk agents that draft replies and open tickets. Every reply is validated before it goes out.",
     },
     {
-      title: "Sales and Marketing Processes",
-      description:
-        "Automation of sales activities, CRM integration with other systems, tracking leads and conversions. Maximize sales team efficiency.",
+      title: "Documents from data",
+      description: "Applications, protocols and summaries generated from structured data in your systems instead of being re-typed by hand.",
     },
     {
-      title: "Custom Integrations",
-      description:
-        "Every company is different – we can automate practically any repetitive process in your organization. Ask about possibilities!",
-    },
-  ],
-
-  WHY_CHOOSE_ITEMS: [
-    {
-      title: "Practical Experience",
-      description: "we implement working systems that make life easier",
-    },
-    {
-      title: "Education",
-      description: "we don't just implement, we teach",
-    },
-    {
-      title: "Latest Technologies",
-      description: "AI, Low-Code/No-Code",
-    },
-    {
-      title: "Iterative Approach",
-      description: "system grows with the company",
+      title: "Reports and dashboards",
+      description: "Dashboards for the board and departments built from data already in your systems.",
     },
   ],
 
@@ -339,32 +288,85 @@ const en: SiteContent = {
 
   HOME_PAGE: {
     HERO: {
-      LABEL: "AI automation for business",
-      TITLE: "Your team loses hours on repetitive tasks.",
-      TITLE_HIGHLIGHT: "We automate that in weeks, not months.",
-      SUBTITLE: "We help companies of 10-3000 people automate documentation, customer service, and back-office processes. Scalable approach — from a quick MVP in a few weeks to comprehensive enterprise implementations.",
-      BUTTON_PRIMARY: "Free 30-min consultation",
-      BUTTON_SECONDARY: "Write to us",
-      PROOF: ["2000+ working hours saved for clients every month", "100+ hours a month at Cookie3", "Dozens of automations in production"],
+      LABEL: "AI Automation for Enterprise",
+      TITLE: "AI agents on your company's systems.",
+      TITLE_HIGHLIGHT: "With access control and audit.",
+      SUBTITLE: "For companies of 80+ people. We build custom MCP servers for your CRM and ERP, automate departmental work, set up a secure platform and train your people. One team from process inventory to production.",
+      BUTTON_PRIMARY: "Book a 30-minute call",
+      BUTTON_SECONDARY: "See our services",
+      PROOF: [
+        "100+ hours a month recovered at Cookie3",
+        "MCP servers with company sign-in and an audit log",
+        "Deploys by commit, with every application monitored",
+      ],
+    },
+
+    SERVICES: {
+      EYEBROW: "Services",
+      TITLE: "Three services, one team",
+      LEAD: "An AI agent without company sign-in, logs and a controlled rollout won't get past the security team. That's why the same team handles AI rollouts, the platform and training.",
+      ITEMS: [
+        {
+          title: "Enterprise AI Implementations",
+          description: "Custom MCP servers for CRM and ERP, agents for departments, system integrations, agent monitoring and team training. We start with a process inventory with estimated hours.",
+          link: "IMPLEMENTATIONS",
+        },
+        {
+          title: "Platform & DevSecOps",
+          description: "Kubernetes, CI/CD with security checks, monitoring and readiness for GDPR and NIS2. Deploys by commit, no logging in to servers.",
+          link: "PLATFORM",
+        },
+        {
+          title: "AI Training",
+          description: "Sessions for leadership, workshops for departments on their own processes and training for IT teams: coding agents, MCP servers, deployment standards.",
+          link: "TRAINING",
+        },
+      ],
+      MORE: "Details",
+    },
+
+    PLATFORM_BAND: {
+      EYEBROW: "Platform & DevSecOps",
+      TITLE: "A platform where AI can run safely",
+      LEAD: "Agents and applications need what the rest of your systems need: reproducible environments, access control and monitoring.",
+      ITEMS: [
+        {
+          title: "Production cluster",
+          description: "Kubernetes for dev, stage and prod, infrastructure as code.",
+        },
+        {
+          title: "CI/CD",
+          description: "A pipeline with tests, code analysis and dependency checks. Deploy by commit.",
+        },
+        {
+          title: "Monitoring",
+          description: "Metrics, logs, request tracing and alerts. You see a problem before a user reports it.",
+        },
+        {
+          title: "Application security",
+          description: "SSO, separated environments and access, secret rotation, penetration tests.",
+        },
+      ],
+      LINK: "See the platform scope",
     },
     FOR_WHO: {
       EYEBROW: "Who it's for",
-      TITLE: "Who is AI automation for?",
+      TITLE: "For companies of 80+ people with their own systems and IT team",
       CARDS: [
         {
           icon: "board",
-          title: "For executives looking to cut costs",
-          description: "Your team is growing but the budget isn't? Automation lets you scale operations without proportional cost increases. Instead of hiring — automate.",
+          title: "Board and COO",
+          description: "You want to know how many hours the company loses to manual work and what can be recovered in a quarter. You get a list of processes with estimates and an order of rollout.",
         },
         {
           icon: "code",
-          title: "For technical leaders",
-          description: "You have ideas for automation but lack the hands to implement them? We join your team, transfer knowledge, and leave a solution you can maintain on your own.",
+          title: "CTO and IT director",
+          description: "You have ideas for AI, but the team is firefighting. We add people who build the platform, roll out agents and leave documentation and a trained team behind.",
         },
         {
           icon: "building",
-          title: "For companies of 10-3000 people",
-          description: "Too big for manual processes, too small for your own AI team? We're an agile partner — no corporate overhead, with startup speed and enterprise experience.",
+          title: "Department heads",
+          description: "Legal, finance, sales, customer service. Each department gets its own use case and a tool it uses from the first week.",
         },
       ],
     },
@@ -374,7 +376,7 @@ const en: SiteContent = {
       CARDS: [
         {
           title: "Startup speed, enterprise experience",
-          description: "Small, agile team = no corporate bureaucracy. From first meeting to working MVP in 6 weeks, not 6 months.",
+          description: "A small team without corporate bureaucracy. The first rollouts run in production 2–6 weeks after the process inventory.",
         },
         {
           title: "Competitive pricing",
@@ -382,7 +384,7 @@ const en: SiteContent = {
         },
         {
           title: "Tech-agnostic",
-          description: "GPT-4, Claude, Llama, custom models — we match technology to the problem, not the other way around. No vendor lock-in.",
+          description: "Models from Anthropic, OpenAI, Google and open source, chosen for the problem. No vendor lock-in.",
         },
         {
           title: "Partner, not vendor",
@@ -450,20 +452,79 @@ const en: SiteContent = {
 
   NAV: {
     HOME: "Home",
-    TRAINING: "Training",
-    IMPLEMENTATIONS: "Implementations",
+    SERVICES: "Services",
+    TRAINING: "AI Training",
+    IMPLEMENTATIONS: "Enterprise AI Implementations",
+    PLATFORM: "Platform & DevSecOps",
     CASE_STUDIES: "Case studies",
     TEAM: "Team",
     CONTACT: "Contact",
     URLS: {
-      TRAINING: "training",
       IMPLEMENTATIONS: "implementations",
+      PLATFORM: "platform-devsecops",
+      TRAINING: "training",
     },
+  },
+
+  SECURITY: {
+    EYEBROW: "Security and compliance",
+    TITLE: "The standard we apply with every client",
+    LEAD: "Before an agent gets access to company data, we put the same five rules in place.",
+    ITEMS: [
+      {
+        title: "Read-only first",
+        description: "At the start the agent can only read. We enable writes after the client approves, one operation at a time.",
+      },
+      {
+        title: "Company sign-in",
+        description: "Sign-in through company SSO. The agent sees as much as the user asking it.",
+      },
+      {
+        title: "Masking and audit log",
+        description: "Sensitive data is masked and every query goes to an audit log.",
+      },
+      {
+        title: "A person approves",
+        description: "The agent prepares, the decision stays with the employee.",
+      },
+      {
+        title: "Data in the EU",
+        description: "GDPR-compliant work and readiness for NIS2 requirements.",
+      },
+    ],
+  },
+
+  HOW_WE_WORK: {
+    EYEBROW: "How we work",
+    TITLE: "Four stages, a decision after each",
+    STEPS: [
+      {
+        title: "Inventory",
+        duration: "2–4 weeks",
+        description: "A list of processes with estimates: how much time they take today, how much can be recovered, at what effort.",
+      },
+      {
+        title: "Quick wins",
+        duration: "2–6 weeks",
+        description: "Two or three rollouts with the fastest return, running in production.",
+      },
+      {
+        title: "Platform and agents",
+        duration: "a quarter",
+        description: "AI access to company systems, a deployment standard, monitoring, security.",
+      },
+      {
+        title: "Handover or ongoing care",
+        duration: "",
+        description: "Documentation and a trained team, or a subscription.",
+      },
+    ],
+    NOTE: "After each stage you decide whether we go on.",
   },
 
   TRAINING_PAGE: {
     HERO: {
-      LABEL: "SysFormers / Training",
+      LABEL: "SysFormers / Services",
       TITLE: "AI training shaped around your team's work",
       SUBTITLE: "Short, practical sessions for specific departments. We work on your tools and tasks, and the team leaves with a working setup and a list of first use cases.",
       BUTTON_PRIMARY: "Book a Meeting",
@@ -478,21 +539,144 @@ const en: SiteContent = {
 
   IMPLEMENTATIONS_PAGE: {
     HERO: {
-      LABEL: "SysFormers / Implementations",
-      TITLE: "Automation and Data Management Systems",
-      SUBTITLE: "Comprehensive implementation of automation systems. From audit, through data migration, to full automation of processes in your company.",
-      BUTTON_PRIMARY: "Book a Meeting",
-      BUTTON_SECONDARY: "See Process",
+      LABEL: "SysFormers / Services",
+      TITLE: "Enterprise AI Implementations",
+      SUBTITLE: "AI agents that work on data from your CRM, ERP and operational systems, within each employee's permissions. From process inventory, through production and monitoring, to a trained team.",
+      BUTTON_PRIMARY: "Book a 30-minute call",
+      BUTTON_SECONDARY: "How we work",
+    },
+    ELEMENTS: {
+      EYEBROW: "Scope",
+      TITLE: "What you get",
+      LEAD: "The six parts every rollout is built from. Custom MCP servers come first: without access to data, an agent is just a chat.",
+      ITEMS: [
+        {
+          title: "Custom MCP servers",
+          description: "The agent reads data from your CRM, ERP and operational systems within the permissions of the employee asking. An MCP gateway with roles, rate limits, masking of sensitive data and an audit log.",
+        },
+        {
+          title: "Agents for departments",
+          description: "Legal, finance, sales, customer service: a text or voice agent does the repetitive work, a person approves the result.",
+        },
+        {
+          title: "Process inventory",
+          description: "A list of processes with estimated hours, effort and an order of rollout.",
+        },
+        {
+          title: "System integrations",
+          description: "Connections between systems instead of spreadsheets and manual re-typing.",
+        },
+        {
+          title: "Agent monitoring",
+          description: "Calls, costs and errors of every agent in one place.",
+        },
+        {
+          title: "Team training",
+          description: "We train directors and the departments that will work with the agents, each on examples from their own work. Without it a rollout reaches production but not everyday work.",
+          link: "TRAINING",
+        },
+      ],
+    },
+    MCP: {
+      EYEBROW: "MCP servers",
+      TITLE: "Your systems have an interface for people. We add one for agents.",
+      PARAGRAPHS: [
+        "MCP (Model Context Protocol) is the standard through which an AI model reads data from a company's systems. We build MCP servers through which the model reads CRM and ERP data exactly as far as the employee's permissions allow.",
+        "Read-only to start, with company sign-in and every query logged. Reports that used to take hours are ready in minutes, and a person verifies the result.",
+      ],
     },
     CTA: {
-      TITLE: "Start transforming your company",
-      DESCRIPTION: "Schedule a free consultation and find out how we can automate processes in your organization.",
-      BUTTON_PRIMARY: "Book a Meeting",
+      TITLE: "Let's start with a process inventory",
+      DESCRIPTION: "In a 30-minute call we'll agree which processes to look at first and how access to your systems works.",
+      BUTTON_PRIMARY: "Book a call",
     },
   },
 
-  PROBLEMS_COMPONENT: {
-    TITLE: "Does your company struggle with...",
+  PLATFORM_PAGE: {
+    HERO: {
+      LABEL: "SysFormers / Services",
+      TITLE: "Platform & DevSecOps",
+      SUBTITLE: "A platform where applications and AI agents run safely: Kubernetes, CI/CD with security checks, monitoring and readiness for GDPR and NIS2. Deploy by commit, no logging in to servers.",
+      BUTTON_PRIMARY: "Book a 30-minute call",
+      BUTTON_SECONDARY: "See the scope",
+    },
+    SCOPE: {
+      EYEBROW: "Scope",
+      TITLE: "What we do and what you have at the end",
+      COLUMNS: ["Area", "What we do", "What you have at the end"],
+      ROWS: [
+        [
+          "Production cluster",
+          "Kubernetes for dev, stage and prod, infrastructure as code",
+          "Environments reproducible from the repository",
+        ],
+        [
+          "CI/CD",
+          "A pipeline with tests, code analysis, a bill of materials and dependency checks",
+          "Deploy by commit, no logging in to servers",
+        ],
+        [
+          "Containers and migrations",
+          "Moving applications off virtual machines, migrations between clouds and into an EU region",
+          "One way to run everything, old machines switched off",
+        ],
+        [
+          "Monitoring",
+          "Metrics, logs, request tracing, alerts; dashboards for IT and the business",
+          "You see a problem before a user reports it",
+        ],
+        [
+          "Application security",
+          "SSO, separated environments and access, secret rotation, penetration tests",
+          "Named access and a full audit trail",
+        ],
+        [
+          "Compliance",
+          "Readiness for GDPR and NIS2: logs, incident reporting, procedures",
+          "Documentation ready for an audit",
+        ],
+        [
+          "Performance",
+          "Diagnosis on monitoring data, then optimization",
+          "A measurable drop in response times",
+        ],
+        ["Team training", "Docker, Kubernetes, working with the pipeline", "Developers deploy on their own"],
+      ],
+    },
+    OFFERS: {
+      EYEBROW: "How to start",
+      TITLE: "Three ways to work with us",
+      LEAD: "Most clients start with a review: afterwards you know what to fix first and what it costs.",
+      ITEMS: [
+        {
+          title: "Platform and security review",
+          meta: "2–3 weeks, fixed price",
+          description: "The state of infrastructure, deployments, monitoring and application security. You get a report with risks and a plan.",
+        },
+        {
+          title: "Platform build",
+          meta: "2–4 months",
+          description: "Production cluster, CI/CD, monitoring, migration of the first applications and team training.",
+        },
+        {
+          title: "Platform care",
+          meta: "Monthly subscription",
+          description: "Maintenance, security reviews, further migrations and incident response.",
+        },
+      ],
+    },
+    TOGETHER: {
+      TITLE: "Platform and AI go together",
+      TEXT: "An agent without company sign-in, logs and a controlled rollout won't get past the security team. That's why the same team builds the platform and the AI agents.",
+      LINK: "Enterprise AI Implementations",
+    },
+    TEAM_TITLE: "Who does it",
+    TEAM_LEAD: "The platform is run by our DevSecOps and DevOps engineers with experience in cloud, Kubernetes and monitoring.",
+    CTA: {
+      TITLE: "Start with a platform review",
+      DESCRIPTION: "In a 30-minute call we'll agree what the review covers and when we can start.",
+      BUTTON_PRIMARY: "Book a call",
+    },
   },
 
   DELIVERABLES: {
@@ -501,28 +685,28 @@ const en: SiteContent = {
     LEAD: "Every engagement is built from the same six parts, in the proportions your company needs.",
     ITEMS: [
       {
+        title: "MCP servers",
+        description: "We build MCP servers that connect AI models to your systems and data: with company sign-in, roles and an audit log.",
+      },
+      {
         title: "AI agents",
         description: "Text and voice agents that take over repetitive tasks and work inside your systems, not next to them.",
+      },
+      {
+        title: "Platform",
+        description: "Kubernetes, CI/CD with security checks and one deployment standard, so agents and applications run in production, not on a laptop.",
       },
       {
         title: "Monitoring",
         description: "Every automation and agent is monitored: you can see it is running and you know right away when something needs attention.",
       },
       {
-        title: "A new way of working",
-        description: "Role-based training and hands-on work with teams, so AI becomes a daily habit and doesn't stay on slides.",
-      },
-      {
         title: "Security",
-        description: "An AI usage policy, managed access and clear rules for working with company data.",
+        description: "SSO, separated environments and access, an audit log and an AI usage policy.",
       },
       {
-        title: "Optimization",
-        description: "We tidy up and speed up the processes you already run. Optimizing IT systems alone saves one client 600 working hours a month.",
-      },
-      {
-        title: "MCP servers",
-        description: "We build MCP servers that connect AI models to your systems and data, so agents get safe, controlled access.",
+        title: "Training",
+        description: "Role-based training and hands-on work with teams, so AI becomes a daily habit and doesn't stay on slides.",
       },
     ],
     LINK_IMPLEMENTATIONS: "See how we implement",
@@ -530,18 +714,9 @@ const en: SiteContent = {
   },
 
   IMPLEMENTATION: {
-    PROCESS_TITLE: "Implementation process",
     AREAS: {
-      TITLE: "Sample automation areas",
-      SUBTITLE: "Automation can be adapted to almost any business process. These are the areas we automate most often:",
-    },
-  },
-
-  WHY_CHOOSE_COMPONENT: {
-    TITLE: "Why Choose Us?",
-    PHILOSOPHY: {
-      TITLE: "Our Philosophy",
-      DESCRIPTION: "We believe technology should serve people, not the other way around. That's why we design intuitive systems that genuinely save time and reduce frustration.",
+      TITLE: "Automation areas",
+      SUBTITLE: "These are the departments we most often start with:",
     },
   },
 
@@ -549,6 +724,25 @@ const en: SiteContent = {
     TITLE: "What the training looks like",
     DESCRIPTION: "We train department by department. Management, legal, accounting, operations and IT get the same foundations, but examples from their own work. A session takes 60–75 minutes and ends with 2–3 concrete tasks to put into practice. After 1–2 weeks we come back to the questions and cases the team collected along the way.",
     FEATURES_TITLE: "What distinguishes our training?",
+
+    VARIANTS: {
+      EYEBROW: "Variants",
+      TITLE: "Three training variants",
+      ITEMS: [
+        {
+          title: "For leadership",
+          description: "What AI changes in how departments work, how to measure the return and which security rules to put in place. The board leaves with a list of first use cases.",
+        },
+        {
+          title: "For a department",
+          description: "A workshop on the department's own process: legal, accounting, sales, customer service. It ends with a setup the team uses from the next day.",
+        },
+        {
+          title: "For the IT team",
+          description: "Coding agents, MCP servers and a deployment standard: how to build AI-based solutions and ship them to production.",
+        },
+      ],
+    },
     BOOK: {
       TITLE: "We shape the program around your team",
       DESCRIPTION: "In a 30-minute call we agree who we train and on what. You leave with a ready training plan.",
@@ -556,7 +750,7 @@ const en: SiteContent = {
     },
     AGENDA: {
       TITLE: "Training program",
-      SUBTITLE: "We pick the scope for each department. Modules 1–7 are the core of every training; 8 and 9 are added where they make sense.",
+      SUBTITLE: "We pick the scope for each department. Modules 1–7 are the core of every training, module 8 is added for technical teams, and 9 only on request.",
     },
   },
 
@@ -567,25 +761,14 @@ const en: SiteContent = {
     SHOW_LESS: "Show less",
   },
 
-  CTA_COMPONENT: {
-    TITLE: "Start Your Transformation Today",
-    DESCRIPTION: "Is your company ready for the next level of efficiency? Whether you are interested in comprehensive team training or implementing an advanced automation system – we are here to help.",
-    STEPS_TITLE: "Next Steps:",
-    STEPS: [
-      { BOLD: "Book a free consultation", TEXT: "let's talk about your needs" },
-      { BOLD: "Receive a personalized proposal", TEXT: "tailored to your company" },
-      { BOLD: "Start the transformation", TEXT: "start saving time now" },
-    ],
-    BUTTON_PRIMARY: "Book a Meeting",
-    BUTTON_SECONDARY: "Call Us",
-  },
-
   FOOTER: {
-    PRIVACY_POLICY: null,
-    TERMS: null,
-    PRIVACY_URL: null,
-    TERMS_URL: null,
+    PRIVACY_POLICY: "Privacy policy (PL)",
+    TERMS: "Terms (PL)",
+    PRIVACY_URL: "/polityka-prywatnosci?lang=pl",
+    TERMS_URL: "/regulamin?lang=pl",
     COPYRIGHT: "All rights reserved.",
+    SERVICES: "Services",
+    COMPANY: "SysFormers sp. z o.o., ul. Jana Kantego Federowicza 35/21, 30-392 Kraków, Poland. District Court for Kraków-Śródmieście in Kraków, 11th Commercial Division of the National Court Register. KRS 0000878291, NIP (VAT ID) 6762590859, REGON 387919341, share capital PLN 10,000.",
   },
 
   TRUSTED_BY: {

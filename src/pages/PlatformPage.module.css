@@ -1,0 +1,104 @@
+.scope {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.975rem;
+}
+
+.scope th,
+.scope td {
+  padding: 1.1rem 1.25rem 1.1rem 0;
+  text-align: left;
+  vertical-align: top;
+  border-top: 1px solid var(--line);
+}
+
+.scope thead th {
+  padding-top: 0;
+  border-top: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.scope tbody th {
+  width: 24%;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.scope td {
+  color: var(--ink-2);
+}
+
+.scope tbody tr:last-child > * {
+  border-bottom: 1px solid var(--line);
+}
+
+.together {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: start;
+  padding: clamp(1.75rem, 4vw, 3rem);
+  background: var(--accent-soft);
+}
+
+.together p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  color: var(--ink);
+}
+
+/* Rows become cards: the area as a heading, the other two cells labelled */
+@media (max-width: 720px) {
+  .scope thead {
+    display: none;
+  }
+
+  .scope tr,
+  .scope th,
+  .scope td {
+    display: block;
+    width: auto;
+  }
+
+  .scope tbody tr {
+    padding: 1.1rem 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .scope tbody tr:last-child {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .scope tbody th,
+  .scope td,
+  .scope tbody tr:last-child > * {
+    padding: 0;
+    border: 0;
+  }
+
+  .scope td {
+    margin-top: 0.6rem;
+  }
+
+  .scope td::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.15rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+
+  .together {
+    grid-template-columns: 1fr;
+  }
+}

@@ -2,7 +2,7 @@ import type { SiteContent } from '../i18n/types';
 
 const pl: SiteContent = {
   META: {
-    TITLE: "SysFormers — Automatyzacja AI dla firm | Szybko, bez korporacyjnych procesów",
+    TITLE: "SysFormers — Automatyzacja AI klasy enterprise | Agenci AI, platforma, szkolenia",
   },
 
   LANGUAGE_SWITCH: {
@@ -44,6 +44,7 @@ const pl: SiteContent = {
     {
       name: "Łukasz Corn",
       role: "Senior DevSecOps",
+      service: "Platforma i DevSecOps",
       image: `${import.meta.env.BASE_URL}image/team/lukasz.webp`,
       bio: "Projektuje infrastrukturę chmurową i jej zabezpieczenia: GCP, Kubernetes, odizolowane środowiska dev, stage i prod.",
       more: "Buduje infrastrukturę jako kod (OpenTofu/Terraform, GitOps z Argo CD), prowadzi audyty bezpieczeństwa oraz stawia centralne logowanie i metryki. Wspiera migracje starszych systemów na klaster i projektuje lokalną infrastrukturę pod modele AI.",
@@ -51,6 +52,7 @@ const pl: SiteContent = {
     {
       name: "Artur Spychalla",
       role: "DevOps",
+      service: "Platforma i DevSecOps",
       image: `${import.meta.env.BASE_URL}image/team/artur.webp`,
       bio: "Odpowiada za monitoring i wdrożenia na Kubernetes. Wdraża stack observability: Grafana, Loki, Prometheus i tracing.",
       more: "Pomaga zespołom developerskim przy konteneryzacji i pierwszych wdrożeniach produkcyjnych, zbiera logi także z aplikacji działających poza klastrem. Dba o kontrolę dostępu do aplikacji, backupy i dokumentację po wdrożeniu.",
@@ -119,87 +121,34 @@ const pl: SiteContent = {
       number: "09",
       title: "Skróty i automatyzacja komputera",
       description:
-        "Moduł dodatkowy: launcher, globalne skróty, menedżer schowka i OCR, które oszczędzają sekundy przy każdej czynności.",
-    },
-  ],
-
-  PROCESS_STEPS: [
-    {
-      title: "Audyt i Analiza",
-      description:
-        "Diagnozujemy obecne systemy, identyfikujemy procesy do automatyzacji i ustalamy priorytety według najlepszego zwrotu z inwestycji.",
-    },
-    {
-      title: "Migracja Danych",
-      description:
-        "Transfer danych z istniejących systemów zunifikowanej platformy - tworzymy źródło prawdy dla danych w Twojej firmie.",
-    },
-    {
-      title: "Automatyzacja Procesów",
-      description:
-        "Implementacja automatyzacji według priorytetów – zaczynamy od działań przynoszących największą wartość dodaną.",
-    },
-    {
-      title: "Iteracyjne Doskonalenie",
-      description:
-        "Ciągłe udoskonalanie systemu na podstawie feedbacku, aż osiągnie pełną funkcjonalność odpowiadającą potrzebom firmy.",
-    },
-    {
-      title: "Transfer Wiedzy",
-      description:
-        "Szkolimy zespół, tłumaczymy mechanizmy działania – zyskujecie autonomię w rozwoju systemu.",
+        "Dodatek na życzenie: launcher, globalne skróty, menedżer schowka i OCR, które oszczędzają sekundy przy każdej czynności.",
     },
   ],
 
   AUTOMATION_AREAS: [
     {
-      title: "Finanse i Księgowość",
-      description:
-        "Automatyczne śledzenie kosztów i przychodów z portfeli krypto, fintechów (Revolut, Wise, Zen). Monitoring wartości majątku w czasie rzeczywistym. Generowanie raportów finansowych bez ręcznej pracy.",
+      title: "Dział prawny",
+      description: "Obieg pism od skanu do zgłoszenia z terminem: rozpoznanie rodzaju pisma, sygnatury i terminu, wpis w rejestrze. Prawnik zatwierdza wynik.",
     },
     {
-      title: "Zarządzanie HR",
-      description:
-        "Centralna baza danych pracowników, automatyzacja procesów onboardingowych, śledzenie urlopów i czasu pracy. Wszystkie informacje kadrowe w jednym miejscu.",
+      title: "Finanse i księgowość",
+      description: "Sprawdzanie wyciągów, obsługa faktur i przenoszenie danych między CRM a systemem księgowym bez Excela pośrodku.",
     },
     {
-      title: "Workflow Dokumentów",
-      description:
-        "Automatyczny obieg dokumentów, elektroniczne obiegi zatwierdzania, inteligentne archiwizowanie. Koniec z gubionymi dokumentami i niejasnym statusem spraw.",
+      title: "Sprzedaż i marketing",
+      description: "Rankingi, raporty i konkursy sprzedażowe liczone z danych z hurtowni, bez ręcznego składania zestawień.",
     },
     {
-      title: "Raportowanie i Analityka",
-      description:
-        "Wizualizacja kluczowych metryk biznesowych, automatyczne dashboardy, alerty o istotnych zdarzeniach. Podejmuj decyzje w oparciu o aktualne dane.",
+      title: "Obsługa klienta",
+      description: "Agenci mailowi i helpdeskowi, którzy przygotowują odpowiedzi i zakładają zgłoszenia. Odpowiedź przechodzi walidację przed wysłaniem.",
     },
     {
-      title: "Procesy Sprzedażowe oraz marketingowe",
-      description:
-        "Automatyzacja działań sprzedażowych, integracja CRM z innymi systemami, śledzenie leadów i konwersji. Maksymalizuj efektywność zespołu sprzedaży.",
+      title: "Dokumenty z danych",
+      description: "Wnioski, protokoły i zestawienia generowane z ustrukturyzowanych danych w systemach, zamiast przepisywania ich ręcznie.",
     },
     {
-      title: "Integracje Custom",
-      description:
-        "Każda firma jest inna – możemy zautomatyzować praktycznie każdy powtarzalny proces w Twojej organizacji. Zapytaj o możliwości!",
-    },
-  ],
-
-  WHY_CHOOSE_ITEMS: [
-    {
-      title: "Praktyczne doświadczenie",
-      description: "wdrażamy działające systemy, które ułatwiają życie",
-    },
-    {
-      title: "Edukacja",
-      description: "nie tylko wdrażamy, ale uczymy",
-    },
-    {
-      title: "Najnowsze technologie",
-      description: "AI, Low-Code/No-Code",
-    },
-    {
-      title: "Iteracyjne podejście",
-      description: "system rośnie razem z firmą",
+      title: "Raporty i dashboardy",
+      description: "Dashboardy dla zarządu i działów z danych, które już są w Twoich systemach.",
     },
   ],
 
@@ -339,32 +288,85 @@ const pl: SiteContent = {
 
   HOME_PAGE: {
     HERO: {
-      LABEL: "Automatyzacja AI dla firm",
-      TITLE: "Twój zespół traci godziny na powtarzalne zadania.",
-      TITLE_HIGHLIGHT: "Automatyzujemy to w tygodnie, nie miesiące.",
-      SUBTITLE: "Pomagamy firmom 10-3000 osób automatyzować dokumentację, obsługę klienta i procesy back-office. Skalowalne podejście — od szybkiego MVP w kilka tygodni po kompleksowe wdrożenia enterprise.",
-      BUTTON_PRIMARY: "Bezpłatna konsultacja 30 min",
-      BUTTON_SECONDARY: "Napisz do nas",
-      PROOF: ["2000+ godzin pracy miesięcznie oszczędzanych u klientów", "100+ godzin miesięcznie w Cookie3", "Dziesiątki wdrożonych automatyzacji"],
+      LABEL: "Automatyzacja AI klasy enterprise",
+      TITLE: "Agenci AI na systemach Twojej firmy.",
+      TITLE_HIGHLIGHT: "Z kontrolą dostępu i audytem.",
+      SUBTITLE: "Dla firm od 80 osób. Budujemy własne serwery MCP do CRM i ERP, automatyzujemy pracę działów, stawiamy platformę z zabezpieczeniami i szkolimy ludzi. Jeden zespół od inwentaryzacji procesów po produkcję.",
+      BUTTON_PRIMARY: "Umów 30-minutową rozmowę",
+      BUTTON_SECONDARY: "Zobacz usługi",
+      PROOF: [
+        "100+ godzin miesięcznie odzyskanych w Cookie3",
+        "Serwery MCP z logowaniem firmowym i logiem audytowym",
+        "Wdrożenia przez commit, z monitoringiem każdej aplikacji",
+      ],
+    },
+
+    SERVICES: {
+      EYEBROW: "Usługi",
+      TITLE: "Trzy usługi, jeden zespół",
+      LEAD: "Agent AI bez logowania firmowego, logów i kontrolowanego wdrożenia nie przejdzie przez dział bezpieczeństwa. Dlatego wdrożenia AI, platformę i szkolenia prowadzi u nas ten sam zespół.",
+      ITEMS: [
+        {
+          title: "Wdrożenia AI Enterprise",
+          description: "Własne serwery MCP do CRM i ERP, agenci dla działów, integracje systemów, monitoring agentów i szkolenia zespołów. Zaczynamy od inwentaryzacji procesów z estymacją godzin.",
+          link: "IMPLEMENTATIONS",
+        },
+        {
+          title: "Platforma i DevSecOps",
+          description: "Kubernetes, CI/CD z kontrolami bezpieczeństwa, monitoring i przygotowanie pod RODO oraz KSC/NIS2. Wdrożenie przez commit, bez logowania na serwery.",
+          link: "PLATFORM",
+        },
+        {
+          title: "Szkolenia AI",
+          description: "Sesje dla kadry kierowniczej, warsztaty dla działów na ich własnych procesach i szkolenia dla zespołów IT: agenci kodujący, serwery MCP, standard wdrożeń.",
+          link: "TRAINING",
+        },
+      ],
+      MORE: "Szczegóły",
+    },
+
+    PLATFORM_BAND: {
+      EYEBROW: "Platforma i DevSecOps",
+      TITLE: "Platforma, na której AI może bezpiecznie działać",
+      LEAD: "Agenci i aplikacje potrzebują tego samego co reszta systemów firmy: odtwarzalnych środowisk, kontroli dostępu i monitoringu.",
+      ITEMS: [
+        {
+          title: "Klaster produkcyjny",
+          description: "Kubernetes dla środowisk dev, stage i prod, infrastruktura jako kod.",
+        },
+        {
+          title: "CI/CD",
+          description: "Pipeline z testami, analizą kodu i kontrolą zależności. Wdrożenie przez commit.",
+        },
+        {
+          title: "Monitoring",
+          description: "Metryki, logi, śledzenie żądań i alerty. Problem widać, zanim zgłosi go użytkownik.",
+        },
+        {
+          title: "Bezpieczeństwo aplikacji",
+          description: "SSO, separacja środowisk i dostępów, rotacja sekretów, testy penetracyjne.",
+        },
+      ],
+      LINK: "Zobacz zakres platformy",
     },
     FOR_WHO: {
       EYEBROW: "Dla kogo",
-      TITLE: "Dla kogo jest automatyzacja AI?",
+      TITLE: "Dla firm od 80 osób, które mają własne systemy i zespół IT",
       CARDS: [
         {
           icon: "board",
-          title: "Dla zarządu szukającego oszczędności",
-          description: "Twój zespół rośnie, ale budżet nie? Automatyzacja pozwala skalować operacje bez proporcjonalnego wzrostu kosztów. Zamiast zatrudniać — automatyzuj.",
+          title: "Zarząd i COO",
+          description: "Chcesz wiedzieć, ile godzin firma traci na ręcznej pracy i co da się odzyskać w kwartał. Dostajesz listę procesów z estymacją i kolejnością wdrożeń.",
         },
         {
           icon: "code",
-          title: "Dla liderów technicznych",
-          description: "Masz pomysły na automatyzację, ale brakuje rąk do wdrożenia? Dołączamy do Twojego zespołu, transferujemy wiedzę i zostawiamy rozwiązanie, które utrzymacie sami.",
+          title: "CTO i dyrektor IT",
+          description: "Masz pomysły na AI, ale zespół gasi pożary. Dokładamy ludzi, którzy budują platformę, wdrażają agentów i zostawiają dokumentację oraz przeszkolony zespół.",
         },
         {
           icon: "building",
-          title: "Dla firm 10-3000 osób",
-          description: "Za duzi na ręczne procesy, za mali na własny team AI? Jesteśmy zwinnym partnerem — bez korporacyjnych narzutów, z szybkością startupu i doświadczeniem enterprise.",
+          title: "Dyrektorzy działów",
+          description: "Prawny, finanse, sprzedaż, obsługa klienta. Każdy dział dostaje własny use case i narzędzie, którego używa od pierwszego tygodnia.",
         },
       ],
     },
@@ -374,7 +376,7 @@ const pl: SiteContent = {
       CARDS: [
         {
           title: "Szybkość startupu, doświadczenie enterprise",
-          description: "Mały, zwinny team = brak korporacyjnej biurokracji. Od pierwszego spotkania do działającego MVP w 6 tygodni, nie 6 miesięcy.",
+          description: "Mały zespół bez korporacyjnej biurokracji. Pierwsze wdrożenia działają na produkcji po 2–6 tygodniach od inwentaryzacji procesów.",
         },
         {
           title: "Konkurencyjne ceny",
@@ -382,7 +384,7 @@ const pl: SiteContent = {
         },
         {
           title: "Tech-agnostic",
-          description: "GPT-4, Claude, Llama, własne modele — dobieramy technologię do problemu, nie odwrotnie. Bez vendor lock-in.",
+          description: "Modele Anthropic, OpenAI, Google i open source, dobierane do problemu. Bez vendor lock-in.",
         },
         {
           title: "Partner, nie vendor",
@@ -451,20 +453,79 @@ const pl: SiteContent = {
 
   NAV: {
     HOME: "Strona główna",
-    TRAINING: "Szkolenie",
-    IMPLEMENTATIONS: "Wdrożenia",
+    SERVICES: "Usługi",
+    TRAINING: "Szkolenia AI",
+    IMPLEMENTATIONS: "Wdrożenia AI Enterprise",
+    PLATFORM: "Platforma i DevSecOps",
     CASE_STUDIES: "Case studies",
     TEAM: "Zespół",
     CONTACT: "Kontakt",
     URLS: {
-      TRAINING: "szkolenie",
       IMPLEMENTATIONS: "wdrozenia",
+      PLATFORM: "platforma-devsecops",
+      TRAINING: "szkolenie",
     },
+  },
+
+  SECURITY: {
+    EYEBROW: "Bezpieczeństwo i zgodność",
+    TITLE: "Standard, który stosujemy u każdego klienta",
+    LEAD: "Zanim agent dostanie dostęp do danych firmy, ustalamy te same pięć zasad.",
+    ITEMS: [
+      {
+        title: "Najpierw tylko odczyt",
+        description: "Na start agent ma dostęp tylko do odczytu. Zapis włączamy po akceptacji klienta, operacja po operacji.",
+      },
+      {
+        title: "Firmowe logowanie",
+        description: "Logowanie przez firmowe SSO. Agent widzi tyle, ile użytkownik, który go pyta.",
+      },
+      {
+        title: "Maskowanie i log audytowy",
+        description: "Dane wrażliwe są maskowane, a każde zapytanie trafia do logu audytowego.",
+      },
+      {
+        title: "Wynik zatwierdza człowiek",
+        description: "Agent przygotowuje, decyzja zostaje po stronie pracownika.",
+      },
+      {
+        title: "Dane w UE",
+        description: "Praca zgodna z RODO i przygotowanie pod wymagania KSC/NIS2.",
+      },
+    ],
+  },
+
+  HOW_WE_WORK: {
+    EYEBROW: "Jak pracujemy",
+    TITLE: "Cztery etapy, decyzja po każdym",
+    STEPS: [
+      {
+        title: "Inwentaryzacja",
+        duration: "2–4 tygodnie",
+        description: "Lista procesów z estymacją: ile czasu zajmują dziś, ile da się odzyskać, jaki nakład.",
+      },
+      {
+        title: "Szybkie wygrane",
+        duration: "2–6 tygodni",
+        description: "Dwa lub trzy wdrożenia o najszybszym zwrocie, działające na produkcji.",
+      },
+      {
+        title: "Platforma i agenci",
+        duration: "kwartał",
+        description: "Dostęp AI do systemów firmy, standard wdrożeń, monitoring, bezpieczeństwo.",
+      },
+      {
+        title: "Przekazanie albo stała opieka",
+        duration: "",
+        description: "Dokumentacja i przeszkolony zespół albo abonament.",
+      },
+    ],
+    NOTE: "Po każdym etapie decydujesz, czy idziemy dalej.",
   },
 
   TRAINING_PAGE: {
     HERO: {
-      LABEL: "SysFormers / Szkolenie",
+      LABEL: "SysFormers / Usługi",
       TITLE: "Szkolenia AI dopasowane do pracy Twojego zespołu",
       SUBTITLE: "Krótkie, praktyczne sesje dla konkretnych działów. Pracujemy na Waszych narzędziach i zadaniach, a zespół wychodzi z działającą konfiguracją i listą pierwszych zastosowań.",
       BUTTON_PRIMARY: "Umów spotkanie",
@@ -479,21 +540,144 @@ const pl: SiteContent = {
 
   IMPLEMENTATIONS_PAGE: {
     HERO: {
-      LABEL: "SysFormers / Wdrożenia",
-      TITLE: "Automatyzacja i Systemy Zarządzania Danymi",
-      SUBTITLE: "Kompleksowe wdrożenia systemów automatyzacji. Od audytu, przez migrację danych, po pełną automatyzację procesów w Twojej firmie.",
-      BUTTON_PRIMARY: "Umów spotkanie",
-      BUTTON_SECONDARY: "Zobacz proces",
+      LABEL: "SysFormers / Usługi",
+      TITLE: "Wdrożenia AI Enterprise",
+      SUBTITLE: "Agenci AI, którzy pracują na danych z Twojego CRM, ERP i systemów operacyjnych, w granicach uprawnień pracownika. Od inwentaryzacji procesów, przez produkcję i monitoring, po przeszkolony zespół.",
+      BUTTON_PRIMARY: "Umów 30-minutową rozmowę",
+      BUTTON_SECONDARY: "Jak pracujemy",
+    },
+    ELEMENTS: {
+      EYEBROW: "Zakres",
+      TITLE: "Co dostajesz",
+      LEAD: "Sześć elementów, z których składamy każde wdrożenie. Własne serwery MCP są na pierwszym miejscu, bo bez dostępu do danych agent jest tylko czatem.",
+      ITEMS: [
+        {
+          title: "Własne serwery MCP",
+          description: "Agent czyta dane z CRM, ERP i systemów operacyjnych w granicach uprawnień pytającego pracownika. Brama MCP z rolami, limitami zapytań, maskowaniem danych wrażliwych i logiem audytowym.",
+        },
+        {
+          title: "Agenci dla działów",
+          description: "Prawny, finanse, sprzedaż, obsługa klienta: agent tekstowy lub głosowy wykonuje powtarzalną pracę, człowiek zatwierdza wynik.",
+        },
+        {
+          title: "Inwentaryzacja procesów",
+          description: "Lista procesów z estymacją godzin, nakładu i kolejnością wdrożeń.",
+        },
+        {
+          title: "Integracje systemów",
+          description: "Połączenia między systemami w miejsce Excela i ręcznego przepisywania.",
+        },
+        {
+          title: "Monitoring agentów",
+          description: "Wywołania, koszty i błędy każdego agenta w jednym miejscu.",
+        },
+        {
+          title: "Szkolenia zespołów",
+          description: "Szkolimy dyrektorów i działy, które będą pracować z agentami, każdego na przykładach z jego własnej pracy. Bez tego wdrożenie trafia na produkcję, ale nie do codziennej pracy.",
+          link: "TRAINING",
+        },
+      ],
+    },
+    MCP: {
+      EYEBROW: "Serwery MCP",
+      TITLE: "Twoje systemy mają interfejs dla ludzi. My dodajemy interfejs dla agentów.",
+      PARAGRAPHS: [
+        "MCP (Model Context Protocol) to standard, przez który model AI czyta dane z systemu firmy. Budujemy serwery MCP, przez które model czyta dane z CRM i ERP dokładnie w takim zakresie, na jaki pozwalają uprawnienia pracownika.",
+        "Na start tylko odczyt, z logowaniem firmowym i logiem każdego zapytania. Zestawienia, które zajmowały godziny, powstają w kilkanaście minut, a człowiek weryfikuje wynik.",
+      ],
     },
     CTA: {
-      TITLE: "Rozpocznij transformację swojej firmy",
-      DESCRIPTION: "Umów bezpłatną konsultację i dowiedz się, jak możemy zautomatyzować procesy w Twojej organizacji.",
-      BUTTON_PRIMARY: "Umów spotkanie",
+      TITLE: "Zacznijmy od inwentaryzacji procesów",
+      DESCRIPTION: "Na 30-minutowej rozmowie ustalimy, które procesy sprawdzić najpierw i jak wygląda dostęp do Twoich systemów.",
+      BUTTON_PRIMARY: "Umów rozmowę",
     },
   },
 
-  PROBLEMS_COMPONENT: {
-    TITLE: "Czy w firmie w której pracujesz…",
+  PLATFORM_PAGE: {
+    HERO: {
+      LABEL: "SysFormers / Usługi",
+      TITLE: "Platforma i DevSecOps",
+      SUBTITLE: "Platforma, na której aplikacje i agenci AI działają bezpiecznie: Kubernetes, CI/CD z kontrolami bezpieczeństwa, monitoring i przygotowanie pod RODO oraz KSC/NIS2. Wdrożenie przez commit, bez logowania na serwery.",
+      BUTTON_PRIMARY: "Umów 30-minutową rozmowę",
+      BUTTON_SECONDARY: "Zobacz zakres",
+    },
+    SCOPE: {
+      EYEBROW: "Zakres",
+      TITLE: "Co robimy i co masz na koniec",
+      COLUMNS: ["Obszar", "Co robimy", "Co masz na koniec"],
+      ROWS: [
+        [
+          "Klaster produkcyjny",
+          "Kubernetes dla środowisk dev, stage i prod, infrastruktura jako kod",
+          "Środowiska odtwarzalne z repozytorium",
+        ],
+        [
+          "CI/CD",
+          "Pipeline z testami, analizą kodu, listą składników i kontrolą zależności",
+          "Wdrożenie przez commit, bez logowania na serwery",
+        ],
+        [
+          "Konteneryzacja i migracje",
+          "Przeniesienie aplikacji z maszyn wirtualnych, migracje między chmurami i do regionu UE",
+          "Jeden standard uruchamiania, stare maszyny wyłączone",
+        ],
+        [
+          "Monitoring",
+          "Metryki, logi, śledzenie żądań, alerty; dashboardy dla IT i biznesu",
+          "Problem widać, zanim zgłosi go użytkownik",
+        ],
+        [
+          "Bezpieczeństwo aplikacji",
+          "SSO, separacja środowisk i dostępów, rotacja sekretów, testy penetracyjne",
+          "Imienny dostęp i pełna audytowalność",
+        ],
+        [
+          "Zgodność",
+          "Przygotowanie pod RODO i KSC/NIS2: logi, raportowanie incydentów, procedury",
+          "Dokumentacja gotowa na audyt",
+        ],
+        [
+          "Wydajność",
+          "Diagnoza na danych z monitoringu, potem optymalizacja",
+          "Mierzalny spadek czasu odpowiedzi",
+        ],
+        ["Szkolenie zespołu", "Docker, Kubernetes, praca z pipeline'em", "Deweloperzy wdrażają samodzielnie"],
+      ],
+    },
+    OFFERS: {
+      EYEBROW: "Jak zacząć",
+      TITLE: "Trzy formy współpracy",
+      LEAD: "Większość klientów zaczyna od przeglądu: po nim wiesz, co poprawić najpierw i ile to kosztuje.",
+      ITEMS: [
+        {
+          title: "Przegląd platformy i bezpieczeństwa",
+          meta: "2–3 tygodnie, stała cena",
+          description: "Stan infrastruktury, wdrożeń, monitoringu i zabezpieczeń aplikacji. Na koniec raport z ryzykami i planem.",
+        },
+        {
+          title: "Budowa platformy",
+          meta: "2–4 miesiące",
+          description: "Klaster produkcyjny, CI/CD, monitoring, migracja pierwszych aplikacji i szkolenie zespołu.",
+        },
+        {
+          title: "Opieka nad platformą",
+          meta: "Abonament miesięczny",
+          description: "Utrzymanie, przeglądy bezpieczeństwa, kolejne migracje i reakcja na incydenty.",
+        },
+      ],
+    },
+    TOGETHER: {
+      TITLE: "Platforma i AI idą razem",
+      TEXT: "Agent bez logowania firmowego, logów i kontrolowanego wdrożenia nie przejdzie przez dział bezpieczeństwa. Dlatego platformę i agentów AI buduje u nas ten sam zespół.",
+      LINK: "Wdrożenia AI Enterprise",
+    },
+    TEAM_TITLE: "Kto to robi",
+    TEAM_LEAD: "Platformę prowadzą u nas inżynierowie DevSecOps i DevOps z doświadczeniem w chmurze, Kubernetes i monitoringu.",
+    CTA: {
+      TITLE: "Zacznij od przeglądu platformy",
+      DESCRIPTION: "Na 30-minutowej rozmowie ustalimy, co obejmie przegląd i kiedy możemy zacząć.",
+      BUTTON_PRIMARY: "Umów rozmowę",
+    },
   },
 
   DELIVERABLES: {
@@ -502,28 +686,28 @@ const pl: SiteContent = {
     LEAD: "Każde wdrożenie składamy z tych samych sześciu elementów — w proporcjach dopasowanych do firmy.",
     ITEMS: [
       {
+        title: "Serwery MCP",
+        description: "Budujemy serwery MCP, które łączą modele AI z Twoimi systemami i danymi: z logowaniem firmowym, rolami i logiem audytowym.",
+      },
+      {
         title: "Agenci AI",
         description: "Agenci tekstowi i głosowi, którzy przejmują powtarzalne zadania i pracują w Twoich systemach, a nie obok nich.",
+      },
+      {
+        title: "Platforma",
+        description: "Kubernetes, CI/CD z kontrolami bezpieczeństwa i jeden standard wdrożeń, żeby agenci i aplikacje działały na produkcji, a nie na laptopie.",
       },
       {
         title: "Monitoring",
         description: "Każda automatyzacja i każdy agent są monitorowani: widać, że działają, i od razu wiadomo, gdy coś wymaga reakcji.",
       },
       {
-        title: "Reorganizacja stylu pracy",
-        description: "Szkolenia dopasowane do ról i wspólna praca z zespołami, żeby AI weszło do codziennych nawyków, a nie zostało na slajdach.",
-      },
-      {
         title: "Bezpieczeństwo",
-        description: "Polityka korzystania z AI, zarządzane dostępy i jasne zasady pracy z danymi firmowymi.",
+        description: "SSO, separacja środowisk i dostępów, log audytowy oraz polityka korzystania z AI.",
       },
       {
-        title: "Optymalizacja",
-        description: "Porządkujemy i przyspieszamy procesy, które już działają. Sama optymalizacja systemów informatycznych oszczędza u klienta 600 godzin pracy miesięcznie.",
-      },
-      {
-        title: "Serwery MCP",
-        description: "Budujemy serwery MCP, które łączą modele AI z Twoimi systemami i danymi, żeby agenci mieli do nich bezpieczny, kontrolowany dostęp.",
+        title: "Szkolenia",
+        description: "Szkolenia dopasowane do ról i wspólna praca z zespołami, żeby AI weszło do codziennych nawyków, a nie zostało na slajdach.",
       },
     ],
     LINK_IMPLEMENTATIONS: "Zobacz, jak wdrażamy",
@@ -531,18 +715,9 @@ const pl: SiteContent = {
   },
 
   IMPLEMENTATION: {
-    PROCESS_TITLE: "Proces wdrożenia",
     AREAS: {
-      TITLE: "Przykładowe obszary automatyzacji",
-      SUBTITLE: "Automatyzację można dopasować do niemal każdego procesu biznesowego. Oto obszary, które automatyzujemy najczęściej:",
-    },
-  },
-
-  WHY_CHOOSE_COMPONENT: {
-    TITLE: "Dlaczego wybrać?",
-    PHILOSOPHY: {
-      TITLE: "Nasza Filozofia",
-      DESCRIPTION: "Wierzymy, że technologia powinna służyć ludziom, a nie na odwrót. Dlatego projektujemy systemy intuicyjne, które realnie oszczędzają czas i redukują frustrację.",
+      TITLE: "Obszary automatyzacji",
+      SUBTITLE: "Najczęściej zaczynamy od tych działów:",
     },
   },
 
@@ -550,6 +725,25 @@ const pl: SiteContent = {
     TITLE: "Jak wygląda szkolenie",
     DESCRIPTION: "Szkolimy działami. Zarząd, prawnicy, księgowość, zespoły operacyjne i IT dostają te same podstawy, ale przykłady z własnej pracy. Jedna sesja trwa 60–75 minut i kończy się 2–3 konkretnymi zadaniami do wdrożenia. Po 1–2 tygodniach wracamy do pytań i przypadków, które zespół zebrał w praktyce.",
     FEATURES_TITLE: "Co wyróżnia nasze szkolenie?",
+
+    VARIANTS: {
+      EYEBROW: "Warianty",
+      TITLE: "Trzy warianty szkolenia",
+      ITEMS: [
+        {
+          title: "Dla kadry kierowniczej",
+          description: "Co AI zmienia w pracy działów, jak liczyć zwrot i jakie zasady bezpieczeństwa wprowadzić. Zarząd wychodzi z listą pierwszych zastosowań.",
+        },
+        {
+          title: "Dla działu",
+          description: "Warsztat na własnym procesie działu: prawnicy, księgowość, sprzedaż, obsługa klienta. Kończy się konfiguracją, której zespół używa od następnego dnia.",
+        },
+        {
+          title: "Dla zespołu IT",
+          description: "Agenci kodujący, serwery MCP i standard wdrożeń: jak budować i wypuszczać na produkcję rozwiązania oparte na AI.",
+        },
+      ],
+    },
     BOOK: {
       TITLE: "Program układamy pod Twój zespół",
       DESCRIPTION: "Na 30-minutowym spotkaniu ustalimy, kogo szkolimy i z czego. Wyjdziesz z gotowym planem szkolenia.",
@@ -557,7 +751,7 @@ const pl: SiteContent = {
     },
     AGENDA: {
       TITLE: "Program szkolenia",
-      SUBTITLE: "Zakres dobieramy do działu. Moduły 1–7 to trzon każdego szkolenia, 8 i 9 dodajemy tam, gdzie mają sens.",
+      SUBTITLE: "Zakres dobieramy do działu. Moduły 1–7 to trzon każdego szkolenia, moduł 8 dodajemy zespołom technicznym, a 9 tylko na życzenie.",
     },
   },
 
@@ -568,19 +762,6 @@ const pl: SiteContent = {
     SHOW_LESS: "Mniej",
   },
 
-  CTA_COMPONENT: {
-    TITLE: "Zacznij Transformację Już Dziś",
-    DESCRIPTION: "Czy Twoja firma jest gotowa na kolejny poziom efektywności? Niezależnie od tego, czy interesuje Cię kompleksowe szkolenie zespołu, czy wdrożenie zaawansowanego systemu automatyzacji – jesteśmy tutaj, aby pomóc.",
-    STEPS_TITLE: "Następne Kroki:",
-    STEPS: [
-      { BOLD: "Umów bezpłatną konsultację", TEXT: "porozmawiajmy o Twoich potrzebach" },
-      { BOLD: "Otrzymaj spersonalizowaną propozycję", TEXT: "dostosowaną do Twojej firmy" },
-      { BOLD: "Rozpocznij transformację", TEXT: "zacznij oszczędzać czas już teraz" },
-    ],
-    BUTTON_PRIMARY: "Umów spotkanie",
-    BUTTON_SECONDARY: "Zadzwoń",
-  },
-
   // New keys — previously hardcoded Polish strings in components
   FOOTER: {
     PRIVACY_POLICY: "Polityka prywatności",
@@ -588,6 +769,8 @@ const pl: SiteContent = {
     PRIVACY_URL: "/polityka-prywatnosci",
     TERMS_URL: "/regulamin",
     COPYRIGHT: "Wszelkie prawa zastrzeżone.",
+    SERVICES: "Usługi",
+    COMPANY: "SysFormers sp. z o.o., ul. Jana Kantego Federowicza 35/21, 30-392 Kraków. Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XI Wydział Gospodarczy KRS. KRS 0000878291, NIP 6762590859, REGON 387919341, kapitał zakładowy 10 000 zł.",
   },
 
   TRUSTED_BY: {

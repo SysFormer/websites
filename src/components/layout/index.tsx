@@ -1,10 +1,14 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { useContent } from "../../hooks/useContent";
 import { ThemeToggle } from "../shared/ThemeToggle";
 import { LanguageSwitch } from "../shared/LanguageSwitch";
 import { asset } from "../../constants/links";
+import type { ServiceKey } from "../../i18n/types";
 import styles from "./layout.module.css";
+
+/** Order of the service pages in the menu and the footer */
+const SERVICE_ORDER: ServiceKey[] = ["IMPLEMENTATIONS", "PLATFORM", "TRAINING"];
 
 const Brand: React.FC<{ onClick?: () => void }> = ({ onClick }) => (
   <Link to="/" className={styles.brand} onClick={onClick}>
@@ -17,6 +21,8 @@ export const Navbar: React.FC = () => {
   const { content } = useContent();
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [servicesOpen, setServicesOpen] = useState(false);
+  const servicesRef = useRef<HTMLDivElement>(null);
   const location = useLocation();
   const navigate = useNavigate();
 
@@ -29,9 +35,30 @@ export const Navbar: React.FC = () => {
 
   useEffect(() => {
     setMenuOpen(false);
+    setServicesOpen(false);
   }, [location.pathname]);
 
-  const closeMenu = () => setMenuOpen(false);
+  // The services dropdown closes on a click outside it and on Escape
+  useEffect(() => {
+    if (!servicesOpen) return;
+    const onPointer = (event: PointerEvent) => {
+      if (!servicesRef.current?.contains(event.target as Node)) setServicesOpen(false);
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setServicesOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [servicesOpen]);
+
+  const closeMenu = () => {
+    setMenuOpen(false);
+    setServicesOpen(false);
+  };
   const isActive = (path: string) => location.pathname.startsWith(`/${path}`);
 
   /** Scrolls to a section on this page, or on `fallbackPath` if it isn't rendered here. */
@@ -63,15 +90,32 @@ export const Navbar: React.FC = () => {
           >
             {NAV.HOME}
           </Link>
-          <Link to={`/${NAV.URLS.TRAINING}`} className={isActive(NAV.URLS.TRAINING) ? styles.active : ""}>
-            {NAV.TRAINING}
-          </Link>
-          <Link
-            to={`/${NAV.URLS.IMPLEMENTATIONS}`}
-            className={isActive(NAV.URLS.IMPLEMENTATIONS) ? styles.active : ""}
-          >
-            {NAV.IMPLEMENTATIONS}
-          </Link>
+          <div ref={servicesRef} className={`${styles.services} ${servicesOpen ? styles.servicesOpen : ""}`}>
+            <button
+              type="button"
+              className={`${styles.servicesToggle} ${SERVICE_ORDER.some((key) => isActive(NAV.URLS[key])) ? styles.active : ""}`}
+              aria-expanded={servicesOpen}
+              aria-controls="services-menu"
+              onClick={() => setServicesOpen((open) => !open)}
+            >
+              {NAV.SERVICES}
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">
+                <path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" />
+              </svg>
+            </button>
+            <div id="services-menu" className={styles.servicesMenu}>
+              {SERVICE_ORDER.map((key) => (
+                <Link
+                  key={key}
+                  to={`/${NAV.URLS[key]}`}
+                  className={isActive(NAV.URLS[key]) ? styles.active : ""}
+                  onClick={closeMenu}
+                >
+                  {NAV[key]}
+                </Link>
+              ))}
+            </div>
+          </div>
           <button type="button" onClick={() => goToSection("case-studies")}>
             {NAV.CASE_STUDIES}
           </button>
@@ -124,8 +168,12 @@ export const Footer: React.FC = () => {
           </div>
 
           <nav className={styles.footerCol} aria-label="Footer">
-            <Link to={`/${NAV.URLS.TRAINING}`}>{NAV.TRAINING}</Link>
-            <Link to={`/${NAV.URLS.IMPLEMENTATIONS}`}>{NAV.IMPLEMENTATIONS}</Link>
+            <p className={styles.footerHeading}>{FOOTER.SERVICES}</p>
+            {SERVICE_ORDER.map((key) => (
+              <Link key={key} to={`/${NAV.URLS[key]}`}>
+                {NAV[key]}
+              </Link>
+            ))}
             <Link to="/" state={{ scrollTo: "case-studies" }}>{NAV.CASE_STUDIES}</Link>
           </nav>
 
@@ -137,6 +185,8 @@ export const Footer: React.FC = () => {
             </a>
           </div>
         </div>
+
+        <p className={styles.footerCompany}>{FOOTER.COMPANY}</p>
 
         <div className={styles.footerBottom}>
           <p>
