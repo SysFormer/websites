@@ -72,5 +72,5 @@ src/
 
 ## Kontakt
 
-- kontakt@sysformer.com
-- +48 692 311 723
+- contact@sysformer.com
+- +48 789 794 353
