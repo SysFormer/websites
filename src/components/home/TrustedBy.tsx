@@ -12,6 +12,8 @@ interface Client {
   height?: number;
   /** Keep the mark's own colours instead of flattening it to ink (for tile logos that are a filled shape) */
   fullColor?: boolean;
+  /** Not shown until the client approves being listed */
+  hidden?: boolean;
 }
 
 const CLIENTS: Client[] = [
@@ -21,6 +23,8 @@ const CLIENTS: Client[] = [
     url: "https://columbusenergy.pl/",
     height: 53,
     fullColor: true,
+    // Waiting for the client's sign-off; remove this line to show the logo
+    hidden: true,
   },
   {
     name: "Oxide",
@@ -50,7 +54,7 @@ export const TrustedBy: React.FC = () => {
       <div className={`container ${styles.inner}`}>
         <p className={styles.title}>{content.TRUSTED_BY.TITLE}</p>
         <ul className={styles.list}>
-          {CLIENTS.map((client) => (
+          {CLIENTS.filter((client) => !client.hidden).map((client) => (
             <li key={client.name}>
               <a
                 href={client.url}
