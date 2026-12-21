@@ -72,5 +72,5 @@ src/
 
 ## Kontakt
 
-- kontakt@sysformer.com
+- contact@sysformer.com
 - +48 789 794 353
