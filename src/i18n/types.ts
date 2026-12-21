@@ -174,6 +174,24 @@ export interface SiteContent {
       EYEBROW: string;
       TITLE: string;
     };
+    CONTACT_FORM: {
+      EYEBROW: string;
+      TITLE: string;
+      LEAD: string;
+      NAME: string;
+      EMAIL: string;
+      COMPANY: string;
+      MESSAGE: string;
+      MESSAGE_PLACEHOLDER: string;
+      SUBMIT: string;
+      SENDING: string;
+      PRIVACY: string;
+      PRIVACY_LINK?: string;
+      CAPTCHA_PENDING: string;
+      SUCCESS_TITLE: string;
+      SUCCESS_TEXT: string;
+      ERROR: string;
+    };
     CONTACT: {
       EYEBROW: string;
       TITLE: string;

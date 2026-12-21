@@ -5,6 +5,7 @@ import { CaseStudies } from "@components/home/CaseStudies";
 import { Deliverables } from "@components/home/Deliverables";
 import { Testimonials } from "@components/home/Testimonials";
 import { Newsletter } from "@components/home/Newsletter";
+import { ContactForm } from "@components/home/ContactForm";
 import { ContactCta } from "@components/shared/ContactCta";
 import { Reveal } from "@components/shared/Reveal";
 import {
@@ -48,7 +49,7 @@ export const HomePage: React.FC = () => {
                   {HERO.BUTTON_PRIMARY}
                   <ArrowRightIcon />
                 </a>
-                <a href="#newsletter" className="btn btn--ghost">
+                <a href="#formularz" className="btn btn--ghost">
                   {HERO.BUTTON_SECONDARY}
                 </a>
               </div>
@@ -116,6 +117,8 @@ export const HomePage: React.FC = () => {
         <Deliverables withLinks />
 
         <Newsletter />
+
+        <ContactForm />
 
         <ContactCta
           eyebrow={CONTACT.EYEBROW}
