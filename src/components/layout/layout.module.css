@@ -252,6 +252,39 @@
   }
 }
 
+/* Brand plus three round buttons have to fit a 320px screen */
+@media (max-width: 380px) {
+  .navContent {
+    gap: 0.75rem;
+  }
+
+  .actions {
+    gap: 0.3rem;
+  }
+
+  .actions > button {
+    width: 36px;
+    height: 36px;
+  }
+
+  .mobileToggle span {
+    left: 9px;
+  }
+
+  .mobileToggle span:first-child {
+    top: 13px;
+  }
+
+  .mobileToggle span:last-child {
+    top: 20px;
+  }
+
+  .mobileToggleOpen span:first-child,
+  .mobileToggleOpen span:last-child {
+    top: 17px;
+  }
+}
+
 @media (max-width: 420px) {
   .footerTop {
     grid-template-columns: 1fr;

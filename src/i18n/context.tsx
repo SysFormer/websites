@@ -1,27 +1,55 @@
-import React, { createContext, useContext, useState } from 'react';
+import React, { createContext, useContext, useEffect, useState } from 'react';
 import type { Locale, SiteContent } from './types';
 import pl from '../constants/pl';
 import en from '../constants/en';
 
 const CONTENT_MAP: Record<Locale, SiteContent> = { pl, en };
 
+/** First of the visitor's browser languages that the site is available in */
+function browserLocale(): Locale {
+  const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+  for (const language of languages) {
+    const code = (language || '').toLowerCase();
+    if (code.startsWith('pl')) return 'pl';
+    if (code.startsWith('en')) return 'en';
+  }
+  return 'en';
+}
+
+function storedLocale(): Locale | null {
+  try {
+    const stored = localStorage.getItem('locale');
+    return stored === 'pl' || stored === 'en' ? stored : null;
+  } catch {
+    return null;
+  }
+}
+
+function storeLocale(locale: Locale) {
+  try {
+    localStorage.setItem('locale', locale);
+  } catch {
+    /* storage unavailable: the choice lasts for this visit only */
+  }
+}
+
+/**
+ * Order: `?lang=` in the address, the visitor's earlier choice, the Polish domain,
+ * then the browser language.
+ */
 function detectLocale(): Locale {
-  // URL param override for dev: ?lang=en or ?lang=pl
-  const params = new URLSearchParams(window.location.search);
-  const paramLang = params.get('lang') as Locale | null;
+  const paramLang = new URLSearchParams(window.location.search).get('lang');
   if (paramLang === 'pl' || paramLang === 'en') {
-    localStorage.setItem('locale', paramLang);
+    storeLocale(paramLang);
     return paramLang;
   }
 
-  const stored = localStorage.getItem('locale') as Locale | null;
-  if (stored === 'pl' || stored === 'en') return stored;
+  const stored = storedLocale();
+  if (stored) return stored;
 
-  const host = window.location.hostname;
-  if (host.includes('potega.ai')) return 'pl';
-  if (host.includes('sysformer.com')) return 'en';
+  if (window.location.hostname.includes('potega.ai')) return 'pl';
 
-  return 'pl';
+  return browserLocale();
 }
 
 interface LanguageContextType {
@@ -36,9 +64,13 @@ export const LanguageProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const [locale, setLocaleState] = useState<Locale>(detectLocale);
 
   const setLocale = (newLocale: Locale) => {
-    localStorage.setItem('locale', newLocale);
+    storeLocale(newLocale);
     setLocaleState(newLocale);
   };
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+  }, [locale]);
 
   return (
     <LanguageContext.Provider value={{ locale, content: CONTENT_MAP[locale], setLocale }}>

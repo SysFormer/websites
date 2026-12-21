@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react'
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Navigate, Routes, Route, useLocation, useNavigate } from 'react-router-dom'
 import { LanguageProvider, useLanguage } from './i18n/context'
 import { ThemeProvider } from './context/ThemeContext'
 import { useContent } from './hooks/useContent'
@@ -10,6 +10,7 @@ import { CaseStudyPage } from './pages/CaseStudyPage'
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage'
 import { TermsOfUsePage } from './pages/TermsOfUsePage'
 import { CASE_STUDIES_PATH } from './constants/links'
+import { IMPLEMENTATION_SLUGS, TRAINING_SLUGS, translatePath } from './i18n/paths'
 
 /**
  * On navigation: jump to the section named in `location.state.scrollTo`
@@ -33,15 +34,43 @@ const ScrollManager: React.FC = () => {
   return null;
 };
 
-const AppRoutes: React.FC = () => {
+/**
+ * Keeps the address and the tab title in step with the language: after a switch (or a link
+ * written in the other language) `/szkolenie` becomes `/training` and the other way round.
+ */
+const LocaleSync: React.FC = () => {
   const { content } = useContent();
+  const { locale } = useLanguage();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const { pathname } = location;
+
+  useEffect(() => {
+    const localized = translatePath(pathname, locale);
+    if (localized !== pathname) {
+      navigate({ pathname: localized, search: location.search, hash: location.hash }, { replace: true });
+    }
+    // Case study pages set their own title
+    if (!pathname.startsWith(`/${CASE_STUDIES_PATH}/`)) {
+      document.title = content.META.TITLE;
+    }
+  }, [pathname, locale]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  return null;
+};
+
+const AppRoutes: React.FC = () => {
   const { locale } = useLanguage();
 
   return (
     <Routes>
       <Route path="/" element={<HomePage />} />
-      <Route path={`/${content.NAV.URLS.TRAINING}`} element={<SzkoleniePage />} />
-      <Route path={`/${content.NAV.URLS.IMPLEMENTATIONS}`} element={<WdrozeniaPage />} />
+      {TRAINING_SLUGS.map((slug) => (
+        <Route key={slug} path={`/${slug}`} element={<SzkoleniePage />} />
+      ))}
+      {IMPLEMENTATION_SLUGS.map((slug) => (
+        <Route key={slug} path={`/${slug}`} element={<WdrozeniaPage />} />
+      ))}
       <Route path={`/${CASE_STUDIES_PATH}/:slug`} element={<CaseStudyPage />} />
       {locale === 'pl' && (
         <>
@@ -49,6 +78,7 @@ const AppRoutes: React.FC = () => {
           <Route path="/regulamin" element={<TermsOfUsePage />} />
         </>
       )}
+      <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
 };
@@ -59,6 +89,7 @@ const App: React.FC = () => {
       <ThemeProvider>
         <BrowserRouter>
           <ScrollManager />
+          <LocaleSync />
           <AppRoutes />
         </BrowserRouter>
       </ThemeProvider>
