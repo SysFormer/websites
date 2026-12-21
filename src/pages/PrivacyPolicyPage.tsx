@@ -14,7 +14,7 @@ export const PrivacyPolicyPage: React.FC = () => {
         <div className="container">
           <article className={styles.content}>
             <h1 className={styles.title}>Polityka Prywatności</h1>
-            <p className={styles.lastUpdated}>Ostatnia aktualizacja: 20 grudnia 2026</p>
+            <p className={styles.lastUpdated}>Ostatnia aktualizacja: 21 grudnia 2026</p>
 
             <section className={styles.section}>
               <h2>1. Administrator danych</h2>
@@ -55,7 +55,7 @@ export const PrivacyPolicyPage: React.FC = () => {
               <ul>
                 <li>Twojej zgody (art. 6 ust. 1 lit. a RODO) — np. przy zapisie do newslettera</li>
                 <li>Wykonania umowy (art. 6 ust. 1 lit. b RODO) — przy realizacji usług</li>
-                <li>Prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO) — np. analityka, marketing bezpośredni</li>
+                <li>Prawnie uzasadnionego interesu (art. 6 ust. 1 lit. f RODO) — np. odpowiedź na zapytanie z formularza kontaktowego, ochrona strony przed spamem, analityka, marketing bezpośredni</li>
               </ul>
             </section>
 
@@ -88,10 +88,24 @@ export const PrivacyPolicyPage: React.FC = () => {
               <p>Twoje dane mogą być przekazywane:</p>
               <ul>
                 <li>Dostawcom usług IT i hostingu</li>
+                <li>
+                  Cloudflare, Inc. — ochrona formularza kontaktowego przed spamem (Cloudflare Turnstile); przetwarza
+                  adres IP i dane techniczne przeglądarki potrzebne do weryfikacji
+                </li>
+                <li>
+                  Celonis Automation s.r.o. (Make.com) — automatyczna obsługa zgłoszeń z formularza kontaktowego
+                </li>
+                <li>Google Ireland Ltd (Google Workspace) — poczta e-mail, przez którą odpowiadamy na zapytania</li>
+                <li>Airtable, Inc. — baza, w której przechowujemy zgłoszenia z formularza kontaktowego</li>
                 <li>Dostawcom usług e-mail marketingu (Buttondown)</li>
                 <li>Dostawcom usług analitycznych</li>
                 <li>Podmiotom uprawnionym na podstawie przepisów prawa</li>
               </ul>
+              <p>
+                Część z tych podmiotów przetwarza dane poza Europejskim Obszarem Gospodarczym (w USA). Przekazanie
+                odbywa się na podstawie decyzji Komisji Europejskiej (EU-US Data Privacy Framework) lub standardowych
+                klauzul umownych zatwierdzonych przez Komisję Europejską.
+              </p>
             </section>
 
             <section className={styles.section}>
