@@ -80,6 +80,16 @@ export const Navbar: React.FC = () => {
         <Brand onClick={closeMenu} />
 
         <nav className={`${styles.navLinks} ${menuOpen ? styles.open : ""}`} aria-label="Main">
+          <Link
+            to="/"
+            className={location.pathname === "/" ? styles.active : ""}
+            onClick={() => {
+              closeMenu();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
+          >
+            {NAV.HOME}
+          </Link>
           <div ref={servicesRef} className={`${styles.services} ${servicesOpen ? styles.servicesOpen : ""}`}>
             <button
               type="button"

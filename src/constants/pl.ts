@@ -452,6 +452,7 @@ const pl: SiteContent = {
   },
 
   NAV: {
+    HOME: "Strona główna",
     SERVICES: "Usługi",
     TRAINING: "Szkolenia AI",
     IMPLEMENTATIONS: "Wdrożenia AI Enterprise",

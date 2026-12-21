@@ -451,6 +451,7 @@ const en: SiteContent = {
   },
 
   NAV: {
+    HOME: "Home",
     SERVICES: "Services",
     TRAINING: "AI Training",
     IMPLEMENTATIONS: "Enterprise AI Implementations",
