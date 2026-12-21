@@ -12,8 +12,8 @@ const en: SiteContent = {
 
   CONTACT: {
     email: "kontakt@sysformer.com",
-    phone: "+48 692 311 723",
-    phoneLink: "tel:+48692311723",
+    phone: "+48 789 794 353",
+    phoneLink: "tel:+48789794353",
     emailLink: "mailto:kontakt@sysformer.com",
     address: "Kraków, Poland",
     linkedin: "https://www.linkedin.com/company/sysflow-one",
