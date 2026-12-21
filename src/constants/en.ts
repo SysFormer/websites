@@ -571,7 +571,7 @@ const en: SiteContent = {
         },
         {
           title: "Team training",
-          description: "We train the departments that will work with the agents and the IT team that will develop them. Without it a rollout reaches production but not everyday work.",
+          description: "We train directors and the departments that will work with the agents, each on examples from their own work. Without it a rollout reaches production but not everyday work.",
           link: "TRAINING",
         },
       ],

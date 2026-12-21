@@ -572,7 +572,7 @@ const pl: SiteContent = {
         },
         {
           title: "Szkolenia zespołów",
-          description: "Szkolimy działy, które będą pracować z agentami, i zespół IT, który będzie je rozwijał. Bez tego wdrożenie trafia na produkcję, ale nie do codziennej pracy.",
+          description: "Szkolimy dyrektorów i działy, które będą pracować z agentami, każdego na przykładach z jego własnej pracy. Bez tego wdrożenie trafia na produkcję, ale nie do codziennej pracy.",
           link: "TRAINING",
         },
       ],
